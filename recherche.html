@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rechercher</title>
+  <meta name="description" content="Rechercher dans les notes de cours sur les solutions climatiques naturelles : gaz à effet de serre, forêts, sols, milieux humides, carbone bleu et villes.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html" aria-current="page">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="search-page">
+      <p class="eyebrow">Recherche</p>
+      <h1 class="lecture-title">Rechercher dans les notes</h1>
+      <div class="search-box">
+        <label class="visually-hidden" for="searchbox">Votre recherche</label>
+        <input type="search" id="searchbox" name="q" placeholder="Ex. : méthane, tourbière, additionnalité, carbone bleu…" autocomplete="off" autofocus>
+        <button type="button" class="btn" id="searchgo">Rechercher</button>
+      </div>
+      <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+
+      <div class="search-tips" id="search-tips">
+        <p>Tapez un ou plusieurs mots&nbsp;: la recherche porte sur l'ensemble des modules et
+          renvoie directement à la bonne section. Elle ignore la casse et les accents. Quelques
+          idées&nbsp;:</p>
+        <p>
+          <a href="recherche.html?q=m%C3%A9thane">méthane</a> ·
+          <a href="recherche.html?q=tourbi%C3%A8re">tourbière</a> ·
+          <a href="recherche.html?q=additionnalit%C3%A9">additionnalité</a> ·
+          <a href="recherche.html?q=permanence">permanence</a> ·
+          <a href="recherche.html?q=biochar">biochar</a> ·
+          <a href="recherche.html?q=agroforesterie">agroforesterie</a> ·
+          <a href="recherche.html?q=carbone%20bleu">carbone bleu</a> ·
+          <a href="recherche.html?q=mangrove">mangrove</a>
+        </p>
+      </div>
+
+      <ul class="search-results" id="search-results" aria-label="Résultats de la recherche"></ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="commentaires.html">Vous avez un commentaire&nbsp;?</a>
+        <a href="index.html">Accueil</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+  <script src="js/search.js" defer></script>
+</body>
+</html>

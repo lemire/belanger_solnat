@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 1 — Les gaz à effet de serre et les fondements scientifiques</title>
+  <meta name="description" content="Les cycles biogéochimiques du CO₂, du CH₄ et du N₂O, les émissions anthropiques et les rétroactions climatiques qui sous-tendent les solutions climatiques naturelles.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="lecture-layout">
+      <article class="lecture-body">
+        <header class="lecture-head">
+          <p class="eyebrow">Module 1 · Fondements</p>
+          <h1 class="lecture-title">Les gaz à effet de serre et les fondements scientifiques</h1>
+          <div class="lecture-meta">
+            <span class="chip">🌍 Cycles biogéochimiques</span>
+            <span class="chip">💨 CO₂ · CH₄ · N₂O</span>
+            <span class="chip">🔁 Rétroactions</span>
+          </div>
+        </header>
+
+        <div class="intro-card">
+          <p class="intro-label">Présentation du module</p>
+          <p>Les solutions climatiques naturelles (SCN) reposent sur un principe simple mais
+            scientifiquement exigeant&nbsp;: les écosystèmes peuvent absorber, transformer ou réduire
+            les gaz à effet de serre (GES) lorsque leurs fonctions écologiques sont restaurées ou
+            renforcées. Pour évaluer leur potentiel réel, leurs limites et leur efficacité, il faut
+            d'abord comprendre <strong>la nature même des GES et les cycles biogéochimiques</strong>
+            qui contrôlent leur présence dans l'atmosphère.</p>
+          <p>Les GES ne sont pas de simples sous-produits qu'il suffirait de collecter ou de
+            traiter&nbsp;: ce sont des composants fondamentaux du système climatique terrestre. Ce
+            module présente les trois principaux gaz — le dioxyde de carbone, le méthane et le
+            protoxyde d'azote — comme des éléments d'un système Terre intégré, façonné par la
+            photosynthèse, la respiration, la microbiologie des sols et l'hydrologie, puis profondément
+            perturbé par les activités humaines depuis l'ère industrielle. Restaurer une forêt,
+            protéger une tourbière, réhabiliter une zone humide ou modifier les pratiques agricoles
+            revient en pratique à <strong>manipuler les flux de carbone, de méthane et d'azote</strong>
+            dans les écosystèmes&nbsp;: sans une compréhension solide de ces flux, on risque de
+            surestimer ou sous-estimer le potentiel des SCN, voire d'ignorer des effets secondaires
+            indésirables.</p>
+        </div>
+
+        <section class="objectives" aria-labelledby="obj-h">
+          <h2 id="obj-h" class="objectives__title"><span aria-hidden="true">🎯</span> Objectifs d'apprentissage</h2>
+          <p>À la fin de ce module, vous serez en mesure de&nbsp;:</p>
+          <ul>
+            <li>décrire les cycles du CO₂, du CH₄ et du N₂O et nommer leurs principaux réservoirs (atmosphère, océans, sols, biosphère, cryosphère) ainsi que leurs dynamiques temporelles très différentes&nbsp;;</li>
+            <li>expliquer pourquoi le CO₂ domine par sa persistance, le CH₄ par son pouvoir réchauffant à court terme et le N₂O par sa durée de vie et son rôle sur l'ozone&nbsp;;</li>
+            <li>distinguer méthanogenèse et méthanotrophie — y compris les voies hydrogénotrophe, acétoclastique et méthylée — ainsi que nitrification et dénitrification, et reconnaître leur sensibilité à l'hydrologie et aux gradients redox&nbsp;;</li>
+            <li>expliquer les interactions entre cycles de l'azote et du méthane (travaux de LeBodelier &amp; Steenbergh) et la hausse du CH₄ depuis 2007 révélée par les mesures isotopiques&nbsp;;</li>
+            <li>identifier les principales perturbations anthropiques de chaque cycle et les rétroactions climatiques positives qui les amplifient&nbsp;;</li>
+            <li>justifier pourquoi les SCN exigent une approche systémique tenant compte des compromis entre les trois gaz, et situer leur potentiel (≈30&nbsp;% de l'atténuation nécessaire d'ici 2050).</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="s-cycles">
+          <h2 id="s-cycles"><span class="num">1.</span>Les cycles des GES, une dynamique intégrée du système Terre<a class="anchor" href="#s-cycles" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les gaz à effet de serre qui façonnent le climat terrestre ne constituent pas simplement
+            des composants atmosphériques dont la concentration augmente de manière uniforme sous
+            l'effet des activités humaines. Ils sont les manifestations visibles d'un ensemble de
+            processus biogéochimiques complexes qui relient l'atmosphère, les sols, les océans, la
+            biosphère et la cryosphère en un vaste réseau d'échanges continus. Le CO₂, le CH₄ et le
+            N₂O circulent entre ces compartiments dans le cadre de cycles influencés par des processus
+            physiques, chimiques et biologiques — des échanges océan-atmosphère à l'activité des
+            microorganismes du sol, en passant par la photosynthèse et la décomposition.</p>
+          <p>Dans l'état naturel, chacun de ces cycles est régi par des mécanismes auto-régulés qui ont
+            évolué sur des échelles de temps allant de la minute au millénaire. Le carbone circule
+            entre la photosynthèse et la respiration, entre la dissolution océanique et la remontée des
+            eaux profondes, entre la décomposition de la matière organique et l'enfouissement
+            sédimentaire. Le méthane, produit principalement dans des environnements anoxiques, est
+            simultanément consommé dans les couches oxygénées des sols et des sédiments, créant un
+            équilibre délicat entre production et destruction. Le protoxyde d'azote, quant à lui, est
+            intimement lié aux transformations microbiennes de l'azote, où des milliards d'organismes
+            invisibles réalisent quotidiennement des conversions qui régulent la fertilité des sols et
+            influencent la composition atmosphérique.</p>
+          <p>Ces cycles sont <strong>entrelacés plutôt que séparés</strong>. Une modification
+            hydrologique dans un bassin versant peut affecter simultanément la méthanogenèse, la
+            consommation de CH₄ et la dénitrification. Une sécheresse prolongée peut limiter la
+            photosynthèse, augmenter la respiration des sols, accumuler des nitrates dans les horizons
+            superficiels et provoquer des émissions de N₂O lors d'une réhumidification rapide. Un
+            épisode de réchauffement marin peut affaiblir la capacité de l'océan à absorber le CO₂,
+            modifier la productivité du phytoplancton et influencer les flux de carbone dissous vers
+            les eaux profondes. Cette imbrication rend les cycles sensibles à des perturbations
+            multifactorielles et souligne l'importance de les considérer ensemble.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📘</span>Les grands réservoirs et leurs dynamiques</p>
+            <p>L'<strong>atmosphère</strong> est un réservoir mobile et réactif, sensible aux
+              variations rapides&nbsp;; les <strong>océans</strong> forment un gigantesque tampon
+              géochimique régulant le carbone sur des décennies à des siècles&nbsp;; les
+              <strong>sols</strong> abritent un stock de carbone organique et de nutriments dont la
+              stabilité dépend de la texture, de la structure physique et de l'activité microbienne&nbsp;;
+              la <strong>biosphère</strong> (forêts, prairies, tourbières, terres agricoles) agit comme
+              un ensemble de pompes biologiques&nbsp;; et la <strong>cryosphère</strong> (glaciers,
+              neige, pergélisol) est un réservoir gelé qui, en se réchauffant, libère des stocks anciens
+              de CO₂ et de CH₄ accumulés depuis des milliers d'années.</p>
+          </div>
+
+          <figure class="diagram">
+            <div class="diagram-box">
+              <svg viewBox="0 0 560 250" role="img" aria-labelledby="cyc-t cyc-d" width="560" height="250">
+                <title id="cyc-t">Circulation des gaz entre les réservoirs du système Terre</title>
+                <desc id="cyc-d">L'atmosphère échange des gaz avec la biosphère, les sols, les océans et la cryosphère par la photosynthèse, la respiration, la décomposition et les échanges air-mer.</desc>
+                <g font-family="system-ui, sans-serif">
+                  <g stroke="#1a7a4f" stroke-width="2" fill="none">
+                    <path d="M280,70 L76,160"/>
+                    <path d="M280,70 L212,160"/>
+                    <path d="M280,70 L348,160"/>
+                    <path d="M280,70 L484,160"/>
+                  </g>
+                  <rect x="170" y="24" width="220" height="46" rx="8" fill="#e4f3ea" stroke="#1a7a4f" stroke-width="2"/>
+                  <text x="280" y="44" text-anchor="middle" fill="#0e4d31" font-weight="700" font-size="14">Atmosphère</text>
+                  <text x="280" y="62" text-anchor="middle" fill="#0e4d31" font-size="12">CO₂ · CH₄ · N₂O</text>
+
+                  <rect x="16" y="160" width="120" height="54" rx="8" fill="#eaf6ee" stroke="#1f7a3d" stroke-width="2"/>
+                  <text x="76" y="185" text-anchor="middle" fill="#0e4d31" font-weight="700" font-size="13.5">Biosphère</text>
+                  <text x="76" y="202" text-anchor="middle" fill="#44525f" font-size="10.5">forêts · prairies</text>
+
+                  <rect x="152" y="160" width="120" height="54" rx="8" fill="#fff8e6" stroke="#9a6700" stroke-width="2"/>
+                  <text x="212" y="185" text-anchor="middle" fill="#0e4d31" font-weight="700" font-size="13.5">Sols</text>
+                  <text x="212" y="202" text-anchor="middle" fill="#44525f" font-size="10.5">microorganismes</text>
+
+                  <rect x="288" y="160" width="120" height="54" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+                  <text x="348" y="185" text-anchor="middle" fill="#0e4d31" font-weight="700" font-size="13.5">Océans</text>
+                  <text x="348" y="202" text-anchor="middle" fill="#44525f" font-size="10.5">phytoplancton</text>
+
+                  <rect x="424" y="160" width="120" height="54" rx="8" fill="#eef2f6" stroke="#44525f" stroke-width="2"/>
+                  <text x="484" y="185" text-anchor="middle" fill="#15212e" font-weight="700" font-size="13.5">Cryosphère</text>
+                  <text x="484" y="202" text-anchor="middle" fill="#44525f" font-size="10.5">pergélisol · glaciers</text>
+                </g>
+              </svg>
+            </div>
+            <figcaption><span class="figlabel">Figure 1.</span>Les GES circulent en continu entre les
+              grands réservoirs du système Terre&nbsp;; les organismes vivants en sont les moteurs.</figcaption>
+          </figure>
+
+          <p>Dans cet ensemble, les organismes vivants jouent un rôle central. Les plantes absorbent le
+            CO₂ et transforment l'énergie solaire en matière organique&nbsp;; les microorganismes du sol
+            décomposent cette matière et régulent le retour du carbone vers l'atmosphère&nbsp;; dans les
+            milieux saturés, d'autres microorganismes produisent du méthane&nbsp;; et la transformation
+            de l'azote en ammonium, nitrate, protoxyde d'azote ou diazote est entièrement contrôlée par
+            l'activité microbienne. L'atmosphère est ainsi façonnée en permanence par l'activité
+            simultanée de milliards de plantes, de champignons, de bactéries et d'archées qui agissent
+            comme les véritables moteurs biochimiques des cycles des gaz.</p>
+          <p>L'humanité, cependant, modifie ces cycles à une vitesse qui excède largement la capacité
+            d'ajustement des systèmes naturels. En brûlant des combustibles fossiles, en convertissant
+            les forêts en terres agricoles, en drainant les zones humides, en perturbant les sols et en
+            fertilisant massivement, les sociétés humaines ont ajouté des flux massifs tout en
+            affaiblissant les mécanismes naturels de régulation. Le CO₂ s'accumule plus vite que les
+            océans et les écosystèmes ne peuvent l'absorber&nbsp;; les conditions hydrologiques modifiées
+            favorisent la production de CH₄&nbsp;; l'apport excessif d'azote intensifie la production de
+            N₂O. Les cycles autrefois stables s'emballent sous l'effet de ces perturbations croisées.</p>
+          <p>Comprendre ces cycles n'est donc pas un préalable théorique&nbsp;: c'est la condition pour
+            évaluer quelles SCN sont réalistes, efficaces et durables. Chaque classe d'écosystèmes
+            influence ces gaz selon des mécanismes différents. Une forêt stocke du CO₂ mais peut émettre
+            du N₂O si les apports d'azote augmentent&nbsp;; une zone humide restaurée peut séquestrer
+            énormément de carbone tout en produisant du méthane si l'hydrologie est mal gérée&nbsp;; un
+            sol agricole peut augmenter son stock de carbone sous certaines pratiques mais produire
+            davantage de N₂O si la fertilisation est excessive. Cette vision intégrée constitue la base
+            sur laquelle repose tout le reste du module.</p>
+        </section>
+
+        <section aria-labelledby="s-co2">
+          <h2 id="s-co2"><span class="num">2.</span>Le dioxyde de carbone (CO₂)<a class="anchor" href="#s-co2" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le dioxyde de carbone constitue le pilier central du système climatique terrestre. Sa
+            concentration atmosphérique, très faible en proportion absolue, suffit à moduler de manière
+            déterminante la température moyenne de la Terre en absorbant une partie du rayonnement
+            infrarouge émis par la surface. Contrairement à des gaz plus réactifs ou plus éphémères comme
+            le CH₄, le CO₂ s'inscrit dans un cycle global, lent, puissant et distribué entre de nombreux
+            compartiments&nbsp;: l'atmosphère, la biosphère terrestre et marine, les sols, les sédiments
+            et les eaux profondes. Ce cycle, caractérisé par une grande inertie, traduit une longue
+            histoire géologique et biologique. Sa <strong>durée de résidence peut atteindre plusieurs
+            siècles</strong>&nbsp;: même une réduction drastique des émissions ne ferait diminuer sa
+            concentration qu'à très long terme.</p>
+
+          <h3 id="s-co2-cycle">Le cycle naturel&nbsp;: photosynthèse, respiration, décomposition</h3>
+          <p>Lorsque le climat est stable, le cycle naturel du carbone repose sur des flux qui
+            s'équilibrent remarquablement. La <strong>photosynthèse</strong> constitue l'un des moteurs
+            biologiques les plus importants&nbsp;: chaque année, les végétaux terrestres absorbent un
+            flux considérable de CO₂ qu'ils transforment en matière organique. Cette matière retourne
+            ensuite à l'atmosphère par la <strong>respiration</strong> des plantes et par la
+            <strong>décomposition microbienne</strong>. L'équilibre entre ces flux — la productivité
+            nette des écosystèmes — varie selon la saison, la température, la disponibilité en eau et la
+            végétation. Une sécheresse peut réduire fortement la photosynthèse sans diminuer
+            immédiatement la respiration du sol, transformant temporairement une forêt en source de CO₂.
+            Les incendies, les tempêtes et les épidémies d'insectes, de plus en plus fréquents dans un
+            climat en réchauffement, perturbent également cet équilibre.</p>
+
+          <h3 id="s-co2-ocean">Les pompes océaniques&nbsp;: physique et biologique</h3>
+          <p>Les océans jouent un rôle fondamental en absorbant environ un quart des émissions
+            anthropiques annuelles, grâce à deux mécanismes complémentaires. La <strong>pompe
+            physique</strong> dépend des gradients de température et de densité&nbsp;: dans les régions
+            froides, l'eau de surface se sature plus facilement en CO₂ puis s'enfonce lors de la
+            formation des eaux profondes, transportant le carbone dans des réservoirs où il peut demeurer
+            des centaines d'années. La <strong>pompe biologique</strong> est assurée par la
+            photosynthèse du phytoplancton, qui fixe le CO₂ dissous en biomasse&nbsp;; une partie descend
+            ensuite vers les couches profondes sous forme de particules organiques. Ces mécanismes sont
+            sensibles au réchauffement&nbsp;: une eau plus chaude dissout moins de CO₂, les couches
+            superficielles se stratifient et le mélange vertical diminue. Les océans absorbent donc moins
+            de carbone lorsque la température augmente — une <strong>rétroaction positive</strong> qui
+            amplifie l'accumulation atmosphérique.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">💡</span>Les sols, premier réservoir terrestre</p>
+            <p>Les sols stockent plus de carbone que l'atmosphère et la végétation réunies, sous forme de
+              matière organique issue des racines, de la litière et des exsudats racinaires. Cette
+              stabilité dépend de la texture, de la minéralogie, de l'humidité, de la structure physique,
+              de la diversité microbienne et du pH. Un réchauffement accélère la respiration microbienne
+              et la décomposition&nbsp;; la déforestation, l'agriculture intensive et le drainage des
+              tourbières peuvent transformer rapidement un puits en source. Les tourbières, qui accumulent
+              du carbone depuis des millénaires en conditions saturées et pauvres en oxygène, libèrent
+              d'immenses quantités de CO₂ lorsqu'elles sont drainées ou brûlées.</p>
+          </div>
+
+          <h3 id="s-co2-anthropique">Perturbations anthropiques et rétroactions</h3>
+          <p>Depuis le début de l'ère industrielle, l'humanité perturbe profondément le cycle du CO₂. La
+            <strong>combustion des combustibles fossiles</strong> en est la principale source&nbsp;: en
+            extrayant du carbone minéralisé stocké depuis des millions d'années et en le libérant dans
+            l'atmosphère, les sociétés industrielles ont ajouté un flux massif que les mécanismes
+            naturels ne peuvent compenser à court terme. La deuxième grande perturbation provient des
+            <strong>changements d'usage des terres</strong>&nbsp;: la conversion des forêts en terres
+            agricoles ou urbaines réduit les puits biologiques et libère le carbone de la biomasse et des
+            sols. La déforestation tropicale entraîne ainsi simultanément la perte d'un puits essentiel et
+            la libération d'un stock immense.</p>
+          <p>L'accumulation de CO₂ affecte également les processus qui le régulent, créant des
+            rétroactions susceptibles d'aggraver la perturbation initiale&nbsp;: le réchauffement des
+            océans réduit leur absorption, le réchauffement des sols stimule la respiration microbienne,
+            la fréquence accrue des incendies libère de grandes quantités de carbone et la mortalité
+            croissante des arbres réduit la capacité des forêts à agir comme puits. À court terme, une
+            concentration plus élevée de CO₂ peut stimuler la photosynthèse, mais cet effet de
+            fertilisation est limité par la disponibilité en eau, en nutriments et par d'autres stress.</p>
+          <p>Dans le contexte des SCN, le CO₂ est le gaz pour lequel les interventions écologiques sont
+            les plus efficaces et les mieux comprises&nbsp;: restauration des forêts dégradées,
+            protection des forêts anciennes, régénération des prairies, agroforesterie et amélioration de
+            la santé des sols. Mais cette capacité n'est pas illimitée — les écosystèmes atteignent une
+            <strong>saturation</strong> — et la permanence des stocks est menacée par les incendies, les
+            sécheresses et les tempêtes. Certaines interventions ont aussi des effets indirects&nbsp;:
+            reboiser une zone humide drainée peut réduire le CO₂ à court terme mais favoriser des
+            émissions de CH₄ si l'hydrologie est modifiée.</p>
+        </section>
+
+        <aside class="mcq-set" aria-labelledby="mcq-h">
+          <h2 id="mcq-h" class="mcq-set__title"><span aria-hidden="true">✅</span> Vérifiez vos acquis</h2>
+          <p class="mcq-set__intro">Choisissez une réponse, puis vérifiez-la.</p>
+          <div class="mcq" data-answer="b" data-explain="La très longue durée de résidence du CO₂ — plusieurs siècles — explique pourquoi sa concentration ne diminue que très lentement même après une baisse des émissions.">
+            <fieldset>
+              <legend class="mcq__q">Pourquoi le CO₂ domine-t-il les stratégies climatiques à long terme&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m1a" value="a"><span>Parce qu'il a le pouvoir réchauffant le plus élevé de tous les GES.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m1a" value="b"><span>Parce que sa durée de résidence atmosphérique atteint plusieurs siècles.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m1a" value="c"><span>Parce qu'il est produit uniquement par l'agriculture.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="c" data-explain="La méthanogenèse est réalisée par des archées anaérobies dans les milieux saturés en eau et privés d'oxygène, selon les voies hydrogénotrophe, acétoclastique ou méthylée ; la méthanotrophie consomme ensuite le CH₄ dans les couches oxygénées.">
+            <fieldset>
+              <legend class="mcq__q">Dans quel type de milieu la méthanogenèse produit-elle du CH₄&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m1b" value="a"><span>Dans les sols forestiers bien drainés et oxygénés.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m1b" value="b"><span>Dans l'atmosphère, par réaction avec les radicaux hydroxyles.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m1b" value="c"><span>Dans les milieux anaérobies saturés en eau, par des archées.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="a" data-explain="L'agriculture — engrais azotés minéraux, épandage de fumiers et de lisiers, élevage intensif — est de loin la principale source anthropique de N₂O, car l'azote appliqué dépasse souvent les besoins des plantes.">
+            <fieldset>
+              <legend class="mcq__q">Quelle est la principale source anthropique de protoxyde d'azote (N₂O)&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m1c" value="a"><span>L'agriculture (engrais azotés, fumiers, élevage).</span></label>
+              <label class="mcq__opt"><input type="radio" name="m1c" value="b"><span>La combustion des combustibles fossiles dans les transports.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m1c" value="c"><span>La respiration des forêts tempérées.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+        </aside>
+
+        <section aria-labelledby="s-ch4">
+          <h2 id="s-ch4"><span class="num">3.</span>Le méthane (CH₄)<a class="anchor" href="#s-ch4" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le méthane occupe une place singulière parmi les gaz à effet de serre. Sa concentration
+            atmosphérique est faible comparée à celle du CO₂, mais son <strong>pouvoir réchauffant
+            considérablement plus élevé à court terme</strong> en fait un élément clé du système
+            climatique. Contrairement au CO₂, dont les flux sont distribués entre une grande diversité
+            de processus physiques, chimiques et biologiques, le méthane est essentiellement le produit
+            d'organismes microscopiques vivant dans des environnements spécifiques et souvent très
+            sensibles. Cette dimension microbiologique rend le CH₄ intimement dépendant des conditions
+            hydrologiques, de la disponibilité en oxygène, de la texture des sols et de la température.</p>
+
+          <h3 id="s-ch4-genese">Méthanogenèse&nbsp;: trois voies métaboliques</h3>
+          <p>La production de méthane trouve son origine dans la <strong>méthanogenèse</strong>, un
+            ensemble de processus métaboliques propres à des archées anaérobies spécialisées qui se
+            développent en conditions exemptes d'oxygène, en présence de matière organique en
+            décomposition lente et de sols saturés en eau. La méthanogenèse s'exprime selon trois grandes
+            voies&nbsp;: l'utilisation du CO₂ combiné à l'<strong>hydrogène</strong> (voie
+            hydrogénotrophe), la dégradation de l'<strong>acétate</strong> (voie acétoclastique), ou
+            encore l'usage de composés <strong>méthylés</strong> comme le méthanol. La prédominance d'une
+            voie dépend du milieu&nbsp;: les tourbières acides favorisent souvent la méthanogenèse
+            hydrogénotrophe, alors que les sédiments lacustres riches en matière organique fermentescible
+            privilégient la voie acétoclastique. Ce cœur de la production ne fonctionne que si
+            l'environnement demeure stable, saturé en eau et protégé de l'oxygène atmosphérique.</p>
+
+          <h3 id="s-ch4-trophie">Méthanotrophie et équilibre redox</h3>
+          <p>Une grande partie du méthane produit dans les sols et les sédiments ne parvient jamais à
+            l'atmosphère, en raison d'un processus tout aussi fondamental&nbsp;: la
+            <strong>méthanotrophie</strong>. Dans les horizons superficiels, dans les zones de transition
+            entre milieux saturés et oxiques, et même dans certains sédiments riches en oxydants
+            alternatifs, des microorganismes spécialisés — les méthanotrophes — consomment activement le
+            CH₄ avant qu'il ne s'échappe. Cette consommation repose notamment sur une enzyme clé, la
+            <strong>méthane monooxygénase</strong>, qui oxyde le méthane en CO₂. Dans les milieux pauvres
+            en oxygène, d'autres communautés utilisent des accepteurs d'électrons comme les nitrates, les
+            nitrites ou les sulfates pour oxyder le méthane, témoignant d'une étonnante diversité
+            biochimique.</p>
+          <p>L'équilibre entre méthanogenèse et méthanotrophie est extrêmement sensible et peut basculer
+            sous l'effet de changements subtils du niveau de la nappe phréatique, d'une fluctuation de
+            l'humidité ou d'un changement de substrats. Une hausse de la nappe favorise généralement la
+            méthanogenèse en réduisant l'oxygène, mais peut aussi diminuer la zone oxique nécessaire à la
+            consommation&nbsp;; un abaissement expose les couches productrices à l'oxygène, réduisant la
+            production mais stimulant la consommation. Ces transitions hydrologiques sont fréquentes dans
+            les milieux humides naturels, mais peuvent devenir abruptes dans les paysages anthropisés
+            (drainage, irrigation, inondation artificielle, gestion inadéquate).</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 1.</span>Méthanogenèse et méthanotrophie&nbsp;: deux processus microbiens opposés.</caption>
+              <thead>
+                <tr><th scope="col">Processus</th><th scope="col">Microorganismes</th><th scope="col">Conditions</th><th scope="col">Effet net sur le CH₄</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Méthanogenèse</td><td>Archées anaérobies</td><td>Milieu saturé, sans oxygène (voies H₂/CO₂, acétate, méthyle)</td><td>Production</td></tr>
+                <tr><td>Méthanotrophie</td><td>Bactéries méthanotrophes (méthane monooxygénase)</td><td>Couches oxygénées ou oxydants alternatifs (NO₃⁻, NO₂⁻, SO₄²⁻)</td><td>Consommation</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="s-ch4-azote">Interactions avec le cycle de l'azote</h3>
+          <p>Le cycle du méthane devient plus complexe lorsqu'on ajoute la dimension de l'azote. Les
+            travaux synthétisés par <strong>LeBodelier &amp; Steenbergh</strong> montrent que les
+            interactions entre méthanogenèse, méthanotrophie et transformations de l'azote sont
+            profondes. Dans les sols riches en nitrates, la présence d'accepteurs d'électrons alternatifs
+            peut inhiber la méthanogenèse&nbsp;; à l'inverse, l'accumulation d'ammonium peut perturber la
+            consommation du méthane en bloquant partiellement la méthane monooxygénase. Le système devient
+            un enchevêtrement d'effets synergiques et antagonistes&nbsp;: un apport d'azote peut réduire
+            la production de CH₄ tout en limitant sa consommation, ou stimuler la croissance végétale des
+            zones humides et augmenter à long terme la matière organique fermentescible, donc la
+            production de méthane.</p>
+
+          <h3 id="s-ch4-tendances">Tendances atmosphériques et réchauffement</h3>
+          <p>À l'échelle atmosphérique, les concentrations de méthane suivent une trajectoire
+            préoccupante. Après une relative stabilisation dans les années 1990 et au début des années
+            2000, les niveaux de CH₄ ont fortement augmenté <strong>à partir de 2007</strong>. Les
+            <strong>mesures isotopiques</strong> indiquent que cette hausse provient en grande partie de
+            sources biogéniques — zones humides tropicales et élevage. Plusieurs hypothèses convergent&nbsp;:
+            une augmentation des précipitations tropicales qui élargit les surfaces saturées, une
+            croissance du cheptel bovin dans les pays émergents, et peut-être un affaiblissement du puits
+            constitué par les radicaux hydroxyles (OH) responsables de la destruction du méthane.</p>
+          <p>Le méthane est aussi extrêmement réactif au réchauffement&nbsp;: les méthanogènes voient leur
+            activité stimulée par les températures plus élevées, les précipitations extrêmes élargissent
+            temporairement les zones anaérobies, et le <strong>dégel du pergélisol</strong> rend
+            accessible une matière organique gelée depuis des millénaires, ouvrant de vastes niches
+            anaérobies propices à la production de CH₄. Contrairement au CO₂, dont les processus répondent
+            plus lentement, le méthane réagit rapidement, ce qui accroît son rôle dans les rétroactions
+            climatiques.</p>
+          <p>Pour les SCN, le méthane est à la fois un défi et une opportunité&nbsp;: les écosystèmes
+            peuvent être sources ou puits selon leur état hydrologique et microbiologique. Les zones
+            humides sont d'immenses réservoirs de carbone à long terme mais peuvent émettre du CH₄ si la
+            nappe dépasse certains seuils&nbsp;; une restauration hydrique peut générer un pic initial de
+            méthane avant d'atteindre un état stable. À l'inverse, les sols forestiers bien drainés sont
+            souvent des puits nets grâce aux méthanotrophes. Le potentiel d'atténuation dépend donc moins
+            du type d'écosystème que de sa gestion fine, particulièrement celle de l'eau.</p>
+        </section>
+
+        <section aria-labelledby="s-n2o">
+          <h2 id="s-n2o"><span class="num">4.</span>Le protoxyde d'azote (N₂O)<a class="anchor" href="#s-n2o" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le protoxyde d'azote occupe une position singulière qui contraste par son caractère discret
+            et par son immense portée climatique. Son abondance atmosphérique est très faible comparée à
+            celle du CO₂ et même du CH₄, mais son <strong>pouvoir réchauffant est plusieurs centaines de
+            fois supérieur à celui du CO₂</strong> et sa durée de vie dépasse largement le siècle.
+            S'ajoute un aspect moins connu mais majeur&nbsp;: le N₂O participe activement à la
+            <strong>destruction de la couche d'ozone stratosphérique</strong>. Toute augmentation de ses
+            concentrations affecte donc à la fois le climat et la protection contre les ultraviolets.
+            Pourtant, ses sources diffuses et profondément ancrées dans le fonctionnement des sols le
+            relèguent souvent au second plan.</p>
+
+          <h3 id="s-n2o-processus">Nitrification, dénitrification et zones de transition redox</h3>
+          <p>La production de N₂O provient presque exclusivement de l'activité métabolique des
+            microorganismes qui transforment l'azote dans les sols, les sédiments et, dans une moindre
+            mesure, les milieux aquatiques. Deux grands processus se partagent la responsabilité&nbsp;: la
+            <strong>nitrification</strong>, en milieu aérobie, et la <strong>dénitrification</strong>, en
+            milieu anaérobie. Ces deux voies représentent les pôles extrêmes des conditions redox, mais
+            l'essentiel de la dynamique se joue dans les <strong>zones de transition</strong>, là où
+            l'oxygène devient rare sans disparaître. Les sols sont alors parcourus de micro-environnements
+            très hétérogènes — pores saturés, zones aérées, interfaces humides, surfaces organiques en
+            décomposition — autant de niches où les microorganismes expriment partiellement ou
+            complètement ces processus.</p>
+          <p>La nitrification produit du N₂O lorsque l'oxygénation est limitée ou fluctuante&nbsp;: dans un
+            sol bien aéré, l'ammonium est converti en nitrites puis en nitrates avec peu de perte
+            gazeuse, mais dès que l'oxygène diminue, la transformation devient incomplète et libère du
+            N₂O. Les sols compactés, réchauffés ou recevant de fortes charges d'ammonium présentent
+            souvent ces conditions. La dénitrification, propre aux milieux pauvres en oxygène, réduit
+            séquentiellement le nitrate jusqu'au diazote (N₂), avec le N₂O comme intermédiaire
+            essentiel&nbsp;: dans un milieu stable, riche en carbone et suffisamment anaérobie, elle se
+            complète en N₂, mais dès que les conditions deviennent instables, l'enzyme qui réduit le N₂O
+            en N₂ est inhibée, causant une accumulation et un relâchement de N₂O. Une pluie soudaine sur
+            un sol sec et riche en nitrates est l'un des scénarios les plus propices à un
+            «&nbsp;pulse&nbsp;» de N₂O.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🌾</span>Un gaz intimement lié à l'agriculture</p>
+            <p>De tous les GES de ce module, le N₂O est le plus étroitement lié aux activités humaines
+              modernes. L'agriculture représente la très grande majorité des émissions
+              anthropiques&nbsp;: engrais azotés minéraux, épandage de fumiers et de lisiers, élevage
+              intensif. Dans les grandes cultures, l'azote appliqué dépasse souvent largement les besoins
+              des plantes, créant un surplus qui alimente continuellement la nitrification et la
+              dénitrification. Les sols compactés, les zones irriguées (alternance sec/humide) et les
+              pâturages fortement fertilisés deviennent des points chauds d'émissions.</p>
+          </div>
+
+          <h3 id="s-n2o-tendances">Sources naturelles, tendances et rétroactions</h3>
+          <p>Il serait réducteur de limiter le N₂O aux seules terres cultivées. Les zones humides riches
+            en nitrates, qu'il s'agisse de bassins versants agricoles ou de marais eutrophisés, peuvent
+            en émettre lorsque la dénitrification devient instable&nbsp;; certaines forêts tropicales
+            riches en azote y sont soumises en raison d'une intense activité microbienne&nbsp;; et dans
+            les milieux aquatiques eutrophisés, la dénitrification dans les sédiments peut générer des
+            quantités importantes de N₂O avant qu'il ne soit complètement transformé en N₂.</p>
+          <p>À l'échelle globale, les concentrations de N₂O augmentent depuis près d'un siècle, mais cette
+            hausse s'est accélérée récemment. Contrairement au méthane, dont la dynamique est plus
+            variable, la tendance du N₂O est remarquablement régulière&nbsp;: les analyses montrent que la
+            concentration actuelle dépasse déjà les trajectoires compatibles avec un réchauffement
+            inférieur à 2&nbsp;°C. L'expansion de l'agriculture intensive, notamment dans les régions
+            tropicales où les cycles de l'azote sont dynamiques et les fertilisations moins régulées,
+            contribue à cette trajectoire. Le réchauffement accélère par ailleurs les processus
+            microbiens, augmente l'évapotranspiration et les sécheresses suivies d'orages intenses
+            (pulses de N₂O), tandis que la dégradation des sols perturbe encore les conditions redox&nbsp;:
+            un cercle difficile à briser.</p>
+          <p>Dans le contexte des SCN, le N₂O est plus difficile à réduire que le CO₂ ou le CH₄, mais des
+            leviers existent&nbsp;: gestion fine des apports d'azote, amélioration de l'efficacité
+            d'utilisation de l'azote, diversification des systèmes, intégration de cultures pérennes ou
+            d'agroforesterie, et amélioration de la structure des sols. La restauration de zones humides
+            en conditions hydrologiques stables favorise une dénitrification complète. Un sol bien
+            structuré et riche en carbone offre une meilleure continuité des gradients redox, augmentant
+            la probabilité que la dénitrification se termine en N₂ plutôt qu'en N₂O. Le N₂O rappelle que
+            les SCN ne consistent pas seulement à augmenter les puits de carbone, mais aussi à
+            <strong>stabiliser les cycles écologiques</strong>.</p>
+        </section>
+
+        <section aria-labelledby="s-integration">
+          <h2 id="s-integration"><span class="num">5.</span>Intégrer les cycles pour orienter les SCN<a class="anchor" href="#s-integration" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'étude des cycles du CO₂, du CH₄ et du N₂O montre que chacun possède une dynamique propre,
+            façonnée par des processus physiques, chimiques ou microbiologiques spécifiques. Pourtant,
+            observés ensemble, ils forment une trame complexe où écosystèmes, sols, océan et atmosphère
+            interagissent continuellement. Cette vision intégrée est essentielle pour comprendre comment
+            les SCN peuvent contribuer à stabiliser le climat — non seulement en renforçant les puits de
+            carbone, mais aussi en réduisant les émissions microbiennes et en préservant les réservoirs
+            naturels. Les SCN ne sont pas des interventions technologiques isolées&nbsp;: elles reposent
+            sur la connaissance profonde des mécanismes biogéochimiques du système Terre.</p>
+          <p>Bien que chaque gaz réagisse différemment aux changements de température, aux perturbations
+            hydrologiques ou aux usages des terres, les trois sont sensibles aux mêmes grands
+            facteurs&nbsp;: structure des sols, disponibilité en nutriments, régimes hydriques,
+            température et manière dont les humains transforment les territoires. Les mêmes activités
+            humaines peuvent simultanément affecter les trois gaz, souvent dans des directions
+            différentes, ce qui impose une <strong>gestion systémique plutôt que sectorielle</strong>.
+            Les SCN s'appuient sur trois piliers&nbsp;: la capacité des plantes et des sols à stocker le
+            <strong>CO₂</strong>&nbsp;; la <strong>réduction du CH₄</strong> par une gestion fine des
+            régimes hydrologiques&nbsp;; et la <strong>réduction du N₂O</strong> par une gestion plus
+            efficace de l'azote et une meilleure structure des sols.</p>
+
+          <h3 id="s-int-compromis">Compromis et synergies entre les trois gaz</h3>
+          <p>Les SCN doivent composer avec des <strong>compromis inévitables</strong>. Restaurer une zone
+            humide renforce un puits de carbone exceptionnel et favorise une dénitrification complète,
+            mais peut augmenter le CH₄ selon la profondeur de la nappe et la végétation. À l'inverse,
+            assécher un milieu humide réduit le méthane mais provoque la minéralisation rapide de la
+            matière organique, libérant du CO₂ et parfois du N₂O dans les zones de transition. La
+            reforestation est généralement positive pour le carbone, mais une accumulation d'azote dans
+            les sols peut ponctuellement accroître les flux de N₂O. Ces exemples illustrent qu'une
+            approche intégrative, fondée sur la connaissance fine des trois cycles, est indispensable.</p>
+
+          <h3 id="s-int-stabilite">Stabilité écologique et biodiversité</h3>
+          <p>L'un des enseignements les plus marquants est que <strong>la stabilité écologique est souvent
+            plus importante que la maximisation d'un seul service</strong>. Dans un sol riche en carbone,
+            bien structuré et abritant des communautés microbiennes diversifiées, les flux de CO₂, de CH₄
+            et de N₂O sont plus prévisibles et plus proches d'un équilibre naturel. La porosité,
+            l'aération et la capacité de rétention d'eau déterminent la manière dont les processus
+            microbiens interagissent&nbsp;: un sol compacté multiplie les microzones favorables au N₂O,
+            tandis qu'un sol bien structuré facilite la continuité des gradients redox et une
+            dénitrification complète. La diversité végétale stabilise l'hydrologie locale et réduit la
+            variabilité extrême des flux. Les SCN consistent ainsi à <strong>reconstruire des paysages
+            fonctionnels</strong>, capables d'absorber les chocs climatiques, avec des co-bénéfices
+            essentiels&nbsp;: biodiversité, stabilisation des sols, filtration de l'eau, contrôle des
+            inondations et résilience socio-écologique.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📊</span>Un pilier complémentaire, pas un substitut</p>
+            <p>Les SCN ne peuvent à elles seules compenser les émissions issues des combustibles fossiles.
+              Les analyses globales situent leur potentiel autour de <strong>30&nbsp;% des efforts
+              d'atténuation nécessaires d'ici 2050</strong>&nbsp;: un apport significatif, mais
+              insuffisant si les émissions fossiles continuent d'augmenter. Les SCN sont un
+              <strong>pilier complémentaire</strong> d'une politique climatique intégrée, aux côtés de la
+              décarbonation énergétique, des innovations technologiques et des politiques d'adaptation&nbsp;;
+              leur efficacité dépendra de leur mise en œuvre et de leur adaptation aux spécificités
+              régionales.</p>
+          </div>
+        </section>
+
+        <!-- ============================== QUIZ ============================== -->
+        <section class="quiz" aria-labelledby="quiz-h">
+          <h2 id="quiz-h"><span class="num">6.</span>Quiz — questions d'approfondissement<a class="anchor" href="#quiz-h" aria-label="Lien vers cette section">#</a></h2>
+          <p class="quiz__intro">Testez votre compréhension. Réfléchissez d'abord, puis dévoilez la
+            réponse suggérée.</p>
+          <div class="quiz__controls">
+            <button type="button" class="btn btn--ghost" data-quiz-showall>Afficher toutes les réponses</button>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q1-btn" aria-expanded="true" aria-controls="q1-ans">
+              <span class="qnum" aria-hidden="true">1</span>
+              <span class="qtext">Pourquoi une sécheresse peut-elle transformer temporairement une forêt en source de CO₂&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q1-ans" role="region" aria-labelledby="q1-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>La sécheresse réduit fortement la photosynthèse sans diminuer immédiatement la
+                respiration du sol&nbsp;: les flux sortants (respiration, décomposition) l'emportent alors
+                sur les flux entrants, et l'écosystème devient une source nette.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q2-btn" aria-expanded="true" aria-controls="q2-ans">
+              <span class="qnum" aria-hidden="true">2</span>
+              <span class="qtext">Donnez un exemple de rétroaction positive qui amplifie l'accumulation de CO₂ atmosphérique.</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q2-ans" role="region" aria-labelledby="q2-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Le réchauffement des océans réduit leur capacité à dissoudre le CO₂ (eau plus chaude,
+                stratification accrue, mélange vertical diminué)&nbsp;; ils en absorbent moins, ce qui
+                accroît la concentration atmosphérique et réchauffe davantage — une boucle d'amplification.
+                Le réchauffement des sols (respiration microbienne accrue) et la multiplication des
+                incendies en sont d'autres exemples.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q3-btn" aria-expanded="true" aria-controls="q3-ans">
+              <span class="qnum" aria-hidden="true">3</span>
+              <span class="qtext">Pourquoi la restauration d'une zone humide illustre-t-elle bien la notion de compromis entre gaz&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q3-ans" role="region" aria-labelledby="q3-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Elle renforce un puits de carbone exceptionnel et favorise une dénitrification complète
+                (moins de N₂O), mais, selon la profondeur de la nappe et la végétation, elle peut
+                augmenter les émissions de CH₄. Le bilan net dépend donc de la gestion hydrologique fine,
+                et une restauration peut générer un pic initial de méthane avant de se stabiliser.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q4-btn" aria-expanded="true" aria-controls="q4-ans">
+              <span class="qnum" aria-hidden="true">4</span>
+              <span class="qtext">Pourquoi un sol bien structuré et riche en carbone tend-il à émettre moins de N₂O&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q4-ans" role="region" aria-labelledby="q4-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Il offre une meilleure continuité des gradients redox, ce qui augmente la probabilité que
+                la dénitrification atteigne sa phase finale et produise du N₂ (inerte) plutôt que du N₂O.
+                À l'inverse, un sol compacté multiplie les microzones favorables à un relâchement de N₂O.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q5-btn" aria-expanded="true" aria-controls="q5-ans">
+              <span class="qnum" aria-hidden="true">5</span>
+              <span class="qtext">Pourquoi les SCN ne peuvent-elles pas remplacer la décarbonation énergétique&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q5-ans" role="region" aria-labelledby="q5-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Leur potentiel est estimé à environ 30&nbsp;% des efforts d'atténuation nécessaires d'ici
+                2050, les puits sont saturables et non permanents, et ils ne peuvent compenser des
+                émissions fossiles qui continueraient d'augmenter. Les SCN sont un pilier complémentaire,
+                pas un substitut.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="conclusion" aria-labelledby="resume-h">
+          <h2 id="resume-h"><span class="num">7.</span>En résumé<a class="anchor" href="#resume-h" aria-label="Lien vers cette section">#</a></h2>
+          <p>Comprendre les gaz à effet de serre et leurs cycles biogéochimiques est la fondation de
+            tout le cours&nbsp;: c'est ce qui permet d'évaluer, sans naïveté ni excès de pessimisme, ce
+            que les écosystèmes peuvent réellement faire pour le climat.</p>
+          <ul>
+            <li>Le <strong>CO₂</strong> domine par sa persistance (siècles) et son cycle lent réparti entre
+              biosphère, sols et océans (pompes physique et biologique)&nbsp;; les SCN y agissent le plus
+              efficacement, mais les puits sont saturables.</li>
+            <li>Le <strong>CH₄</strong>, produit par la méthanogenèse (voies hydrogénotrophe, acétoclastique,
+              méthylée) et détruit par la méthanotrophie (méthane monooxygénase), est gouverné par
+              l'hydrologie, interagit avec le cycle de l'azote et réagit vite au réchauffement (hausse
+              depuis 2007, dégel du pergélisol).</li>
+            <li>Le <strong>N₂O</strong>, issu de la nitrification et de la dénitrification dans les zones de
+              transition redox, est discret mais très durable et puissant, attaque l'ozone et est
+              intimement lié à l'agriculture et aux excès d'azote.</li>
+            <li>Les trois gaz partagent les mêmes leviers (sols, eau, nutriments)&nbsp;: les SCN exigent une
+              <strong>approche systémique</strong> attentive aux compromis entre carbone, méthane et azote,
+              et à la stabilité écologique.</li>
+            <li>Les SCN sont un <strong>pilier complémentaire</strong> (≈30&nbsp;% du potentiel
+              d'atténuation d'ici 2050), jamais un substitut à la décarbonation.</li>
+          </ul>
+          <div class="reflection">
+            <p class="reflection__title"><span aria-hidden="true">🧠</span> À vous de réfléchir</p>
+            <p>On vous propose de restaurer une tourbière drainée afin d'en faire un puits de carbone.
+              Quels processus microbiens devez-vous surveiller pour éviter de transformer un gain de CO₂ en
+              perte sous forme de CH₄&nbsp;? Comment la gestion du niveau de la nappe phréatique influence-t-elle
+              l'équilibre entre méthanogenèse et méthanotrophie&nbsp;? Et pourquoi un suivi sur plusieurs
+              années est-il indispensable avant de conclure que l'intervention est bénéfique pour le climat&nbsp;?</p>
+          </div>
+        </section>
+
+        <nav class="lecture-nav" aria-label="Navigation entre les leçons">
+          <a class="prev" href="index.html">
+            <span class="dir">← Accueil</span>
+            <span class="ttl">Tous les modules</span>
+          </a>
+          <a class="next" href="module2.html">
+            <span class="dir">Module 2 →</span>
+            <span class="ttl">Le potentiel des solutions climatiques naturelles</span>
+          </a>
+        </nav>
+      </article>
+
+      <!-- Sommaire -->
+      <aside class="toc" aria-label="Sommaire de la leçon">
+        <h2>Sur cette page</h2>
+        <nav>
+          <ol>
+            <li><a href="#s-cycles">Les cycles des GES</a></li>
+            <li><a href="#s-co2">Le dioxyde de carbone</a></li>
+            <li><a href="#s-ch4">Le méthane</a></li>
+            <li><a href="#s-n2o">Le protoxyde d'azote</a></li>
+            <li><a href="#s-integration">Intégrer les cycles</a></li>
+            <li><a href="#quiz-h">Quiz</a></li>
+            <li><a href="#resume-h">En résumé</a></li>
+          </ol>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="commentaires.html">Vous avez un commentaire&nbsp;?</a>
+        <a href="index.html">Accueil</a>
+        <a href="module2.html">Module suivant</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

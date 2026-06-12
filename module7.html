@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 7 — Les solutions climatiques naturelles en agriculture</title>
+  <meta name="description" content="Santé des sols et stockage du carbone agricole : non-labour, cultures de couverture, rotations, fertilisation 4R, biochar, agroforesterie, méthane entérique et gestion des fumiers, saturation du carbone et contraintes d'adoption.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="lecture-layout">
+      <article class="lecture-body">
+        <header class="lecture-head">
+          <p class="eyebrow">Module 7 · Agriculture</p>
+          <h1 class="lecture-title">Les solutions climatiques naturelles en agriculture</h1>
+          <div class="lecture-meta">
+            <span class="chip">🌾 Santé des sols</span>
+            <span class="chip">💨 CO₂ · CH₄ · N₂O</span>
+            <span class="chip">🔄 Pratiques &amp; limites</span>
+          </div>
+        </header>
+
+        <div class="intro-card">
+          <p class="intro-label">Présentation du module</p>
+          <p>L'agriculture occupe une place centrale dans le cycle du carbone. Depuis plus d'un siècle,
+            l'intensification a profondément transformé les sols&nbsp;: une proportion importante — souvent
+            entre 30 et 50&nbsp;% — du carbone organique initialement présent dans les sols agricoles a été
+            relâchée sous forme de CO₂. Labour intensif, monoculture, drainage des terres organiques,
+            érosion et réduction du couvert végétal ont agi en synergie pour accélérer l'oxydation de la
+            matière organique. Le résultat est double&nbsp;: une perte de fertilité et une contribution
+            accrue de l'agriculture aux émissions de gaz à effet de serre.</p>
+          <p>Ce module explore comment cette dégradation crée paradoxalement un <strong>espace de
+            restauration</strong>. En réduisant les perturbations du sol, en couvrant les terres, en
+            diversifiant les rotations, en ajustant la fertilisation, en intégrant des arbres et en
+            réduisant le méthane de l'élevage, les agroécosystèmes peuvent redevenir des puits de carbone et
+            des systèmes plus résilients. Nous examinerons les pratiques, leur efficacité comparée, mais
+            aussi leurs limites&nbsp;: saturation du carbone, réversibilité, contraintes d'adoption et défis
+            de mesure.</p>
+        </div>
+
+        <section class="objectives" aria-labelledby="obj-h">
+          <h2 id="obj-h" class="objectives__title"><span aria-hidden="true">🎯</span> Objectifs d'apprentissage</h2>
+          <p>À la fin de ce module, vous serez en mesure de&nbsp;:</p>
+          <ul>
+            <li>expliquer comment l'agriculture émet du CO₂, du CH₄ et du N₂O, et pourquoi les sols dégradés offrent un fort potentiel de restauration&nbsp;;</li>
+            <li>décrire les pratiques de gestion du sol — non-labour, cultures de couverture, rotations diversifiées, amendements organiques — qui restaurent le carbone&nbsp;;</li>
+            <li>justifier le principe des «&nbsp;4B / 4R&nbsp;» de la fertilisation azotée et son effet sur les émissions de N₂O&nbsp;;</li>
+            <li>caractériser le rôle du biochar et de l'agroforesterie comme leviers de séquestration durable&nbsp;;</li>
+            <li>distinguer les leviers de réduction du méthane entérique et de la gestion des fumiers&nbsp;;</li>
+            <li>discuter la saturation du carbone, la réversibilité et les contraintes d'adoption qui limitent les SCN agricoles.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="s-intro">
+          <h2 id="s-intro"><span class="num">1.</span>Agriculture, climat et dégradation des sols<a class="anchor" href="#s-intro" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'agriculture occupe une place centrale dans les grands cycles biogéochimiques de la planète, et
+            plus particulièrement dans le cycle du carbone. Depuis plus d'un siècle, l'intensification agricole
+            a profondément transformé les paysages, les sols et la dynamique du carbone, entraînant une perte
+            marquée des stocks organiques accumulés sur des milliers d'années. Cette perte n'est pas
+            marginale&nbsp;: les estimations montrent qu'une proportion importante — souvent entre <strong>30
+            et 50&nbsp;%</strong> — du carbone initialement présent dans les sols agricoles a été relâchée sous
+            forme de CO₂ depuis l'avènement de l'agriculture industrielle. Labour intensif, monoculture,
+            drainage des terres organiques, érosion et réduction du couvert végétal ont agi en synergie pour
+            accélérer l'oxydation de la matière organique. Le résultat est double&nbsp;: une diminution de la
+            fertilité des sols et une contribution accrue de l'agriculture aux émissions anthropiques de gaz à
+            effet de serre.</p>
+          <p>Aujourd'hui, l'agriculture est responsable d'une part importante des émissions globales de GES,
+            non seulement par le CO₂ issu de la perte de carbone des sols, mais aussi par le <strong>méthane
+            (CH₄)</strong> provenant de la fermentation entérique des ruminants et de la gestion des fumiers, et
+            par le <strong>protoxyde d'azote (N₂O)</strong>, gaz très puissant émis surtout à la suite de la
+            fertilisation azotée. Le drainage des milieux humides pour en faire des terres productives en est
+            un exemple particulièrement problématique&nbsp;: en abaissant la nappe phréatique, il augmente
+            l'aération du sol, accélère la décomposition de la matière organique et provoque d'intenses flux de
+            CO₂ et de N₂O. De tels systèmes, jadis de véritables puits de carbone, deviennent des sources
+            substantielles de GES.</p>
+          <p>Malgré la dégradation marquée des sols, l'agriculture moderne a réussi à maintenir, voire à
+            augmenter, les rendements des cultures et des élevages, grâce aux avancées en amélioration
+            génétique, en mécanisation et en gestion agrochimique. Toutefois, ces gains reposent souvent sur
+            des intrants externes — fertilisants synthétiques, pesticides, énergie fossile — dont l'utilisation
+            croissante s'accompagne elle-même d'émissions de GES et de coûts environnementaux importants. Les
+            systèmes agricoles actuels produisent donc davantage, mais au prix d'une dépendance accrue aux
+            intrants et d'une vulnérabilité croissante des sols, qui continuent à perdre leur matière organique
+            et leur capacité à supporter une production durable.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📘</span>Un «&nbsp;espace&nbsp;» de restauration</p>
+            <p>La réduction historique des stocks de carbone crée un <strong>espace</strong> dans lequel la
+              matière organique peut être restaurée, offrant un potentiel d'atténuation mesurable et durable
+              — à condition que les pratiques soient adaptées et maintenues suffisamment longtemps. Non-labour,
+              cultures de couverture, rotations diversifiées, fertilisation améliorée, biochar, gestion des
+              pâturages et agroforesterie constituent autant de leviers qui peuvent, individuellement ou en
+              combinaison, transformer les agroécosystèmes en SCN efficaces.</p>
+          </div>
+
+          <p>Ces solutions ne sont pas exemptes de défis. Les bénéfices potentiels varient selon les
+            conditions pédoclimatiques, l'histoire d'usage du sol, les espèces cultivées et les techniques
+            employées. Plusieurs pratiques ne déploient leur plein potentiel qu'après plusieurs années, et leur
+            efficacité demeure sensible aux impacts des changements climatiques, qui peuvent modifier la
+            dynamique des flux de CO₂, de CH₄ et de N₂O. De plus, l'adoption à large échelle demeure
+            limitée&nbsp;: contraintes économiques, incertitudes techniques, réticence à adopter des pratiques
+            perçues comme risquées ou moins productives, et insuffisance de soutien institutionnel freinent
+            leur mise en place. À cela s'ajoute un enjeu majeur de mesure et de suivi des stocks de carbone et
+            des émissions, qui nécessite des données de haute résolution spatiale et temporelle, encore trop
+            rares.</p>
+          <p>Dans ce contexte, l'agriculture apparaît comme un secteur clé pour la transition climatique.
+            L'intégration de SCN en milieu agricole peut contribuer significativement aux objectifs nationaux
+            et internationaux d'atténuation, tout en améliorant la santé des sols, la résilience des systèmes
+            alimentaires et la biodiversité associée. La compréhension des dynamiques carbone–GES et des
+            pratiques permettant de les moduler constitue donc le fondement des sections qui suivent.</p>
+        </section>
+
+        <section aria-labelledby="s-dynamiques">
+          <h2 id="s-dynamiques"><span class="num">2.</span>Les dynamiques carbone–GES des systèmes agricoles<a class="anchor" href="#s-dynamiques" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les systèmes agricoles constituent des environnements biogéochimiques complexes où s'entremêlent
+            les cycles du carbone, de l'azote, de l'eau et de l'énergie. Contrairement aux forêts ou aux
+            milieux naturels, les agroécosystèmes sont caractérisés par une <strong>perturbation
+            chronique</strong>&nbsp;: labour, récolte, fertilisation, pâturage, drainage, amendement et parfois
+            irrigation. Chacune de ces interventions a des effets marqués sur la dynamique du carbone du sol et
+            sur les émissions de CO₂, de CH₄ et de N₂O. Saisir le potentiel et les limites des SCN agricoles
+            suppose donc de comprendre comment ces processus interagissent.</p>
+          <p>Au cœur de ces dynamiques se trouve la matière organique du sol, qui détermine la fertilité, la
+            structure, la rétention de l'eau et la biodiversité microbienne. Cette matière organique est
+            continuellement décomposée par les microorganismes, libérant du CO₂. Lorsque le labour perturbe le
+            sol, cette décomposition s'accélère&nbsp;: l'aération augmente, les agrégats sont brisés et la
+            matière organique protégée se trouve exposée à l'activité microbienne. Chaque perturbation
+            constitue ainsi une «&nbsp;impulsion&nbsp;» de respiration microbienne qui transforme plus
+            rapidement le carbone organique en CO₂ — ce qui explique pourquoi l'agriculture intensive a
+            fortement réduit les stocks de carbone du sol.</p>
+          <p>Les pertes ne proviennent pas uniquement de la respiration microbienne. L'<strong>érosion</strong>,
+            exacerbée par la monoculture et l'absence de couverture végétale, exporte physiquement de grandes
+            quantités de matière organique vers les cours d'eau, où elle sera ultérieurement minéralisée. De
+            son côté, le <strong>drainage des terres organiques</strong> dessèche des horizons riches en
+            carbone, ce qui augmente énormément la décomposition et génère des émissions intenses de CO₂ et de
+            N₂O, souvent irréversibles à l'échelle de plusieurs décennies.</p>
+          <p>Aux côtés du carbone, l'azote joue un rôle essentiel dans les flux de GES. La fertilisation
+            azotée, minérale ou organique, alimente la <strong>nitrification</strong> et la
+            <strong>dénitrification</strong>, deux voies microbiennes qui produisent du N₂O, gaz environ
+            <strong>300&nbsp;fois plus réchauffant que le CO₂</strong> à horizon centenaire. Les émissions de
+            N₂O sont particulièrement élevées dans les sols humides, compactés, ou lorsque les apports d'azote
+            dépassent les besoins des cultures. Le CH₄, quant à lui, est principalement émis par les ruminants
+            via la fermentation entérique et par la gestion des fumiers&nbsp;; dans les systèmes humides comme
+            les rizières, des zones anoxiques propices à la méthanogenèse en génèrent aussi d'importantes
+            quantités. Les sols bien drainés peuvent agir comme puits de méthane, mais cette capacité demeure
+            limitée dans les systèmes intensifs.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🧱</span>La saturation du carbone</p>
+            <p>Les sols possèdent une capacité <strong>finie</strong> à stabiliser la matière organique&nbsp;:
+              colloïdes argileux, complexes organo-minéraux et micro-agrégats fournissent des sites où le
+              carbone est protégé de la décomposition. Lorsque ces sites sont saturés, les gains additionnels
+              deviennent de plus en plus difficiles à obtenir. Les sols à longue histoire agricole —
+              typiquement appauvris — offrent cependant un espace de stockage encore important, ce qui en fait
+              des candidats prometteurs pour la restauration du carbone.</p>
+          </div>
+
+          <p>Les changements climatiques modifient ces dynamiques&nbsp;: la hausse des températures accélère
+            la respiration du sol et les émissions de CO₂&nbsp;; les sécheresses prolongées réduisent
+            temporairement les émissions de N₂O mais favorisent des «&nbsp;pulses&nbsp;» intenses lors des
+            ré-humectations&nbsp;; et le réchauffement peut augmenter la production de CH₄ dans les élevages si
+            la physiologie digestive des animaux ou la gestion du fumier n'est pas adaptée. En somme, les
+            systèmes agricoles sont tiraillés entre leurs pertes historiques de carbone, leurs émissions
+            continues de GES et un potentiel de restauration substantiel&nbsp;; le potentiel d'atténuation
+            dépend de plus en plus de la capacité des systèmes à s'adapter à un climat changeant.</p>
+        </section>
+
+        <section aria-labelledby="s-sol">
+          <h2 id="s-sol"><span class="num">3.</span>Les pratiques de gestion du sol<a class="anchor" href="#s-sol" aria-label="Lien vers cette section">#</a></h2>
+          <p>La restauration du carbone des sols agricoles repose en grande partie sur la manière dont les
+            sols sont gérés au quotidien. Contrairement aux approches technologiques d'atténuation, les SCN
+            agricoles s'appuient directement sur des processus biologiques et physicochimiques intrinsèques au
+            sol&nbsp;: accumulation de matière organique, stabilisation du carbone dans les complexes
+            argilo-humiques, amélioration de la structure des agrégats et augmentation de l'activité racinaire.
+            Les pratiques décrites ici représentent les principaux leviers permettant de renforcer ces
+            processus, et constituent le socle de toute stratégie agricole d'atténuation.</p>
+
+          <h3 id="s-sol-labour">Suppression du labour</h3>
+          <p>Le labour est historiquement l'une des pratiques les plus intensives et les plus destructrices
+            pour les stocks de carbone du sol. En brisant les agrégats, en aérant fortement les horizons
+            superficiels et en exposant la matière organique à l'activité microbienne, il augmente
+            significativement les émissions de CO₂. La suppression du labour (<strong>no-till</strong>) ou sa
+            réduction progressive (<em>minimum tillage</em>) protège au contraire la matière organique en
+            favorisant la stabilité des agrégats et en maintenant des microenvironnements où le carbone demeure
+            difficilement accessible aux microorganismes oxydants.</p>
+          <p>Les systèmes sans labour présentent aussi d'autres avantages&nbsp;: réduction de l'érosion,
+            amélioration de la capacité de rétention en eau, augmentation de la porosité biologique et
+            stimulation des réseaux fongiques mycorhiziens. Toutefois, ces bénéfices ne se manifestent
+            pleinement qu'après plusieurs années, car l'augmentation nette du carbone est souvent lente et
+            dépend étroitement du climat, de la texture des sols et des résidus laissés en surface. Malgré ces
+            nuances, le non-labour demeure l'une des pratiques les plus robustes pour la santé des sols.</p>
+
+          <h3 id="s-sol-couverture">Résidus, cultures de couverture et rotations</h3>
+          <p>Les <strong>cultures de couverture</strong> — légumineuses, graminées, crucifères — augmentent
+            l'apport de biomasse racinaire et aérienne tout au long de l'année, évitent un sol nu en
+            morte-saison, réduisent l'érosion et le ruissellement, augmentent la biodiversité microbienne et
+            limitent les pertes d'azote par lessivage. Les résidus laissés en surface ou incorporés
+            nourrissent la matière organique labile et stable, source de carbone essentielle à long terme.
+            Combinées au non-labour, ces pratiques voient leurs effets de séquestration se renforcer
+            mutuellement&nbsp;; les légumineuses, en particulier, fixent l'azote atmosphérique, réduisant la
+            dépendance aux fertilisants synthétiques et les émissions de N₂O associées.</p>
+          <p>Les <strong>rotations diversifiées</strong> constituent une autre pierre angulaire des systèmes
+            climato-intelligents. Le passage d'une monoculture continue à des rotations intégrant différentes
+            familles botaniques, des légumineuses et des <strong>prairies temporaires</strong> stimule la
+            diversité microbienne du sol, réduit la pression des ravageurs et des maladies et enrichit le
+            profil de la matière organique. Grâce à leurs systèmes racinaires profonds et à leur forte
+            biomasse, les prairies temporaires et les fourrages accumulent du carbone dans les horizons
+            supérieurs et intermédiaires&nbsp;; leur intégration dans des rotations céréalières peut conduire à
+            des augmentations substantielles du carbone organique tout en diminuant les besoins en intrants
+            azotés.</p>
+
+          <h3 id="s-sol-amendements">Amendements organiques et rehumectation</h3>
+          <p>L'ajout d'<strong>amendements organiques</strong> — fumiers, composts, digestats — restaure
+            directement la matière organique, améliore la structure du sol et stimule l'activité microbienne.
+            Leur efficacité dépend toutefois de leur composition et de leur mode d'application. Les composts
+            stabilisés offrent généralement un meilleur ratio carbone stable&nbsp;/&nbsp;carbone labile que les
+            fumiers bruts, ce qui les rend plus efficaces pour le stockage à long terme&nbsp;; les digestats
+            issus de la biométhanisation recyclent bien les nutriments, mais peuvent amplifier les émissions de
+            N₂O s'ils sont mal gérés. Une fertilisation organique bien équilibrée, combinée au non-labour et
+            aux cultures de couverture, augmente donc le carbone tout en limitant les émissions liées à
+            l'azote.</p>
+          <p>Dans les régions où des terres tourbeuses ont été drainées, la <strong>rehumectation</strong>
+            (<em>rewetting</em>) offre un potentiel considérable&nbsp;: en relevant la nappe phréatique et en
+            restaurant les conditions hydriques originales, elle réduit l'oxydation de la matière organique
+            profonde et donc les pertes massives de CO₂ et de N₂O. Même si cette pratique peut s'accompagner
+            d'une hausse du CH₄, l'effet net sur le climat est généralement positif, car les émissions de CO₂
+            évitées sont très élevées. La rehumectation figure parmi les options les plus efficaces dans les
+            terres organiques à dégradation avancée.</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 1.</span>Effet indicatif des principales pratiques sur le carbone du sol et les flux de N₂O et de CH₄.</caption>
+              <thead>
+                <tr><th scope="col">Pratique</th><th scope="col">Carbone du sol</th><th scope="col">N₂O</th><th scope="col">CH₄</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Non-labour (no-till)</td><td>↑ (lent)</td><td>≈ / ↓</td><td>≈</td></tr>
+                <tr><td>Cultures de couverture</td><td>↑</td><td>↓ (légumineuses)</td><td>≈</td></tr>
+                <tr><td>Rotations + prairies temporaires</td><td>↑↑</td><td>↓</td><td>≈</td></tr>
+                <tr><td>Amendements organiques</td><td>↑</td><td>↑ si mal gérés</td><td>≈</td></tr>
+                <tr><td>Fertilisation 4R optimisée</td><td>≈</td><td>↓↓</td><td>≈</td></tr>
+                <tr><td>Rehumectation des terres organiques</td><td>↑ (CO₂ évité)</td><td>↓↓</td><td>↑</td></tr>
+                <tr><td>Biochar</td><td>↑↑ (stable)</td><td>↓ possible</td><td>≈</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <aside class="mcq-set" aria-labelledby="mcq-h">
+          <h2 id="mcq-h" class="mcq-set__title"><span aria-hidden="true">✅</span> Vérifiez vos acquis</h2>
+          <p class="mcq-set__intro">Choisissez une réponse, puis vérifiez-la.</p>
+          <div class="mcq" data-answer="b" data-explain="En brisant les agrégats et en aérant le sol, le labour expose la matière organique protégée à l'activité microbienne, accélérant sa décomposition en CO₂. Le non-labour préserve cette protection.">
+            <fieldset>
+              <legend class="mcq__q">Pourquoi le labour augmente-t-il les émissions de CO₂ du sol&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m7a" value="a"><span>Parce qu'il enfouit les résidus trop profondément pour qu'ils se décomposent.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m7a" value="b"><span>Parce qu'il brise les agrégats et expose la matière organique protégée aux microorganismes.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m7a" value="c"><span>Parce qu'il réduit l'activité microbienne du sol.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="c" data-explain="L'approche des « 4B / 4R » — bonne source, bonne dose, bon moment, bon emplacement — ajuste l'azote aux besoins réels de la culture, réduisant le surplus qui alimente la nitrification et la dénitrification, donc les émissions de N₂O.">
+            <fieldset>
+              <legend class="mcq__q">Que vise l'approche des «&nbsp;4B / 4R&nbsp;» de la fertilisation&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m7b" value="a"><span>Augmenter systématiquement les doses d'azote pour maximiser le rendement.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m7b" value="b"><span>Remplacer les engrais minéraux par du biochar.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m7b" value="c"><span>Appliquer la bonne source, à la bonne dose, au bon moment, au bon emplacement, pour réduire le N₂O.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="a" data-explain="Le 3-nitrooxypropanol (3-NOP) inhibe spécifiquement une enzyme clé de la méthanogenèse et peut réduire les émissions entériques de 20 à 40 % sans nuire à la santé ni à la productivité animale.">
+            <fieldset>
+              <legend class="mcq__q">Comment l'additif 3-NOP réduit-il le méthane entérique&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m7c" value="a"><span>En inhibant une enzyme clé de la méthanogenèse dans le rumen.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m7c" value="b"><span>En supprimant complètement la flore microbienne du rumen.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m7c" value="c"><span>En augmentant la quantité de fibres indigestes dans la ration.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+        </aside>
+
+        <section aria-labelledby="s-emergentes">
+          <h2 id="s-emergentes"><span class="num">4.</span>Biochar, agroforesterie et approches de pointe<a class="anchor" href="#s-emergentes" aria-label="Lien vers cette section">#</a></h2>
+          <p>Si les pratiques classiques de gestion des sols constituent le socle des SCN agricoles, de
+            nouvelles approches émergent pour renforcer la séquestration, améliorer l'efficacité des systèmes et
+            diminuer les émissions. Ces technologies ne sont pas uniformément applicables&nbsp;: leur
+            efficacité dépend du contexte pédoclimatique, de l'historique du sol et des capacités
+            technico-économiques des producteurs. Elles complètent néanmoins le portefeuille de solutions
+            nécessaires à une agriculture climato-intelligente.</p>
+          <p>Le <strong>biochar</strong> (biocharbon) s'est imposé comme l'un des amendements les plus
+            prometteurs. Issu de la <strong>pyrolyse</strong> de résidus organiques — biomasse forestière,
+            résidus de cultures, déchets agricoles —, il possède une structure aromatique hautement stable qui
+            lui confère une résistance remarquable à la décomposition microbienne. Contrairement à la matière
+            organique fraîche ou aux composts, dont une fraction importante est rapidement minéralisée, le
+            biochar peut demeurer dans le sol pendant des siècles, voire des millénaires.</p>
+          <p>Son efficacité repose sur plusieurs mécanismes complémentaires&nbsp;: amélioration de la rétention
+            en eau, augmentation de la porosité, stimulation de certains groupes microbiens bénéfiques, et
+            capture de nutriments qui seraient autrement perdus par lixiviation. Dans les sols dégradés, acides
+            ou pauvres en matière organique, il peut augmenter la productivité tout en améliorant la résilience
+            hydrique et nutritionnelle des cultures. Ses bénéfices dépendent toutefois fortement du type de
+            biochar, de la matière première, de la température de pyrolyse et du taux d'application&nbsp;; les
+            coûts de production et les défis logistiques limitent parfois son adoption à grande échelle.</p>
+          <p>L'<strong>agroforesterie</strong> — brise-vent, haies brise-neige, bandes riveraines boisées,
+            cultures intercalaires sylvoarables, systèmes sylvopastoraux — combine production agricole et
+            bénéfices écologiques. Grâce à leurs systèmes racinaires profonds et à leur biomasse aérienne
+            importante, les arbres agissent comme des réservoirs de carbone qui complètent et renforcent la
+            séquestration du sol. Ces systèmes sont particulièrement efficaces sur les sols dégradés ou
+            érodés&nbsp;: les haies réduisent la vitesse du vent et le ruissellement, les alignements créent des
+            zones tampons thermiques et hydriques contre les vagues de chaleur et la sécheresse, et les
+            systèmes sylvopastoraux combinent pâturage et arbres en augmentant la productivité fourragère.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🌱</span>Restaurer les sites dégradés et les pâturages</p>
+            <p>Friches, terres abandonnées et sols dégradés offrent une opportunité majeure&nbsp;: leur capacité
+              de stockage reste largement inutilisée, donc les gains potentiels y sont élevés. La restauration
+              écologique (plantation d'espèces adaptées, amendements organiques, stabilisation des sols)
+              rétablit aussi la biodiversité fonctionnelle et la résilience aux stress climatiques. De même, une
+              <strong>gestion adaptative des pâturages</strong> — pâturage tournant alternant broutement et
+              repos, introduction de légumineuses, intensification écologique (plus de productivité sans hausse
+              des intrants) — peut transformer des prairies surpâturées en véritables puits de carbone.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-elevage">
+          <h2 id="s-elevage"><span class="num">5.</span>Élevage et méthane&nbsp;: leviers d'atténuation<a class="anchor" href="#s-elevage" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'élevage occupe une place majeure dans les systèmes agricoles mondiaux, tant par son importance
+            économique et alimentaire que par son rôle dans les émissions de GES. Parmi ces gaz, le méthane
+            issu de la <strong>fermentation entérique</strong> des ruminants mérite une attention
+            particulière&nbsp;: il représente une part considérable de l'empreinte climatique du secteur. Sa
+            formation résulte d'un processus microbien propre aux systèmes digestifs spécialisés des bovins,
+            ovins et caprins, qui dégradent des fibres végétales autrement non digestibles par les humains.
+            Cette capacité biologique explique la centralité des ruminants dans les systèmes alimentaires, mais
+            entraîne aussi des émissions substantielles de CH₄, gaz au pouvoir réchauffant très élevé à court
+            terme.</p>
+          <p>La fermentation entérique résulte d'une symbiose entre l'animal et une communauté microbienne
+            comprenant des <strong>méthanogènes</strong>, archées qui utilisent l'hydrogène produit lors de la
+            digestion pour réduire le CO₂ en méthane. Ce processus est inévitable dans la physiologie des
+            ruminants, mais son intensité varie considérablement selon la génétique de l'animal, la composition
+            de son alimentation, son état de santé, le type de fourrage consommé et la gestion globale du
+            troupeau. Les bovins, du fait de leur taille et de leur régime riche en fibres, constituent le
+            principal contributeur aux émissions de méthane entérique.</p>
+          <p>Au-delà de la fermentation entérique, la <strong>gestion des fumiers et lisiers</strong> contribue
+            aux émissions. Le stockage liquide (fosses, bassins, lagunes) crée des conditions anaérobies
+            favorisant la méthanogenèse&nbsp;; le stockage solide (litières accumulées, composts bien aérés)
+            produit moins de CH₄ mais peut accroître le N₂O si l'humidité, la température ou l'aération sont mal
+            contrôlées. Cet arbitrage entre CH₄ et N₂O illustre bien la nécessité de stratégies intégrées, où
+            réduire un gaz ne doit pas se faire au détriment d'un autre.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🐄</span>Trois grands leviers</p>
+            <p>La <strong>sélection génétique</strong> favorise des animaux au microbiote plus efficace,
+              produisant moins d'hydrogène et donc moins de méthane par unité de fourrage ingéré. La
+              <strong>nutrition</strong> — ensilage de qualité, rations plus digestibles, suppléments (huiles
+              végétales, tannins condensés, additifs inhibiteurs comme le <strong>3-nitrooxypropanol
+              (3-NOP)</strong>, qui inhibe une enzyme clé de la méthanogenèse et réduit le CH₄ de
+              <strong>20 à 40&nbsp;%</strong> sans nuire à la santé ni à la productivité) — agit directement sur
+              la méthanogenèse. Enfin, la <strong>gestion des troupeaux</strong> (meilleure santé, reproduction
+              efficace, réduction des animaux improductifs, pâturage tournant) réduit les émissions par
+              kilogramme de lait ou de viande produit.</p>
+          </div>
+
+          <p>Malgré ces leviers, les changements climatiques risquent d'influencer la dynamique du méthane. Le
+            stress thermique augmente la respiration et la consommation d'eau des animaux et peut modifier la
+            digestion ainsi que la composition du microbiote ruminal, conduisant à des hausses de méthane si
+            l'alimentation n'est pas ajustée&nbsp;; de plus, les températures élevées favorisent la
+            méthanogenèse dans les fosses à lisier, d'où l'intérêt de solutions techniques comme la couverture
+            des fosses ou la capture du biogaz. Aucune intervention isolée ne suffit&nbsp;: c'est la
+            combinaison coordonnée des leviers — alimentation optimisée, additifs, gestion du fumier, sélection
+            génétique, pâturage régénératif — qui permet une réduction significative, à inscrire dans un cadre
+            qui tient compte de la compétitivité économique et de la sécurité alimentaire.</p>
+        </section>
+
+        <section aria-labelledby="s-potentiel">
+          <h2 id="s-potentiel"><span class="num">6.</span>Potentiel, fertilisation 4R et hiérarchisation<a class="anchor" href="#s-potentiel" aria-label="Lien vers cette section">#</a></h2>
+          <p>Évaluer le potentiel des SCN agricoles suppose d'articuler trois dimensions&nbsp;: la quantité de
+            carbone que les sols peuvent réellement stocker, la réduction potentielle des émissions de CH₄ et de
+            N₂O, et l'efficacité comparative des pratiques selon les contextes pédoclimatiques. Contrairement à
+            la foresterie, où les gains de carbone sont substantiels mais lents, l'agriculture offre un
+            potentiel parfois moindre par hectare, mais une <strong>vitesse de réponse rapide</strong>&nbsp;:
+            les sols ayant perdu beaucoup de carbone au cours du siècle dernier présentent un déficit que des
+            pratiques appropriées peuvent commencer à combler en quelques années seulement.</p>
+          <p>Les méta-analyses montrent que certaines interventions se distinguent par leur efficacité
+            supérieure&nbsp;: conservation des sols, rotations diversifiées, gestion optimisée des nutriments,
+            cultures de couverture et amendements organiques. L'absence de labour, combinée aux cultures de
+            couverture, figure parmi les stratégies les plus solides, générant des gains mesurables sur des
+            horizons de <strong>cinq à quinze ans</strong>&nbsp;; mais ces bénéfices sont fortement modulés par
+            la texture du sol et le climat — les sols argileux ou limoneux répondant souvent mieux que les sols
+            sableux, où la matière organique est moins facilement stabilisée. Les rotations intégrant prairies
+            temporaires ou légumineuses offrent un potentiel particulièrement élevé, car elles augmentent la
+            profondeur d'incorporation du carbone et l'efficacité de l'azote.</p>
+          <p>Le <strong>biochar</strong>, bien qu'il ne soit pas applicable partout pour des raisons
+            économiques, se classe parmi les solutions à haut potentiel&nbsp;: sa stabilité exceptionnelle fait
+            qu'une large fraction du carbone appliqué est conservée pendant des décennies, voire des siècles. De
+            leur côté, la <strong>rehumectation</strong> des terres organiques et la gestion améliorée des
+            fumiers ont un fort potentiel là où les émissions de CO₂, de CH₄ et de N₂O sont importantes, tandis
+            que l'<strong>agroforesterie</strong> se démarque par son potentiel à long terme, malgré une mise
+            en place plus lente et des contraintes foncières.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🌾</span>La fertilisation azotée «&nbsp;4B / 4R&nbsp;»</p>
+            <p>Certaines pratiques ciblent avant tout la réduction des émissions plutôt que l'accumulation de
+              carbone. La fertilisation azotée optimisée — l'approche des <strong>«&nbsp;4B&nbsp;»</strong>
+              (bonne source, bonne dose, bon moment, bon emplacement) — est l'un des moyens les plus efficaces
+              de réduire les émissions de N₂O. En adaptant les apports aux besoins réels de la culture et en
+              utilisant des <strong>inhibiteurs de nitrification</strong>, on diminue significativement les
+              émissions tout en réduisant les coûts d'intrants.</p>
+          </div>
+
+          <p>L'un des aspects les plus importants — mais les moins immédiatement visibles — réside dans les
+            <strong>interactions entre pratiques</strong>. Les systèmes répondent souvent de manière non
+            linéaire&nbsp;: une pratique isolée peut produire des effets modestes, mais un système combinant
+            suppression du labour, cultures de couverture, rotations diversifiées, biochar et fertilisation
+            organique peut générer des gains bien supérieurs à la somme de ses parties. Cette synergie est
+            essentielle pour atteindre les niveaux d'atténuation nécessaires aux objectifs nationaux et
+            internationaux&nbsp;; le potentiel réel dépend donc étroitement du contexte local, de la
+            combinaison des pratiques et de la durée de mise en œuvre.</p>
+        </section>
+
+        <section aria-labelledby="s-limites">
+          <h2 id="s-limites"><span class="num">7.</span>Limites&nbsp;: saturation, réversibilité et adoption<a class="anchor" href="#s-limites" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les SCN agricoles reposent sur des processus biologiques dynamiques et sensibles aux
+            perturbations&nbsp;: elles offrent un potentiel substantiel, mais ne constituent pas des solutions
+            infinies ni uniformément applicables. La <strong>saturation du carbone</strong> impose une
+            contrainte biophysique incontournable&nbsp;: la fraction du carbone protégée dans les complexes
+            argilo-humiques et les agrégats est limitée par la texture, la minéralogie et la structure du sol.
+            Dans un sol dégradé, cet espace de stabilisation reste largement disponible, permettant des gains
+            rapides dans les premières années&nbsp;; mais à mesure que les stocks se reconstituent, le taux de
+            séquestration ralentit et finit par atteindre un plateau. Les SCN agricoles constituent donc une
+            fenêtre d'opportunité, limitée dans le temps, pour récupérer les pertes historiques — non un puits
+            que l'on pourrait alimenter indéfiniment.</p>
+          <p>La <strong>réversibilité</strong> ajoute une dimension temporelle critique&nbsp;: contrairement aux
+            puits géologiques ou technologiques, les puits biologiques peuvent être rapidement inversés. Un
+            retour au labour intensif après une longue période de non-labour, ou une sécheresse sévère suivie
+            d'une pluie intense, peuvent libérer en une seule saison une part importante du carbone accumulé sur
+            dix ou vingt ans. Les terres organiques drainées illustrent bien cette vulnérabilité&nbsp;: des
+            stocks accumulés pendant des millénaires peuvent être oxydés en quelques décennies. À cela
+            s'ajoutent les <strong>risques climatiques</strong>&nbsp;: le réchauffement stimule la respiration
+            du sol et réduit l'efficacité des pratiques, tandis que l'alternance de sécheresses et d'humidité
+            extrême amplifie les émissions non linéaires de N₂O.</p>
+          <p>Les SCN agricoles présentent aussi d'importantes <strong>limites socioéconomiques</strong>.
+            Certaines pratiques requièrent des investissements en équipement, en temps ou en formation que tous
+            les producteurs ne peuvent supporter&nbsp;; d'autres impliquent des changements structurels
+            (pâturage tournant, cultures de couverture, planification agroforestière). Bien qu'elles offrent des
+            bénéfices à long terme, elles peuvent présenter des risques de rendement à court terme, ce qui
+            incite plusieurs agriculteurs à maintenir les systèmes conventionnels. Les assurances récolte,
+            souvent structurées pour protéger les approches conventionnelles, réduisent encore les incitations à
+            innover, et les subventions demeurent fréquemment orientées vers l'intensification conventionnelle.</p>
+          <p>Un autre défi majeur concerne la <strong>permanence</strong>. Même si certaines pratiques stockent
+            du carbone pendant une ou deux décennies, cette permanence dépend d'une continuité dans la gestion,
+            difficile à garantir lorsque les exploitations changent de propriétaires, de cultures ou de
+            stratégies économiques. Les plateformes de crédits carbone exigent des garanties de permanence et
+            d'<strong>additionnalité</strong> que le secteur agricole peine à fournir. Enfin, l'incertitude
+            scientifique — variabilité spatiotemporelle des sols, sensibilité des modèles aux données d'entrée,
+            suivi à long terme insuffisant — complique l'élaboration de politiques fondées sur des données
+            probantes et limite la capacité à rémunérer les producteurs pour les bénéfices qu'ils génèrent.</p>
+        </section>
+
+        <section aria-labelledby="s-adoption">
+          <h2 id="s-adoption"><span class="num">8.</span>Adoption, coûts et politiques de soutien<a class="anchor" href="#s-adoption" aria-label="Lien vers cette section">#</a></h2>
+          <p>La mise en œuvre des SCN agricoles ne dépend pas uniquement de leur efficacité biophysique&nbsp;:
+            elle repose tout autant sur la capacité des producteurs à adopter ces pratiques, à les maintenir et
+            à absorber les risques de transition. Bien que souvent présentées comme des mesures
+            gagnant-gagnant, leur adoption demeure limitée dans de nombreuses régions, freinée par un ensemble
+            d'obstacles économiques, institutionnels, techniques et socioculturels.</p>
+          <p>L'obstacle le plus fréquemment mentionné est la perception du <strong>risque agronomique</strong>.
+            Le non-labour, les cultures de couverture ou la diversification des rotations exigent souvent
+            plusieurs années avant d'exprimer pleinement leurs bénéfices, alors que les risques perçus — baisse
+            de rendement initial, difficultés de désherbage, apprentissage technique — se manifestent
+            rapidement. Les producteurs, aux marges souvent limitées et dépendants des performances de la
+            saison en cours, hésitent à modifier des pratiques aux résultats prévisibles. Les <strong>coûts
+            initiaux</strong> renforcent ce frein&nbsp;: semoirs de semis direct, infrastructures
+            agroforestières ou systèmes de pâturage tournant exigent des ressources dont le retour sur
+            investissement se manifeste à moyen ou long terme.</p>
+          <p>À ces contraintes s'ajoutent des <strong>obstacles techniques et organisationnels</strong> (gestion
+            fine de la fertilisation, suivi intensif, accès à une information de qualité), une <strong>inertie
+            institutionnelle</strong> (subventions orientées vers l'intensification conventionnelle, programmes
+            de paiement pour services écosystémiques à portée limitée, marchés du carbone freinés par les
+            incertitudes de permanence) et des <strong>facteurs socioculturels</strong> (traditions, imitation
+            des pairs, crainte d'une perte d'autonomie). Paradoxalement, les changements climatiques eux-mêmes
+            augmentent l'incertitude à court terme et poussent vers les pratiques conventionnelles, alors même
+            que ce sont les SCN qui renforcent la résilience à long terme.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🤝</span>Les leviers d'adoption</p>
+            <p>Les leviers sont connus&nbsp;: les programmes de soutien financier (subventions ciblées, crédits
+              d'impôt, paiements pour services écosystémiques) réduisent la pression économique de la
+              transition&nbsp;; les réseaux de démonstration, l'accompagnement technique et la formation
+              continue renforcent la confiance des producteurs&nbsp;; et des politiques agricoles cohérentes,
+              alignant rentabilité économique et objectifs climatiques, sont indispensables à une adoption à
+              grande échelle. Là où ces obstacles sont adressés et où les risques sont partagés entre
+              producteurs, institutions et gouvernements, les SCN peuvent se déployer rapidement.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-mrv">
+          <h2 id="s-mrv"><span class="num">9.</span>Mesure, suivi et vérification (MRV)<a class="anchor" href="#s-mrv" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'un des obstacles majeurs à la reconnaissance des SCN agricoles réside dans la difficulté à
+            <strong>mesurer, suivre et vérifier (MRV)</strong> les flux de GES et les changements dans les
+            stocks de carbone des sols. Contrairement aux secteurs où les émissions découlent de données
+            énergétiques ou industrielles standardisées, les systèmes agricoles présentent une variabilité
+            géographique, saisonnière et interannuelle considérable, dépendant du climat, des pratiques
+            culturales, des propriétés du sol, de la biologie microbienne et de la gestion des animaux.</p>
+          <p>La <strong>mesure directe du carbone du sol</strong> est ardue&nbsp;: le carbone organique varie en
+            profondeur et latéralement (topographie, texture, historique), et les hausses annuelles dues à une
+            pratique donnée sont souvent modestes par rapport à la variabilité naturelle. Les changements
+            mesurés sur un à trois ans reflètent souvent davantage le «&nbsp;bruit&nbsp;» naturel que le signal
+            réel. La mesure des émissions de CH₄ et de N₂O est encore plus complexe&nbsp;: le N₂O résulte de
+            processus microbiens fortement non linéaires, dont une pluie intense, un cycle de gel-dégel ou une
+            irrégularité d'application d'azote peuvent provoquer des «&nbsp;pulses&nbsp;» imprévisibles.</p>
+          <p>Face à ces difficultés, les <strong>modèles biogéochimiques</strong> — DNDC, CENTURY, RothC —
+            jouent un rôle central pour estimer les flux et les variations de stocks. Essentiels, ils restent
+            sensibles aux paramètres d'entrée et dépendent de données locales souvent insuffisantes, ce qui
+            génère des incertitudes importantes, accrues encore dans un climat changeant qui s'éloigne des
+            conditions ayant servi à leur calibration. La <strong>télédétection</strong> (satellites, drones)
+            et l'instrumentation au sol (capteurs de gaz, stations microclimatiques, dispositifs automatisés de
+            flux) offrent de nouvelles opportunités, mais leur déploiement demeure coûteux.</p>
+          <p>Du point de vue des politiques et des marchés du carbone, le MRV est crucial&nbsp;: les crédits
+            carbone agricoles reposent sur la capacité à démontrer des gains <strong>mesurables, additionnels et
+            durables</strong>. Sans un MRV robuste, les programmes de compensation manquent de crédibilité et
+            risquent de financer des bénéfices partiellement hypothétiques ou transitoires — ce qui explique
+            l'hésitation de nombreuses juridictions à intégrer l'agriculture dans ces mécanismes. Un MRV
+            efficace demande un engagement sur plusieurs années, voire décennies, des standards de qualité
+            élevés et une collaboration étroite entre chercheurs, producteurs, gouvernements et organismes
+            internationaux.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📏</span>Le MRV, condition des crédits carbone</p>
+            <p>Mesurer, suivre et vérifier les stocks de carbone et les flux de GES est ardu&nbsp;: la
+              variabilité spatiotemporelle des sols rend les hausses annuelles difficiles à distinguer du
+              «&nbsp;bruit&nbsp;» naturel, et les émissions de N₂O et de CH₄ sont fortement non linéaires. Le
+              MRV n'est pas qu'un obstacle technique&nbsp;: c'est une condition essentielle pour que
+              l'agriculture joue un rôle clair, crédible et mesurable dans l'atténuation climatique et soit
+              valorisée dans les stratégies nationales et les marchés du carbone.</p>
+          </div>
+        </section>
+
+        <!-- ============================== QUIZ ============================== -->
+        <section class="quiz" aria-labelledby="quiz-h">
+          <h2 id="quiz-h"><span class="num">10.</span>Quiz — questions d'approfondissement<a class="anchor" href="#quiz-h" aria-label="Lien vers cette section">#</a></h2>
+          <p class="quiz__intro">Testez votre compréhension. Réfléchissez d'abord, puis dévoilez la
+            réponse suggérée.</p>
+          <div class="quiz__controls">
+            <button type="button" class="btn btn--ghost" data-quiz-showall>Afficher toutes les réponses</button>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q1-btn" aria-expanded="true" aria-controls="q1-ans">
+              <span class="qnum" aria-hidden="true">1</span>
+              <span class="qtext">Pourquoi les sols agricoles dégradés sont-ils des candidats prometteurs pour la restauration du carbone&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q1-ans" role="region" aria-labelledby="q1-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Ils ont perdu une grande part (30 à 50&nbsp;%) de leur carbone organique, ce qui laisse un
+                «&nbsp;espace&nbsp;» de stabilisation encore largement disponible. Ce déficit permet des gains
+                rapides et mesurables dans les premières années suivant l'adoption de pratiques améliorées.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q2-btn" aria-expanded="true" aria-controls="q2-ans">
+              <span class="qnum" aria-hidden="true">2</span>
+              <span class="qtext">Pourquoi combiner non-labour et cultures de couverture donne-t-il de meilleurs résultats que chaque pratique isolée&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q2-ans" role="region" aria-labelledby="q2-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Le non-labour préserve la stabilité des agrégats qui protègent la matière organique, tandis que
+                les cultures de couverture apportent une biomasse racinaire et aérienne continue. Les deux effets
+                se renforcent mutuellement, menant à des gains de carbone plus substantiels que la somme des deux.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q3-btn" aria-expanded="true" aria-controls="q3-ans">
+              <span class="qnum" aria-hidden="true">3</span>
+              <span class="qtext">Pourquoi la rehumectation d'une terre organique drainée est-elle généralement bénéfique pour le climat, malgré l'augmentation du CH₄&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q3-ans" role="region" aria-labelledby="q3-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>En relevant la nappe phréatique, elle réduit l'oxydation de la matière organique profonde et donc
+                les émissions massives de CO₂ et de N₂O. Bien qu'elle puisse accroître le CH₄, les émissions de CO₂
+                évitées sont si élevées que l'effet net sur le climat est généralement positif.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q4-btn" aria-expanded="true" aria-controls="q4-ans">
+              <span class="qnum" aria-hidden="true">4</span>
+              <span class="qtext">Pourquoi la gestion des fumiers illustre-t-elle la nécessité de stratégies intégrées d'atténuation&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q4-ans" role="region" aria-labelledby="q4-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Le stockage liquide crée des conditions anaérobies favorisant le CH₄, alors que le stockage solide
+                en produit moins mais peut accroître le N₂O. Réduire un gaz peut donc augmenter l'autre&nbsp;: il
+                faut gérer l'équilibre CH₄/N₂O plutôt qu'optimiser un seul gaz.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q5-btn" aria-expanded="true" aria-controls="q5-ans">
+              <span class="qnum" aria-hidden="true">5</span>
+              <span class="qtext">Pourquoi la saturation et la réversibilité limitent-elles le rôle des SCN agricoles&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q5-ans" role="region" aria-labelledby="q5-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>La saturation fait que les gains ralentissent puis plafonnent à mesure que les stocks se
+                reconstituent&nbsp;: c'est une fenêtre d'opportunité finie. La réversibilité fait que ces gains
+                peuvent être perdus en une saison (retour au labour, perturbation climatique). Les SCN agricoles
+                sont donc un complément, jamais un substitut à la réduction des émissions.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="conclusion" aria-labelledby="resume-h">
+          <h2 id="resume-h"><span class="num">11.</span>En résumé<a class="anchor" href="#resume-h" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les SCN appliquées à l'agriculture représentent l'un des leviers les plus prometteurs — mais aussi
+            l'un des plus complexes — pour répondre simultanément aux défis du climat, de la sécurité
+            alimentaire, de la santé des sols et de la durabilité des systèmes agroalimentaires. Le sol demeure
+            l'un des plus grands réservoirs terrestres de carbone, ce qui en fait une cible prioritaire&nbsp;:
+            l'agriculture a le potentiel d'évoluer d'une source majeure de GES à une solution climatique active
+            et durable. Mais cette transition repose sur un triptyque indissociable&nbsp;: connaissance
+            scientifique, incitations économiques et gouvernance cohérente. Les SCN ne sont pas une panacée
+            — complémentaires, jamais substitutives aux réductions d'émissions de tous les secteurs — mais
+            elles peuvent transformer profondément la manière dont nous produisons et valorisons les ressources
+            agricoles.</p>
+          <ul>
+            <li>L'agriculture émet du <strong>CO₂</strong> (sols appauvris, labour, drainage), du <strong>CH₄</strong>
+              (ruminants, fumiers) et du <strong>N₂O</strong> (fertilisation azotée)&nbsp;; la perte historique de
+              carbone crée un espace de restauration.</li>
+            <li>Les <strong>pratiques de gestion du sol</strong> — non-labour, cultures de couverture, rotations
+              diversifiées, amendements organiques, rehumectation — restaurent le carbone, surtout combinées.</li>
+            <li>La <strong>fertilisation 4R / 4B</strong> réduit fortement le N₂O&nbsp;; le <strong>biochar</strong>
+              et l'<strong>agroforesterie</strong> offrent une séquestration durable et complémentaire.</li>
+            <li>Côté <strong>élevage</strong>, sélection génétique, nutrition (3-NOP, tannins) et gestion des fumiers
+              réduisent le CH₄, en arbitrant l'équilibre CH₄/N₂O.</li>
+            <li>La <strong>saturation</strong>, la <strong>réversibilité</strong>, les contraintes d'adoption et le
+              défi du <strong>MRV</strong> font des SCN agricoles un pilier complémentaire, jamais un substitut à la
+              décarbonation.</li>
+          </ul>
+          <div class="reflection">
+            <p class="reflection__title"><span aria-hidden="true">🧠</span> À vous de réfléchir</p>
+            <p>On vous demande de concevoir un «&nbsp;portefeuille&nbsp;» de pratiques pour une exploitation
+              céréalière sur sol limoneux dégradé. Quelles pratiques combineriez-vous pour maximiser la
+              séquestration tout en limitant les émissions de N₂O&nbsp;? Comment tiendriez-vous compte de la
+              saturation et de la réversibilité dans vos engagements à long terme&nbsp;? Et quelles garanties de
+              suivi (MRV) seraient nécessaires avant de revendiquer des crédits carbone crédibles&nbsp;?</p>
+          </div>
+        </section>
+
+        <nav class="lecture-nav" aria-label="Navigation entre les leçons">
+          <a class="prev" href="index.html">
+            <span class="dir">← Accueil</span>
+            <span class="ttl">Tous les modules</span>
+          </a>
+          <a class="next" href="module8.html">
+            <span class="dir">Module 8 →</span>
+            <span class="ttl">La santé des sols</span>
+          </a>
+        </nav>
+      </article>
+
+      <!-- Sommaire -->
+      <aside class="toc" aria-label="Sommaire de la leçon">
+        <h2>Sur cette page</h2>
+        <nav>
+          <ol>
+            <li><a href="#s-intro">Agriculture &amp; sols</a></li>
+            <li><a href="#s-dynamiques">Dynamiques carbone–GES</a></li>
+            <li><a href="#s-sol">Pratiques de gestion du sol</a></li>
+            <li><a href="#s-emergentes">Biochar &amp; agroforesterie</a></li>
+            <li><a href="#s-elevage">Élevage &amp; méthane</a></li>
+            <li><a href="#s-potentiel">Potentiel &amp; fertilisation 4R</a></li>
+            <li><a href="#s-limites">Saturation &amp; réversibilité</a></li>
+            <li><a href="#s-adoption">Adoption &amp; politiques</a></li>
+            <li><a href="#s-mrv">Mesure &amp; suivi (MRV)</a></li>
+            <li><a href="#quiz-h">Quiz</a></li>
+            <li><a href="#resume-h">En résumé</a></li>
+          </ol>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="commentaires.html">Vous avez un commentaire&nbsp;?</a>
+        <a href="index.html">Accueil</a>
+        <a href="module8.html">Module suivant</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

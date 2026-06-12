@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vous avez un commentaire ?</title>
+  <meta name="description" content="Vos commentaires sur les notes de cours sur les solutions climatiques naturelles sont les bienvenus : erreurs, suggestions, passages à clarifier.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="wrap" style="max-width:46rem;padding-top:2.5rem;padding-bottom:3rem;">
+      <article class="lecture-body">
+        <header class="lecture-head">
+          <p class="eyebrow">Votre contribution</p>
+          <h1 class="lecture-title">Vous avez un commentaire&nbsp;?</h1>
+        </header>
+
+        <p>Ces notes de cours s'améliorent grâce à vous. Que vous soyez étudiante, étudiant, ou
+          simplement de passage, vos retours sont précieux et toujours bienvenus.</p>
+        <p>N'hésitez pas à écrire au professeur, en particulier si&nbsp;:</p>
+        <ul>
+          <li>vous repérez une <strong>erreur</strong> (faute de frappe, chiffre, explication inexacte)&nbsp;;</li>
+          <li>un passage vous semble <strong>difficile à comprendre</strong> ou gagnerait à être clarifié&nbsp;;</li>
+          <li>vous avez une <strong>suggestion</strong> : un exemple, une référence, une étude de cas&nbsp;;</li>
+          <li>quelque chose vous a particulièrement <strong>aidé</strong> — c'est utile à savoir aussi&nbsp;!</li>
+        </ul>
+
+        <section class="feedback" aria-labelledby="fb-h">
+          <h2 id="fb-h">Votre avis compte&nbsp;!</h2>
+          <p>Si vous repérez une erreur dans ces notes ou si vous avez une suggestion pour les
+            améliorer, écrivez directement au professeur. Votre contribution est précieuse.</p>
+          <a class="btn" href="mailto:nicolas.bélanger@teluq.ca?subject=Commentaire%20sur%20les%20notes%20de%20cours%20SCN">Écrire à Nicolas Bélanger</a>
+        </section>
+
+        <nav class="lecture-nav" aria-label="Navigation">
+          <a class="prev" href="index.html">
+            <span class="dir">← Accueil</span>
+            <span class="ttl">Tous les modules</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="index.html">Accueil</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

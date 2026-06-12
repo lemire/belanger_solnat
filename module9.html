@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 9 — Les milieux humides</title>
+  <meta name="description" content="Définition et typologie des milieux humides (Ramsar), rôle hydrologique et climatique, tourbières comme puits de carbone millénaires, équilibre carbone-méthane, menaces, restauration hydrologique (rewetting) et gouvernance.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="lecture-layout">
+      <article class="lecture-body">
+        <header class="lecture-head">
+          <p class="eyebrow">Module 9 · Milieux humides</p>
+          <h1 class="lecture-title">Les milieux humides</h1>
+          <div class="lecture-meta">
+            <span class="chip">💧 Hydrologie &amp; biodiversité</span>
+            <span class="chip">🌿 Tourbières · carbone millénaire</span>
+            <span class="chip">♻️ Rewetting · CO₂ · CH₄</span>
+          </div>
+        </header>
+
+        <div class="intro-card">
+          <p class="intro-label">Présentation du module</p>
+          <p>Les milieux humides comptent parmi les écosystèmes les plus essentiels et pourtant les plus
+            menacés de la planète. Ils forment des <strong>interfaces dynamiques entre la terre et
+            l'eau</strong>, où s'entremêlent des processus hydrologiques, biogéochimiques et biologiques
+            d'une grande complexité. Longtemps considérés comme des terres improductives qu'il fallait
+            drainer ou convertir, ils sont aujourd'hui reconnus comme des infrastructures écologiques
+            vitales&nbsp;: ils stockent l'eau, le carbone et les nutriments, soutiennent une biodiversité
+            exceptionnelle et stabilisent les paysages face aux pressions climatiques.</p>
+          <p>Ce module présente leur définition écologique et les classifications internationales
+            (Ramsar), leur typologie, leur rôle hydrologique et climatique, le paradoxe des tourbières —
+            puits de carbone millénaires mais sources naturelles de méthane —, la dégradation mondiale et
+            les menaces qui pèsent sur eux, le cas critique du Québec, la restauration hydrologique (le
+            <em>rewetting</em>), les cadres de gouvernance et les trajectoires futures qui décideront de
+            leur avenir.</p>
+        </div>
+
+        <section class="objectives" aria-labelledby="obj-h">
+          <h2 id="obj-h" class="objectives__title"><span aria-hidden="true">🎯</span> Objectifs d'apprentissage</h2>
+          <p>À la fin de ce module, vous serez en mesure de&nbsp;:</p>
+          <ul>
+            <li>définir écologiquement les milieux humides et situer les grandes classes de la typologie internationale (Convention Ramsar) ainsi que les catégories nord-américaines (marais, marécages, tourbières, eaux peu profondes)&nbsp;;</li>
+            <li>distinguer les milieux humides naturels des milieux créés ou artificiels et comprendre les limites de ces derniers comme compensation&nbsp;;</li>
+            <li>expliquer leur importance globale — régulation hydrologique, biodiversité, services écosystémiques et atténuation des inondations et des sécheresses&nbsp;;</li>
+            <li>décrire pourquoi les tourbières constituent des puits de carbone millénaires et comment la saturation en eau ralentit la décomposition&nbsp;;</li>
+            <li>analyser l'équilibre entre stockage de carbone et émissions de CH₄, et sa dépendance non linéaire au niveau de la nappe phréatique&nbsp;;</li>
+            <li>identifier les principales menaces (drainage, conversion, pollution, réchauffement, dégel) et les points de bascule associés&nbsp;;</li>
+            <li>évaluer le cas du Québec et l'efficacité du régime «&nbsp;éviter — réduire — compenser&nbsp;»&nbsp;;</li>
+            <li>justifier le rôle de la restauration hydrologique (rewetting) comme solution climatique et reconnaître les enjeux de gouvernance qui en conditionnent le succès.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="s-def">
+          <h2 id="s-def"><span class="num">1.</span>Définition écologique et classifications<a class="anchor" href="#s-def" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les milieux humides forment des interfaces dynamiques entre la terre et l'eau, où s'entremêlent
+            des processus hydrologiques, biogéochimiques et biologiques d'une grande complexité. Pendant
+            longtemps considérés comme des terres improductives qu'il fallait drainer ou convertir, ils sont
+            aujourd'hui reconnus comme des systèmes vitaux au fonctionnement de la biosphère. Leur capacité à
+            stocker l'eau, le carbone et les nutriments, à soutenir une biodiversité exceptionnelle et à
+            stabiliser les paysages leur confère un rôle central dans la résilience des territoires face aux
+            pressions climatiques et anthropiques.</p>
+          <p>La notion de «&nbsp;milieux humides&nbsp;» recouvre une diversité remarquable de systèmes&nbsp;:
+            marais, marécages, fens, tourbières, marais salés, deltas, mangroves, zones riveraines et lacs
+            peu profonds. Tous partagent une caractéristique fondamentale&nbsp;: la <strong>présence
+            récurrente ou prolongée d'eau</strong> à la surface ou dans les horizons proches du sol,
+            condition qui régule l'oxygénation, la végétation et les processus biogéochimiques. Sous cette
+            définition simple se cache une mosaïque d'écosystèmes régis par des niveaux d'eau fluctuants, des
+            régimes hydrologiques distincts et des dynamiques de production et de décomposition profondément
+            différentes.</p>
+          <p>Cette diversité est telle qu'à l'échelle internationale la <strong>Convention de Ramsar</strong>
+            (1971) a établi une classification détaillée regroupant plusieurs dizaines de sous-types répartis
+            en systèmes <strong>marins, côtiers, intérieurs et anthropiques</strong>. L'approche Ramsar
+            distingue ainsi des milieux marins et côtiers (mangroves, récifs associés à des lagons, marais
+            salés, vasières) et des milieux intérieurs (deltas, plaines d'inondation, sources, tourbières
+            tropicales, systèmes karstiques). Cette classification, qui couvre plusieurs dizaines de
+            sous-types, témoigne de la grande variabilité des interactions entre l'eau, le substrat et les
+            organismes vivants.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📘</span>Ramsar&nbsp;: le premier traité centré sur un type d'écosystème</p>
+            <p>Adoptée en 1971, la Convention de Ramsar constitue le premier traité environnemental mondial
+              centré sur la conservation d'un type d'écosystème spécifique. Dépourvue de mécanismes
+              coercitifs, elle repose sur un principe clé&nbsp;: les États signataires s'engagent à
+              identifier et protéger des milieux humides d'importance internationale, à planifier leur usage
+              durable et à intégrer leur valeur dans l'aménagement du territoire. Son efficacité varie
+              toutefois considérablement d'un pays à l'autre, et la majorité des sites inscrits restent
+              soumis à des pressions importantes.</p>
+          </div>
+
+          <p>Au-delà de leur rôle hydrologique, les milieux humides se distinguent par une biodiversité
+            exceptionnelle. Ils abritent une multitude d'espèces végétales et animales hautement
+            spécialisées, dont plusieurs dépendent entièrement de ces habitats pour une partie ou l'ensemble
+            de leur cycle de vie. Les oiseaux migrateurs trouvent dans les marais et les deltas des zones
+            d'alimentation et de reproduction cruciales à l'échelle continentale, tandis que les tourbières
+            renferment des communautés végétales uniques, adaptées à des conditions pauvres en nutriments et
+            saturées en eau.</p>
+        </section>
+
+        <section aria-labelledby="s-typo">
+          <h2 id="s-typo"><span class="num">2.</span>Typologie des milieux humides<a class="anchor" href="#s-typo" aria-label="Lien vers cette section">#</a></h2>
+          <p>Dans la tradition nord-américaine et québécoise, les milieux humides sont généralement regroupés
+            en quatre grandes catégories. Les <strong>marais</strong> se caractérisent par une végétation
+            herbacée émergente — roseaux, quenouilles, scirpes — adaptée à des eaux peu profondes et
+            fluctuantes&nbsp;; ils favorisent une diversité exceptionnelle d'oiseaux aquatiques, d'amphibiens
+            et d'invertébrés. Les <strong>marécages</strong>, en revanche, se distinguent par une dominance
+            d'arbres et d'arbustes adaptés à des sols saturés — érables argentés, frênes, aulnes ou conifères
+            dans les régions nordiques — leur conférant un rôle dans l'ombrage, la stabilisation des sols et
+            la production de matière organique.</p>
+          <p>Les <strong>tourbières</strong> représentent un type particulier où l'accumulation de tourbe
+            résulte d'une décomposition extrêmement lente de la matière organique dans des conditions
+            anaérobies persistantes. Elles se déclinent principalement en <strong>bogs</strong> (ombrotrophes)
+            et <strong>fens</strong> (minérotrophes). Les bogs dépendent exclusivement des précipitations
+            pour leur alimentation hydrique&nbsp;: acides, pauvres en nutriments, dominés par les sphaignes et
+            les arbustes acidophiles. Les fens, plus connectés aux eaux souterraines ou de surface, présentent
+            une hydrologie plus minéralisée, des pH plus élevés et une diversité végétale plus grande,
+            incluant carex et graminées.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📘</span>Bogs et fens&nbsp;: une distinction hydrologique décisive</p>
+            <p>La distinction fondamentale entre bog et fen — alimentation par l'eau de pluie contre
+              alimentation minérale — influence non seulement la végétation, mais aussi le potentiel de
+              stockage du carbone, les émissions de gaz à effet de serre et la sensibilité aux perturbations.
+              Les fens minérotrophes, plus connectés aux eaux souterraines, peuvent présenter des émissions
+              de méthane plus élevées mais une sensibilité moindre au drainage superficiel, tandis que les
+              bogs ombrotrophes montrent une grande stabilité tant que leurs conditions hydriques sont
+              préservées.</p>
+          </div>
+
+          <p>Les étangs, mares et <strong>eaux peu profondes</strong> constituent une autre catégorie
+            importante, caractérisée par des zones d'eau libre et des bordures végétalisées où les macrophytes
+            jouent un rôle structurant. Souvent éphémères, fluctuant au gré des précipitations et de
+            l'évaporation, ces milieux contribuent à une productivité élevée et à une biodiversité
+            particulière. Dans les régions arctiques et subarctiques du Canada, les milieux humides prennent
+            la forme de toundras polygonales, de mares thermokarstiques ou de complexes riches en pergélisol,
+            qui jouent un rôle disproportionné dans la régulation du climat en raison du carbone ancien qu'ils
+            renferment.</p>
+          <p>Une distinction importante oppose les milieux humides <strong>naturels</strong> aux milieux
+            <strong>anthropiques ou créés</strong> (étangs de rétention, bassins de stabilisation, rizières,
+            réservoirs d'aquaculture). Selon Xu et al. (2019), même les milieux artificiels les mieux conçus
+            reproduisent rarement la complexité écologique, la biodiversité et la fonction hydrologique des
+            systèmes naturels qu'ils remplacent&nbsp;; ils présentent souvent des émissions de méthane plus
+            élevées lorsque les régimes hydriques sont instables, et leur capacité à compenser les pertes de
+            milieux naturels demeure limitée.</p>
+        </section>
+
+        <section aria-labelledby="s-hydro">
+          <h2 id="s-hydro"><span class="num">3.</span>Rôle hydrologique et services écosystémiques<a class="anchor" href="#s-hydro" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les milieux humides agissent comme des <strong>régulateurs naturels de l'eau</strong>, modulant
+            les flux et atténuant les extrêmes. Lors des crues, marais, plaines inondables, marécages et
+            deltas absorbent les excès d'eau provenant de la fonte des neiges, des fortes précipitations ou
+            des débordements&nbsp;: ils ralentissent les flux, dissipent leur énergie et réduisent
+            l'intensité des crues en aval. L'urbanisation et le drainage agricole, en éliminant ces milieux
+            ou en les isolant des rivières, ont largement contribué à l'augmentation des risques
+            d'inondations observée dans de nombreuses régions du monde.</p>
+          <p>Ils stabilisent aussi les <strong>débits d'étiage</strong>&nbsp;: en retenant l'eau pendant les
+            périodes humides, ils la libèrent lentement durant les sécheresses, maintenant des niveaux d'eau
+            plus stables dans les cours d'eau et les nappes phréatiques. Les tourbières nordiques agissent
+            comme des éponges hydriques géantes, absorbant l'eau lors des épisodes pluvieux et soutenant les
+            débits des rivières en été. Sans ces milieux, les fluctuations saisonnières seraient beaucoup plus
+            abruptes, augmentant le stress hydrique pour la faune, la flore et les activités humaines.</p>
+          <p>Un autre aspect fondamental concerne la relation étroite entre milieux humides et nappes
+            souterraines. Selon les contextes, ils servent de zones de <strong>recharge</strong> des
+            aquifères, favorisant l'infiltration de l'eau vers le sous-sol, ou de zones de
+            <strong>décharge</strong>, où l'eau souterraine remonte pour alimenter les zones saturées en
+            surface. Ces interactions bidirectionnelles créent des gradients hydriques complexes qui
+            influencent les flux de nutriments, la composition chimique de l'eau et la structure de la
+            végétation. Les fens minérotrophes, par exemple, dépendent largement des apports souterrains, ce
+            qui explique leur minéralisation et leur diversité plus élevées comparées aux bogs ombrotrophes.</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 1.</span>Quatre grands types de milieux humides, leur hydrologie et leurs fonctions dominantes.</caption>
+              <thead>
+                <tr><th scope="col">Type</th><th scope="col">Végétation</th><th scope="col">Hydrologie</th><th scope="col">Fonction climatique</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Marais</td><td>Herbacée émergente (quenouilles, scirpes)</td><td>Eaux peu profondes, fluctuantes</td><td>CH₄ élevé (aérenchyme), biodiversité</td></tr>
+                <tr><td>Marécage</td><td>Arbres et arbustes (érables, frênes, aulnes)</td><td>Sols saturés</td><td>Stockage en biomasse et sol</td></tr>
+                <tr><td>Tourbière — bog (ombrotrophe)</td><td>Sphaignes, arbustes acidophiles</td><td>Alimentée par la pluie, acide, anaérobie</td><td>Puits de carbone millénaire, stable</td></tr>
+                <tr><td>Tourbière — fen (minérotrophe)</td><td>Carex, graminées</td><td>Connectée aux eaux souterraines, minéralisée</td><td>Puits de carbone, CH₄ plus élevé</td></tr>
+                <tr><td>Eaux peu profondes</td><td>Macrophytes, eau libre</td><td>Éphémère, fluctuante</td><td>Productivité, habitats</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>En plus de réguler les flux, les milieux humides assurent une <strong>filtration et une
+            épuration naturelles</strong>. Les sols saturés favorisent la sédimentation des particules,
+            tandis que les macrophytes absorbent les nutriments excédentaires et que les microorganismes
+            transforment nitrates, phosphates et substances organiques, ce qui en fait de véritables
+            <strong>biofiltres naturels</strong>. Leur capacité à moduler l'évapotranspiration influence
+            aussi le climat local&nbsp;: dans les marais ouverts, les échanges atmosphériques sont importants,
+            alors que dans les tourbières une évapotranspiration plus faible favorise l'accumulation d'eau et
+            le maintien des conditions anaérobies.</p>
+          <p>Ce rôle hydrologique ne peut être dissocié des changements climatiques&nbsp;: précipitations
+            extrêmes, sécheresses prolongées, fonte du pergélisol et élévation du niveau de la mer
+            transforment rapidement ces dynamiques. Les marais côtiers subissent une <strong>compression
+            côtière</strong> (<em>coastal squeeze</em>) lorsqu'ils ne peuvent migrer vers l'intérieur, et
+            les tourbières boréales oscillent entre saturation et assèchement saisonnier, avec un risque
+            accru de feux de tourbe particulièrement difficiles à éteindre.</p>
+        </section>
+
+        <section aria-labelledby="s-carbone">
+          <h2 id="s-carbone"><span class="num">4.</span>Carbone, climat et l'équilibre nappe / CO₂ / CH₄<a class="anchor" href="#s-carbone" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le rôle des milieux humides dans le cycle du carbone est à la fois paradoxal et fondamental&nbsp;:
+            ils se comportent simultanément comme des <strong>puits massifs de carbone à long terme</strong>
+            et comme des <strong>sources naturelles de méthane</strong>. Leur saturation en eau limite
+            l'oxygène et freine la décomposition&nbsp;: dans les tourbières boréales et subarctiques, les
+            résidus végétaux s'accumulent en tourbe sur des milliers d'années, formant des dépôts pouvant
+            atteindre plusieurs mètres d'épaisseur. Bien qu'elles ne couvrent qu'environ trois pour cent de la
+            surface terrestre, les tourbières stockent <strong>près du tiers du carbone mondial des
+            sols</strong>, soit plus que toute la biomasse forestière de la Terre.</p>
+          <p>Cette accumulation millénaire repose sur un équilibre fragile&nbsp;: une saturation hydrique
+            suffisante pour maintenir les conditions anaérobies, une productivité végétale modérée mais
+            régulière et une exportation limitée du carbone dissous. Pourtant, ces milieux produisent aussi du
+            méthane (CH₄), dont le pouvoir de réchauffement global sur vingt ans est près de
+            <strong>quatre-vingts fois supérieur à celui du CO₂</strong>. Le CH₄ provient des microbes
+            méthanogènes des horizons saturés et anoxiques&nbsp;; une partie est consommée par les
+            méthanotrophes des couches aérées, mais une fraction atteint l'atmosphère, notamment via
+            l'aérenchyme — les tissus spécialisés des plantes émergentes comme les carex et les quenouilles —
+            qui agit comme vecteur de transport.</p>
+          <p>Contrairement au CO₂, qui augmente en conditions drainées, les émissions de CH₄ sont
+            <strong>plus fortes lorsque la nappe est élevée</strong>. Cette relation confère aux milieux
+            humides un comportement climatique <strong>ambivalent</strong>&nbsp;: ils refroidissent le climat
+            à long terme en stockant du carbone, mais peuvent le réchauffer à court terme par leurs émissions
+            de méthane. Les conditions hydrologiques constituent donc le déterminant principal des flux de gaz
+            à effet de serre, et cette dépendance est profondément <strong>non linéaire</strong>.</p>
+
+          <figure class="diagram">
+            <div class="diagram-box">
+              <svg viewBox="0 0 560 250" role="img" aria-labelledby="nappe-t nappe-d" width="560" height="250">
+                <title id="nappe-t">Relation entre niveau de la nappe phréatique et flux de GES</title>
+                <desc id="nappe-d">Quand la nappe est basse, le sol s'oxyde et émet du CO₂ ; quand elle est haute, la méthanogenèse émet du CH₄ ; une nappe proche de la surface minimise les émissions nettes.</desc>
+                <g font-family="system-ui, sans-serif" font-size="13">
+                  <rect x="40" y="40" width="150" height="170" rx="8" fill="#fff8e6" stroke="#9a6700" stroke-width="2"/>
+                  <text x="115" y="60" text-anchor="middle" fill="#9a6700" font-weight="700">Nappe basse</text>
+                  <text x="115" y="80" text-anchor="middle" fill="#44525f" font-size="11">sol drainé · oxygéné</text>
+                  <text x="115" y="120" text-anchor="middle" fill="#15212e" font-weight="700">CO₂ ▲▲</text>
+                  <text x="115" y="142" text-anchor="middle" fill="#44525f" font-size="11">décomposition aérobie</text>
+                  <text x="115" y="170" text-anchor="middle" fill="#15212e">CH₄ ▽</text>
+
+                  <rect x="205" y="40" width="150" height="170" rx="8" fill="#eaf6ee" stroke="#1a7a4f" stroke-width="2"/>
+                  <text x="280" y="60" text-anchor="middle" fill="#0e4d31" font-weight="700">Nappe optimale</text>
+                  <text x="280" y="80" text-anchor="middle" fill="#44525f" font-size="11">proche de la surface</text>
+                  <text x="280" y="125" text-anchor="middle" fill="#0e4d31" font-weight="700">GES nets ▼ minimum</text>
+                  <text x="280" y="150" text-anchor="middle" fill="#44525f" font-size="11">CO₂ limité · CH₄ contenu</text>
+                  <text x="280" y="175" text-anchor="middle" fill="#44525f" font-size="11">oxydation partielle du CH₄</text>
+
+                  <rect x="370" y="40" width="150" height="170" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+                  <text x="445" y="60" text-anchor="middle" fill="#0f766e" font-weight="700">Nappe haute</text>
+                  <text x="445" y="80" text-anchor="middle" fill="#44525f" font-size="11">milieu saturé · anaérobie</text>
+                  <text x="445" y="120" text-anchor="middle" fill="#15212e" font-weight="700">CH₄ ▲▲</text>
+                  <text x="445" y="142" text-anchor="middle" fill="#44525f" font-size="11">méthanogenèse</text>
+                  <text x="445" y="170" text-anchor="middle" fill="#15212e">CO₂ ▽</text>
+                </g>
+              </svg>
+            </div>
+            <figcaption><span class="figlabel">Figure 1.</span>Les flux de GES dépendent de façon non
+              linéaire du niveau de la nappe&nbsp;: les émissions nettes sont minimales lorsque la nappe est
+              proche de la surface, sans être constamment émergée.</figcaption>
+          </figure>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">💡</span>Du puits à la source&nbsp;: le carbone «&nbsp;ancien&nbsp;»</p>
+            <p>Lorsque le niveau d'eau s'abaisse — drainage volontaire ou sécheresse — l'oxygène pénètre plus
+              profondément, accélère la décomposition et libère d'importantes quantités de CO₂ et parfois de
+              N₂O. Les tourbières drainées deviennent des sources persistantes de carbone, parfois pendant
+              des décennies voire des siècles, car la tourbe accumulée depuis des millénaires devient
+              soudainement vulnérable aux processus oxydatifs et aux feux de tourbe — ces incendies
+              souterrains longs et difficiles à maîtriser.</p>
+          </div>
+
+          <p>Cette dynamique n'est pas uniforme&nbsp;: les marais côtiers stockent d'importantes quantités de
+            carbone sédimentaire mais sont sensibles à l'élévation du niveau de la mer&nbsp;; les bogs boréaux
+            sont stables tant que l'hydrologie est préservée mais très vulnérables aux sécheresses et aux
+            feux&nbsp;; les fens présentent un CH₄ plus élevé mais résistent mieux au drainage superficiel.
+            Le changement climatique exacerbe ces tensions en rendant les gradients hydriques de plus en plus
+            instables — assèchement saisonnier, évapotranspiration accrue, feux plus fréquents et instabilité
+            du pergélisol — au point de transformer certains milieux stables en sources nettes de carbone.</p>
+        </section>
+
+        <aside class="mcq-set" aria-labelledby="mcq-h">
+          <h2 id="mcq-h" class="mcq-set__title"><span aria-hidden="true">✅</span> Vérifiez vos acquis</h2>
+          <p class="mcq-set__intro">Choisissez une réponse, puis vérifiez-la.</p>
+          <div class="mcq" data-answer="b" data-explain="Bien qu'elles ne couvrent qu'environ 3 % de la surface terrestre, les tourbières stockent près du tiers du carbone mondial des sols, soit plus que toute la biomasse forestière de la planète.">
+            <fieldset>
+              <legend class="mcq__q">Pourquoi les tourbières sont-elles des puits de carbone si remarquables&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m9a" value="a"><span>Parce qu'elles couvrent la majeure partie des surfaces continentales.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m9a" value="b"><span>Parce que la saturation en eau freine la décomposition et accumule la tourbe sur des millénaires.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m9a" value="c"><span>Parce que leur sol bien drainé favorise une décomposition rapide.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="c" data-explain="Contrairement au CO₂, qui augmente en conditions drainées, les émissions de CH₄ sont plus fortes lorsque la nappe est élevée et que les microbes méthanogènes prospèrent dans les horizons saturés et anoxiques.">
+            <fieldset>
+              <legend class="mcq__q">Dans quelles conditions les émissions de méthane (CH₄) sont-elles les plus fortes&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m9b" value="a"><span>Lorsque le sol est drainé et fortement oxygéné.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m9b" value="b"><span>Lorsque la tourbière est en feu.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m9b" value="c"><span>Lorsque la nappe phréatique est élevée et le milieu saturé et anaérobie.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="a" data-explain="Le rewetting remonte la nappe, ce qui réduit fortement les émissions de CO₂ et de N₂O (décomposition aérobie freinée) ; la hausse temporaire du CH₄ est compensée à l'échelle de plusieurs décennies.">
+            <fieldset>
+              <legend class="mcq__q">Quel est l'effet principal du rewetting (restauration hydrologique) d'une tourbière drainée&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m9c" value="a"><span>Réduire fortement les émissions de CO₂ et de N₂O en freinant la décomposition aérobie.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m9c" value="b"><span>Éliminer instantanément et définitivement toute émission de méthane.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m9c" value="c"><span>Accélérer l'oxydation de la tourbe accumulée.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+        </aside>
+
+        <section aria-labelledby="s-menaces">
+          <h2 id="s-menaces"><span class="num">5.</span>Dégradation mondiale et pressions globales<a class="anchor" href="#s-menaces" aria-label="Lien vers cette section">#</a></h2>
+          <p>La dégradation des milieux humides constitue l'une des transformations environnementales les
+            plus rapides et les plus profondes de l'ère moderne. Les synthèses globales — Ramsar, Xu et al.
+            (2019) — estiment qu'entre <strong>50&nbsp;% et 87&nbsp;%</strong> des milieux humides ont été
+            perdus depuis 1700, et qu'environ <strong>35&nbsp;% ont disparu entre 1970 et 2015</strong>,
+            malgré la multiplication des accords internationaux de protection. Cette contraction résulte de
+            pressions convergentes&nbsp;: drainage, agriculture et aquaculture, urbanisation, systèmes
+            hydrauliques, pollution, mines et énergie.</p>
+          <p>Historiquement, la conversion a été motivée par une vision utilitariste considérant ces terres
+            comme peu productives. Le drainage des marais et tourbières pour l'agriculture, le pâturage ou la
+            foresterie a abaissé les nappes et oxygéné des sols accumulés depuis des millénaires, libérant du
+            carbone ancien et conduisant souvent à une <strong>subsidence irréversible</strong>. À cela
+            s'ajoutent l'urbanisation — destruction et morcellement, surtout en zones côtières et plaines
+            d'inondation — et la pression intense sur les deltas, où barrages, extraction de sable et
+            canalisation réduisent l'apport sédimentaire et augmentent la vulnérabilité à l'élévation du
+            niveau de la mer.</p>
+          <p>Les statistiques Ramsar sur les sites évalués révèlent l'ampleur des pressions&nbsp;: la
+            <strong>pollution</strong> touche plus de la moitié des sites, l'<strong>usage des ressources
+            biologiques</strong> et les <strong>modifications hydrologiques</strong> en affectent chacun
+            environ la moitié, et l'<strong>agriculture et l'aquaculture</strong> près des deux cinquièmes.
+            L'eutrophisation — excès de phosphore et d'azote — transforme des milieux oligotrophes en
+            systèmes dominés par les proliférations algales, réduisant la lumière, consommant l'oxygène et
+            provoquant des mortalités massives. Les barrages et digues isolent les rivières de leurs zones
+            humides, supprimant les débordements saisonniers qui les alimentaient.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">⚠️</span>Des pressions cumulatives et non linéaires</p>
+            <p>Ces pressions s'exercent simultanément et se combinent de manière non linéaire. Les
+              infrastructures — routes, zones industrielles, lotissements, mines, ports — fragmentent les
+              milieux et réduisent leur connectivité hydrologique et écologique. Dans les paysages densément
+              peuplés, les milieux humides subsistants ne représentent plus que des vestiges isolés,
+              incapables de maintenir leurs fonctions. Lorsqu'un milieu est déjà fragmenté, pollué ou
+              hydrologiquement modifié, sa vulnérabilité climatique s'aggrave car sa capacité d'adaptation est
+              fortement réduite.</p>
+          </div>
+
+          <p>Les changements climatiques exacerbent toutes ces pressions et en introduisent de nouvelles.
+            Dans les régions boréales, les sécheresses estivales plus fréquentes abaissent les nappes des
+            tourbières et accroissent les risques de feux&nbsp;; dans l'Arctique, le <strong>dégel du
+            pergélisol</strong> crée des mares thermokarstiques tout en déstabilisant des systèmes autrefois
+            figés&nbsp;; dans les milieux côtiers, l'élévation du niveau de la mer et l'intensification des
+            tempêtes érodent les marais et accélèrent la perte de sédiments. La combinaison de ces pressions
+            pousse les milieux humides vers des <strong>basculements écologiques</strong> souvent rapides,
+            non linéaires et très difficiles, voire impossibles, à inverser.</p>
+        </section>
+
+        <section aria-labelledby="s-quebec">
+          <h2 id="s-quebec"><span class="num">6.</span>Dégradation et gouvernance au Québec<a class="anchor" href="#s-quebec" aria-label="Lien vers cette section">#</a></h2>
+          <p>La situation québécoise reflète de manière frappante les tensions mondiales&nbsp;: reconnaissance
+            tardive, pression croissante des secteurs agricoles et urbains, cadre législatif longtemps
+            fragmenté et efficacité limitée des mesures de protection. Le Québec possède pourtant une
+            diversité exceptionnelle de milieux humides — des marais côtiers du Saint-Laurent aux immenses
+            complexes tourbeux boréaux — mais cette richesse n'a pas empêché une dégradation massive, souvent
+            silencieuse, particulièrement lourde dans les régions les plus peuplées.</p>
+          <p>Les Basses-terres du Saint-Laurent offrent l'exemple le plus documenté. Les analyses de Poulin et
+            al. (2016) montrent qu'entre 1990 et 2011, environ <strong>19&nbsp;% des milieux humides ont été
+            perturbés</strong> — un chiffre qui ne reflète que les pertes mesurables par télédétection. Mais
+            le constat le plus troublant est ailleurs&nbsp;: près de <strong>80&nbsp;% des perturbations
+            identifiées n'étaient associées à aucun permis</strong> ni autorisation, l'agriculture et la
+            foresterie étant largement exemptées. Le drainage, le déboisement et le remblayage partiel des
+            zones saturées en constituaient les principales sources.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🍁</span>Le régime «&nbsp;éviter — réduire — compenser&nbsp;»&nbsp;: un bilan net négatif</p>
+            <p>Théoriquement inspiré des meilleures pratiques internationales, ce régime s'est révélé largement
+              inefficace en pratique&nbsp;: les mécanismes d'évitement étaient peu contraignants, et les
+              compensations exigées en cas de destruction ne permettaient pas de restaurer la superficie ni
+              les fonctions perdues — souvent de simples aménagements artificiels incapables de reproduire la
+              complexité des milieux naturels. Poulin et al. (2016) ont montré que le bilan net demeurait
+              <strong>très négatif</strong>&nbsp;: même avec restauration ou création, la compensation totale
+              demeurait très loin d'équivaloir aux pertes subies.</p>
+          </div>
+
+          <p>Cette dynamique met en lumière une contradiction majeure&nbsp;: alors que les milieux humides
+            fournissent des fonctions vitales pour la résilience des régions agricoles — stabilisation des
+            débits, réduction des inondations, filtration des nutriments — ce sont précisément ces secteurs
+            qui exercent les pressions les plus directes. À cela s'ajoutaient des outils de suivi
+            insuffisants&nbsp;: absence de bases de données centralisées, inspections rares, faiblesse de
+            l'application et fragmentation des responsabilités, autant de facteurs ayant banalisé une perte
+            incrémentale, faite d'une multitude d'interventions locales cumulatives perçues comme mineures.</p>
+          <p>Depuis une dizaine d'années, le Québec a entrepris une réforme importante avec la <em>Loi
+            concernant la conservation des milieux humides et hydriques</em> (LCMHH), qui renforce
+            l'obligation d'évitement, révise les compensations et impose aux MRC la planification de la
+            conservation via les <strong>Plans régionaux des milieux humides et hydriques</strong> (PRMHH).
+            Mais leur efficacité dépendra de la capacité à cartographier correctement les milieux, à intégrer
+            ces données dans les schémas d'aménagement et à résister aux pressions économiques. Le drainage
+            clandestin, l'entretien de fossés et les interventions forestières fragmentent toujours les
+            réseaux hydrologiques.</p>
+        </section>
+
+        <section aria-labelledby="s-restauration">
+          <h2 id="s-restauration"><span class="num">7.</span>Restauration, conservation et réhabilitation<a class="anchor" href="#s-restauration" aria-label="Lien vers cette section">#</a></h2>
+          <p>La <strong>conservation</strong> demeure la stratégie la plus fiable, la plus rentable et la plus
+            efficace&nbsp;: aucune intervention ne peut reproduire la complexité accumulée par un milieu
+            humide intact, et éviter la destruction prévient les émissions massives de carbone qui surviennent
+            au drainage. Dans les tourbières boréales et subarctiques, où le carbone s'est formé sur des
+            millénaires, la conservation est particulièrement cruciale&nbsp;: une fois dégradées, ces
+            tourbières deviennent des sources persistantes de CO₂, extrêmement difficiles à restaurer. Dans la
+            hiérarchie stratégique, la conservation précède et surpasse toujours la restauration.</p>
+          <p>Lorsque la dégradation a déjà eu lieu, la <strong>restauration hydrologique</strong>, ou
+            <em>rewetting</em>, constitue le pilier central&nbsp;: remonter le niveau d'eau en bloquant les
+            drains, en comblant les fossés, en rétablissant les crues ou en reconnectant les rivières à leurs
+            plaines inondables. Cette remise en saturation recrée les conditions anaérobies nécessaires pour
+            réduire la minéralisation de la matière organique et, dans les tourbières, pour réamorcer
+            l'accumulation de tourbe. Mais elle exige une compréhension fine du bassin versant, des régimes
+            hydriques et des flux de sédiments&nbsp;: restaurer une plaine inondable implique souvent de
+            reconfigurer le chenal ou d'abaisser des digues, et restaurer un delta, de rétablir les apports
+            sédimentaires.</p>
+          <p>La <strong>réhabilitation écologique</strong> — reconstruire des fonctions plutôt que la
+            structure originale — joue aussi un rôle, surtout dans les milieux fortement altérés. En zone
+            agricole, bandes riveraines humides, mares temporaires ou marécages boisés restaurés améliorent la
+            qualité de l'eau, réduisent le ruissellement et soutiennent la biodiversité. Toutefois, ces
+            milieux ne remplacent pas les systèmes naturels qu'ils compensent&nbsp;: ils offrent rarement la
+            même capacité de stockage du carbone, la même diversité microbienne ou la même résilience, et leurs
+            performances dépendent fortement des conditions locales et de la qualité de la gestion post-restauration.</p>
+          <p>La restauration nécessite un <strong>suivi rigoureux et à long terme</strong>. Les milieux
+            humides restaurés évoluent souvent sur plusieurs décennies avant d'atteindre un nouvel état
+            stable&nbsp;: si les niveaux d'eau peuvent être rétablis rapidement, la reconstitution de la
+            matière organique, la stabilisation des flux de carbone et la reconstruction des réseaux
+            microbiens prennent beaucoup plus de temps. Surtout, la restauration ne réussit que si les
+            <strong>causes initiales de la dégradation sont éliminées</strong>&nbsp;: restaurer une tourbière
+            en laissant le drainage agricole actif en périphérie revient à combattre les effets sans corriger
+            les sources.</p>
+        </section>
+
+        <section aria-labelledby="s-rewetting">
+          <h2 id="s-rewetting"><span class="num">8.</span>Rewetting et atténuation climatique<a class="anchor" href="#s-rewetting" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le <em>rewetting</em> repose sur une idée simple&nbsp;: rétablir la saturation hydrique qui
+            caractérisait historiquement les milieux humides afin de stopper l'oxydation de la matière
+            organique, de limiter les pertes de carbone accumulé et de recréer des conditions anaérobies
+            favorables à la stabilisation à long terme du carbone. Les milieux drainés — tourbières, marécages
+            ou marais convertis à l'agriculture ou la foresterie — figurent parmi les plus grandes sources
+            terrestres de CO₂ liées aux usages du sol, et cette perte peut se poursuivre pendant des années,
+            voire des siècles, tant que les niveaux d'eau demeurent bas.</p>
+          <p>L'étude majeure de <strong>Zou et al. (2022)</strong>, publiée dans <em>Nature Geoscience</em>,
+            a quantifié les implications climatiques de cette restauration à l'échelle mondiale. En combinant
+            les données sur les flux de CO₂, de CH₄ et de N₂O, leur modèle démontre que l'absence de rewetting
+            entraînerait une émission cumulative d'environ <strong>408&nbsp;gigatonnes d'équivalents CO₂ d'ici
+            2100</strong> — un chiffre difficilement compatible avec une limitation du réchauffement à
+            1,5&nbsp;°C ou même 2&nbsp;°C. La restauration à grande échelle est ainsi l'un des leviers
+            d'atténuation les plus rapides et les plus efficaces du secteur des usages du sol.</p>
+          <p>Sa <strong>dynamique temporelle</strong> est favorable&nbsp;: la décomposition aérobie cesse
+            presque immédiatement dès que l'oxygène est exclu, réduisant rapidement le CO₂ et le N₂O. Les
+            émissions de CH₄ augmentent souvent dans les premières années — un <strong>pic de méthane
+            post-restauration</strong> dû à la reprise de l'activité méthanogène — mais le méthane a une durée
+            de vie atmosphérique courte&nbsp;: à l'échelle de plusieurs décennies, la baisse du CO₂ domine et
+            le bilan devient un refroidissement net. Le rewetting devient donc climatiquement avantageux dans
+            un délai relativement court, même lorsque le CH₄ augmente initialement.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📊</span>La zone optimale de la nappe</p>
+            <p>Les émissions nettes les plus faibles correspondent à une nappe <strong>proche de la surface,
+              mais non constamment émergée</strong>. Dans cette zone optimale, la décomposition aérobie est
+              fortement limitée tandis que la production de CH₄ reste contenue par des couches aérées où les
+              méthanotrophes oxydent une partie du méthane. Un milieu trop saturé augmente le CH₄&nbsp;; un
+              milieu trop drainé augmente le CO₂. L'efficacité du rewetting repose donc sur la capacité à
+              stabiliser le niveau d'eau à cette profondeur d'équilibre.</p>
+          </div>
+
+          <p>Le rewetting apporte aussi des <strong>bénéfices rarement intégrés aux bilans
+            climatiques</strong> mais cruciaux pour la résilience&nbsp;: meilleure capacité d'amortissement
+            des crues, réduction de la compaction des sols, restauration de la filtration naturelle de l'eau,
+            réduction de la vulnérabilité aux feux dans les tourbières boréales et restauration des gradients
+            salins dans les milieux côtiers. Son efficacité varie toutefois selon les contextes&nbsp;: des
+            drains actifs en périphérie ou une subsidence avancée peuvent compromettre les efforts, et son
+            <strong>acceptabilité sociale</strong> dépend de partenariats avec les communautés locales, les
+            propriétaires fonciers et les agriculteurs — les projets les plus durables étant ceux qui intègrent
+            des bénéfices locaux tangibles, comme la paludiculture ou la réduction des coûts d'entretien des
+            drains.</p>
+        </section>
+
+        <section aria-labelledby="s-gouvernance">
+          <h2 id="s-gouvernance"><span class="num">9.</span>Cadres de gestion et politiques publiques<a class="anchor" href="#s-gouvernance" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le cadre international le plus influent demeure la <strong>Convention de Ramsar</strong> (1971),
+            premier traité environnemental mondial centré sur un type d'écosystème. Dépourvue de mécanismes
+            coercitifs, elle engage les États à identifier et protéger des milieux humides d'importance
+            internationale, à planifier leur usage durable et à les intégrer dans l'aménagement du
+            territoire&nbsp;; son efficacité varie toutefois fortement d'un pays à l'autre, et la majorité des
+            sites inscrits restent soumis à des pressions importantes, souvent liées à l'insuffisance de mise
+            en œuvre nationale.</p>
+          <p>Au Canada, la gouvernance se situe à l'intersection des compétences <strong>fédérales,
+            provinciales et municipales</strong>. Le fédéral intervient surtout via la Loi sur les pêches, la
+            législation sur les espèces en péril et les engagements internationaux, mais ce sont les provinces
+            qui détiennent l'autorité sur l'aménagement, l'agriculture et la gestion de l'eau, produisant une
+            mosaïque de régimes très hétérogènes&nbsp;: certaines provinces, comme l'Alberta et le Manitoba,
+            visent une gestion des pertes nettes ou une conservation «&nbsp;sans perte&nbsp;», d'autres
+            demeurent permissives. Au Québec, la LCMHH renforce l'évitement et impose les PRMHH aux MRC, mais
+            les compensations financières ne garantissent pas le rétablissement des fonctions perdues.</p>
+          <p>Le cadre des politiques publiques doit également tenir compte des impératifs climatiques
+            croissants. Les milieux humides occupent une place stratégique dans les inventaires de gaz à effet
+            de serre, mais l'intégration de leur carbone y demeure partielle, car les dynamiques de CO₂, CH₄ et
+            N₂O sont difficiles à mesurer et hautement variables. Le Canada, pays riche en tourbières, fait
+            face à un défi particulier&nbsp;: concilier l'exploitation des ressources (forêts, agriculture,
+            mines) avec la préservation d'immenses réservoirs de carbone susceptibles de se transformer en
+            sources massives si les conditions hydriques sont modifiées. S'y ajoutent les outils économiques —
+            <strong>paiements pour services écosystémiques</strong> — pour compenser équitablement les
+            propriétaires fonciers.</p>
+          <p>À cette complexité s'ajoutent les enjeux de <strong>gouvernance autochtone</strong>. Une part
+            importante des milieux humides du Canada se trouve sur des territoires ancestraux, et leur gestion
+            exige une approche collaborative fondée sur le respect des droits, des savoirs traditionnels et de
+            l'autodétermination. Les cadres les plus innovants reconnaissent que la conservation ne peut être
+            durable que si elle est <strong>co-construite</strong> avec les communautés autochtones, qui
+            possèdent des connaissances écologiques profondes&nbsp;; la création d'aires protégées autochtones
+            témoigne de cette transition vers une gouvernance plus inclusive.</p>
+        </section>
+
+        <section aria-labelledby="s-futur">
+          <h2 id="s-futur"><span class="num">10.</span>Rôle climatique, adaptation et trajectoires futures<a class="anchor" href="#s-futur" aria-label="Lien vers cette section">#</a></h2>
+          <p>Au cœur de ces enjeux se trouve le <strong>rôle climatique</strong> des milieux humides. Ils
+            stabilisent le climat à long terme en stockant du carbone, atténuent les inondations et les
+            sécheresses, et protègent les communautés côtières contre les tempêtes et l'élévation du niveau de
+            la mer. Leur dégradation, à l'inverse, peut amplifier certaines des rétroactions climatiques les
+            plus préoccupantes. La préservation des tourbières boréales canadiennes et québécoises et la
+            restauration hydrologique apparaissent ainsi comme des <strong>investissements
+            stratégiques</strong> pour l'atténuation et l'adaptation.</p>
+          <p>Les scénarios climatiques montrent que les milieux humides seront confrontés à des régimes
+            hydriques de plus en plus instables. Les tourbières boréales, sensibles à l'assèchement estival,
+            pourraient connaître une augmentation de la fréquence et de l'intensité des feux — parfois
+            souterrains, brûlant des couches de tourbe millénaire et déclenchant des émissions massives de
+            CO₂. La diminution du manteau neigeux et le <strong>dégel du pergélisol</strong> créent des
+            mosaïques de milieux humides de nouvelle génération, parfois temporairement riches en méthane mais
+            souvent instables.</p>
+          <p>Dans les régions côtières, l'<strong>élévation du niveau de la mer</strong> représente l'un des
+            risques les plus graves&nbsp;: marais salés, mangroves et estuaires ne se maintiendront que s'ils
+            disposent de l'espace pour migrer vers l'intérieur et d'apports sédimentaires suffisants. Dans les
+            zones densément peuplées, où les infrastructures limitent cette migration, les marais risquent de
+            s'enfoncer et de disparaître. Les milieux intérieurs, eux, dépendront de la modification des
+            régimes de crues et de la capacité des gestionnaires à <strong>restaurer les connexions
+            hydrologiques</strong> et à laisser les rivières investir leurs plaines inondables.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🚨</span>Points de bascule</p>
+            <p>Plusieurs seuils où une perturbation faible peut entraîner un changement abrupt et irréversible
+              ont été identifiés&nbsp;: la baisse prolongée de la nappe, qui transforme une tourbière en source
+              chronique de CO₂&nbsp;; la perte d'épaisseur critique de tourbe, qui expose le milieu à un
+              embrasement complet&nbsp;; l'invasion d'espèces exotiques modifiant la structure et les
+              fonctions&nbsp;; la compression côtière, lorsque les marais sont prisonniers entre la mer qui
+              monte et l'urbanisation&nbsp;; et l'altération irréversible des réseaux hydrologiques par la
+              multiplication des infrastructures.</p>
+          </div>
+
+          <p>Les perspectives futures oscillent entre deux trajectoires. La première, marquée par la poursuite
+            de la dégradation, mènerait à une perte irréversible des fonctions hydrologiques, écologiques et
+            climatiques. La seconde, fondée sur la restauration hydrologique, la protection proactive,
+            l'innovation technologique (télédétection, drones, radars SAR, contrôle hydrique adaptatif) et la
+            gouvernance inclusive, offre la promesse d'écosystèmes capables de résister aux chocs climatiques
+            et de contribuer activement à l'atténuation et à l'adaptation. Entre ces deux trajectoires se joue
+            un choix collectif&nbsp;: reconnaître que les milieux humides ne sont pas seulement des éléments du
+            paysage, mais des systèmes essentiels au fonctionnement des territoires et à la stabilité du
+            climat.</p>
+        </section>
+
+        <!-- ============================== QUIZ ============================== -->
+        <section class="quiz" aria-labelledby="quiz-h">
+          <h2 id="quiz-h"><span class="num">11.</span>Quiz — questions d'approfondissement<a class="anchor" href="#quiz-h" aria-label="Lien vers cette section">#</a></h2>
+          <p class="quiz__intro">Testez votre compréhension. Réfléchissez d'abord, puis dévoilez la
+            réponse suggérée.</p>
+          <div class="quiz__controls">
+            <button type="button" class="btn btn--ghost" data-quiz-showall>Afficher toutes les réponses</button>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q1-btn" aria-expanded="true" aria-controls="q1-ans">
+              <span class="qnum" aria-hidden="true">1</span>
+              <span class="qtext">Pourquoi parle-t-on d'un «&nbsp;comportement climatique ambivalent&nbsp;» des milieux humides&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q1-ans" role="region" aria-labelledby="q1-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Ils refroidissent le climat à long terme en stockant d'énormes quantités de carbone, mais
+                peuvent le réchauffer à court terme par leurs émissions naturelles de CH₄, un gaz dont le
+                pouvoir de réchauffement sur vingt ans est près de quatre-vingts fois supérieur à celui du
+                CO₂. Le bilan net dépend de l'équilibre entre stockage et émissions, lui-même dominé par la
+                nappe phréatique.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q2-btn" aria-expanded="true" aria-controls="q2-ans">
+              <span class="qnum" aria-hidden="true">2</span>
+              <span class="qtext">Qu'est-ce qui distingue un bog d'un fen, et pourquoi cette distinction compte-t-elle&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q2-ans" role="region" aria-labelledby="q2-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Le bog (ombrotrophe) est alimenté uniquement par la pluie&nbsp;: acide, pauvre en
+                nutriments, dominé par les sphaignes. Le fen (minérotrophe) est connecté aux eaux
+                souterraines&nbsp;: plus minéralisé, pH plus élevé, diversité végétale plus grande. Cette
+                différence d'alimentation hydrique influence la végétation, le potentiel de stockage du
+                carbone, les émissions de GES et la sensibilité aux perturbations.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q3-btn" aria-expanded="true" aria-controls="q3-ans">
+              <span class="qnum" aria-hidden="true">3</span>
+              <span class="qtext">Pourquoi les émissions nettes de GES sont-elles minimales lorsque la nappe est proche de la surface&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q3-ans" role="region" aria-labelledby="q3-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Dans cette zone optimale, la décomposition aérobie (et donc le CO₂) est fortement limitée
+                par l'absence d'oxygène en profondeur, tandis que les couches superficielles encore aérées
+                permettent aux méthanotrophes d'oxyder une partie du CH₄ avant qu'il atteigne l'atmosphère.
+                Un milieu trop saturé émet plus de CH₄&nbsp;; un milieu trop drainé émet plus de CO₂.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q4-btn" aria-expanded="true" aria-controls="q4-ans">
+              <span class="qnum" aria-hidden="true">4</span>
+              <span class="qtext">Pourquoi le rewetting devient-il climatiquement avantageux malgré une hausse initiale du CH₄&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q4-ans" role="region" aria-labelledby="q4-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>La remontée de l'eau interrompt presque immédiatement la décomposition aérobie, réduisant
+                fortement le CO₂ et le N₂O. Le CH₄ augmente souvent les premières années (pic de méthane
+                post-restauration), mais son temps de vie atmosphérique est court&nbsp;: sur plusieurs
+                décennies, la baisse du CO₂ domine largement, produisant un refroidissement net (Zou et al.,
+                2022).</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q5-btn" aria-expanded="true" aria-controls="q5-ans">
+              <span class="qnum" aria-hidden="true">5</span>
+              <span class="qtext">Pourquoi la restauration échoue-t-elle si l'on ne corrige pas les causes initiales de dégradation&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q5-ans" role="region" aria-labelledby="q5-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Restaurer une tourbière tout en laissant le drainage agricole actif en périphérie, ou une
+                plaine inondable en maintenant une digue en aval, revient à combattre les effets sans
+                corriger les sources. La saturation reste instable, l'oxydation se poursuit et les fonctions
+                ne se rétablissent pas&nbsp;: la restauration doit s'attaquer à la racine des perturbations
+                et s'appuyer sur un suivi de plusieurs décennies.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="conclusion" aria-labelledby="resume-h">
+          <h2 id="resume-h"><span class="num">12.</span>En résumé<a class="anchor" href="#resume-h" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les milieux humides sont des infrastructures écologiques essentielles&nbsp;: comprendre leur
+            hydrologie et leur biogéochimie, c'est saisir pourquoi préserver l'eau qui les définit est l'un
+            des leviers les plus puissants — et les plus urgents — de l'action climatique.</p>
+          <ul>
+            <li>Définis par la présence prolongée d'eau, les milieux humides forment une <strong>mosaïque de
+              types</strong> (marais, marécages, bogs, fens, eaux peu profondes), classés en plusieurs
+              dizaines de sous-types par la Convention de Ramsar (1971)&nbsp;; les milieux créés compensent
+              mal les milieux naturels.</li>
+            <li>Ils jouent un rôle hydrologique majeur&nbsp;: stockage des crues, soutien des étiages,
+              recharge des nappes et <strong>filtration naturelle</strong>, d'où leur valeur pour
+              l'adaptation aux inondations et aux sécheresses.</li>
+            <li>Les <strong>tourbières</strong> stockent près du tiers du carbone mondial des sols sur ~3&nbsp;%
+              des terres&nbsp;; cet équilibre millénaire dépend d'un compromis fin entre stockage de CO₂ et
+              émissions de CH₄, gouverné de façon non linéaire par le niveau de la nappe.</li>
+            <li>Drainage, conversion, pollution, réchauffement et dégel ont fait disparaître la moitié à
+              87&nbsp;% des milieux humides depuis 1700, transformant des puits en <strong>sources de
+              carbone</strong> et approchant des points de bascule. Au Québec, ~19&nbsp;% des milieux des
+              Basses-terres ont été perturbés (1990–2011), majoritairement sans permis.</li>
+            <li>Le <strong>rewetting</strong> (Zou et al., 2022) est l'un des leviers d'atténuation les plus
+              rapides&nbsp;: sans lui, ~408&nbsp;Gt CO₂e seraient émises d'ici 2100. Son succès exige une
+              gouvernance solide (Ramsar, LCMHH, gouvernance autochtone), l'élimination des causes de
+              dégradation et un suivi de long terme.</li>
+          </ul>
+          <div class="reflection">
+            <p class="reflection__title"><span aria-hidden="true">🧠</span> À vous de réfléchir</p>
+            <p>On vous confie la restauration d'une tourbière drainée en zone agricole afin d'en refaire un
+              puits de carbone. À quelle profondeur viseriez-vous la nappe pour minimiser les émissions
+              nettes de GES, et pourquoi une nappe trop haute serait-elle contre-productive&nbsp;? Quels
+              drains périphériques devez-vous neutraliser pour éviter une saturation instable&nbsp;? Et
+              pourquoi un suivi sur plusieurs décennies — plutôt que sur les premières années, marquées par le
+              pic de méthane post-restauration — est-il indispensable avant de conclure que l'intervention
+              refroidit réellement le climat&nbsp;?</p>
+          </div>
+        </section>
+
+        <nav class="lecture-nav" aria-label="Navigation entre les leçons">
+          <a class="prev" href="index.html">
+            <span class="dir">← Accueil</span>
+            <span class="ttl">Tous les modules</span>
+          </a>
+          <a class="next" href="module10.html">
+            <span class="dir">Module 10 →</span>
+            <span class="ttl">Lacs, rivières et réservoirs</span>
+          </a>
+        </nav>
+      </article>
+
+      <!-- Sommaire -->
+      <aside class="toc" aria-label="Sommaire de la leçon">
+        <h2>Sur cette page</h2>
+        <nav>
+          <ol>
+            <li><a href="#s-def">Définition et classifications</a></li>
+            <li><a href="#s-typo">Typologie des milieux humides</a></li>
+            <li><a href="#s-hydro">Rôle hydrologique</a></li>
+            <li><a href="#s-carbone">Carbone, climat, CO₂ &amp; CH₄</a></li>
+            <li><a href="#s-menaces">Dégradation et pressions</a></li>
+            <li><a href="#s-quebec">Le cas du Québec</a></li>
+            <li><a href="#s-restauration">Restauration et conservation</a></li>
+            <li><a href="#s-rewetting">Rewetting et climat</a></li>
+            <li><a href="#s-gouvernance">Gouvernance et politiques</a></li>
+            <li><a href="#s-futur">Rôle climatique et avenir</a></li>
+            <li><a href="#quiz-h">Quiz</a></li>
+            <li><a href="#resume-h">En résumé</a></li>
+          </ol>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="commentaires.html">Vous avez un commentaire&nbsp;?</a>
+        <a href="index.html">Accueil</a>
+        <a href="module10.html">Module suivant</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

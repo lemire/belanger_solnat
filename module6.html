@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 6 — (Re)boisement, plantations et restauration</title>
+  <meta name="description" content="Potentiel climatique du boisement et du reboisement, dynamique de la dette carbone, restauration des sites dégradés, usages du bois, plantations contre forêts naturelles, albédo, incendies et stratégie forestière intégrée.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="lecture-layout">
+      <article class="lecture-body">
+        <header class="lecture-head">
+          <p class="eyebrow">Module 6 · Forêts</p>
+          <h1 class="lecture-title">(Re)boisement, plantations et restauration</h1>
+          <div class="lecture-meta">
+            <span class="chip">🌳 Boisement &amp; reboisement</span>
+            <span class="chip">⏳ Dette carbone</span>
+            <span class="chip">🪵 Usages du bois</span>
+          </div>
+        </header>
+
+        <div class="intro-card">
+          <p class="intro-label">Présentation du module</p>
+          <p>Le boisement (créer une forêt là où il n'en existait pas récemment) et le reboisement
+            (restaurer un couvert forestier perdu) figurent parmi les solutions climatiques naturelles
+            les plus puissantes&nbsp;: les écosystèmes forestiers fournissent environ 10&nbsp;% de la
+            réduction annuelle naturelle des émissions anthropiques. Leur potentiel réside autant dans
+            la séquestration active du carbone que dans la restauration de paysages dégradés ou
+            sous-utilisés — mines abandonnées, friches agricoles, sites industriels.</p>
+          <p>Mais planter des arbres n'est pas une solution miracle. L'efficacité climatique dépend du
+            type de site, du rythme de croissance des essences, de la stabilité à long terme, des
+            perturbations (feux, sécheresses, insectes) et surtout du <strong>devenir du bois
+            récolté</strong>. Ce module distingue les scénarios réellement gagnants des interventions
+            qui n'offrent que des gains temporaires, voire qui engendrent une dette carbone difficile à
+            rattraper.</p>
+        </div>
+
+        <section class="objectives" aria-labelledby="obj-h">
+          <h2 id="obj-h" class="objectives__title"><span aria-hidden="true">🎯</span> Objectifs d'apprentissage</h2>
+          <p>À la fin de ce module, vous serez en mesure de&nbsp;:</p>
+          <ul>
+            <li>expliquer pourquoi le boisement et le reboisement comptent parmi les leviers climatiques majeurs et quels sites ils ciblent en priorité&nbsp;;</li>
+            <li>relier le potentiel climatique au <strong>bilan net</strong>, à la nature du site et aux mécanismes biogéochimiques de séquestration&nbsp;;</li>
+            <li>définir la notion de <strong>dette carbone</strong> et de point d'équilibre, et les relier au taux de croissance des essences et aux trajectoires temporelles&nbsp;;</li>
+            <li>justifier pourquoi la restauration des sites dégradés (mines d'amiante, friches) offre un gain net particulièrement robuste&nbsp;;</li>
+            <li>évaluer l'effet des usages du bois (bois d'œuvre, papier, bioénergie) et de la substitution sur le bilan net&nbsp;;</li>
+            <li>comparer plantations et forêts naturelles en matière de carbone, de biodiversité, d'albédo et de résilience aux incendies&nbsp;;</li>
+            <li>reconnaître les <strong>pièges à éviter</strong> (conversion, plantations inappropriées, dette écologique) et placer la biodiversité au cœur des décisions&nbsp;;</li>
+            <li>articuler une stratégie intégrée combinant conservation, restauration, boisement réfléchi et gestion adaptative.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="s-intro">
+          <h2 id="s-intro"><span class="num">1.</span>Pourquoi mobiliser le boisement et le reboisement&nbsp;?<a class="anchor" href="#s-intro" aria-label="Lien vers cette section">#</a></h2>
+          <p>Depuis que le GIEC a dressé la liste des interventions naturelles les plus efficaces pour
+            réduire les concentrations de CO₂, il est bien établi que la restauration, la création ou
+            l'expansion de couverts forestiers constituent des leviers puissants. À l'échelle globale, les
+            écosystèmes forestiers fournissent environ 10&nbsp;% de la réduction annuelle naturelle des
+            émissions anthropiques, et leur potentiel réside autant dans la séquestration active du carbone
+            que dans la restauration de paysages dégradés ou sous-utilisés. Le <strong>boisement</strong>
+            (création d'une forêt là où il n'en existait pas récemment) et le <strong>reboisement</strong>
+            (restauration d'un couvert perdu) sont ainsi des moteurs essentiels de la transition vers des
+            systèmes écologiques plus durables.</p>
+          <p>Leur importance est amplifiée par un contexte où des millions d'hectares de terres sont
+            dégradés au point que la régénération naturelle est lente, difficile ou impossible. Mines
+            abandonnées, friches agricoles, sites industriels, terres compactées ou polluées&nbsp;: ces
+            zones, souvent perçues comme des passifs environnementaux, sont en réalité des
+            <strong>opportunités</strong> pour renforcer les puits de carbone. Les projets de restauration
+            de sites miniers, notamment au Québec, montrent qu'un écosystème boisé peut se reconstituer
+            même sur des substrats extrêmes, à condition d'appliquer des stratégies appropriées de
+            préparation du sol, de choix d'essences, de fertilisation organique et de soins sylvicoles.
+            Restaurer ainsi un site, ce n'est pas seulement séquestrer du carbone&nbsp;: c'est rétablir des
+            sols fonctionnels, stabiliser les pentes, améliorer la qualité de l'eau et restaurer la
+            biodiversité locale.</p>
+          <p>La plantation n'est cependant pas une solution miracle. Une grande partie du carbone
+            séquestré par les arbres finit par être relâchée&nbsp;: ce sont donc les trajectoires
+            d'utilisation du bois — bois d'œuvre durable, produits de courte durée de vie, énergie,
+            matériaux substitutifs — qui contrôlent une large part du bilan net. Il devient ainsi essentiel
+            d'intégrer les chaînes de transformation du bois dans les calculs climatiques, plutôt que de se
+            limiter aux stocks dans les forêts. Le boisement de terres pauvres implique en outre souvent une
+            <strong>dette carbone initiale</strong>, car la préparation du site émet du carbone et les
+            jeunes arbres en séquestrent peu&nbsp;: trouver l'équilibre entre productivité, stabilité et
+            diversité devient un élément clé du design de tout projet.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📘</span>Boisement, reboisement, conversion</p>
+            <p>Le <strong>boisement</strong> crée une forêt là où il n'en existait pas récemment&nbsp;;
+              le <strong>reboisement</strong> restaure un couvert perdu. À distinguer absolument de la
+              <strong>conversion</strong> d'une forêt naturelle en plantation, qui induit une perte
+              immédiate et souvent irréversible de biodiversité ainsi qu'un relâchement massif du
+              carbone du sol et de la biomasse. La littérature est unanime&nbsp;: remplacer une forêt
+              naturelle par une plantation, même très productive, entraîne presque toujours un bilan
+              négatif. Les politiques de reboisement doivent donc cibler les sites où la régénération
+              naturelle est compromise ou très lente, et non des écosystèmes déjà fonctionnels.</p>
+          </div>
+
+          <p>La demande mondiale en produits ligneux ne cesse d'augmenter, et les forêts naturelles ne
+            suffisent plus à alimenter l'industrie sans subir d'importantes pertes de biodiversité et de
+            carbone. Installées sur des terrains où la régénération naturelle est faible ou compromise, les
+            plantations représentent des solutions complémentaires qui réduisent la pression sur les
+            écosystèmes naturels tout en conservant des zones intactes. Enfin, les forêts urbaines et
+            périurbaines élargissent encore le tableau&nbsp;: leur capacité de séquestration est plus
+            faible, mais elles réduisent les îlots de chaleur, améliorent la qualité de l'air, modèrent les
+            microclimats et soutiennent la biodiversité. Le boisement n'est donc pas une simple addition
+            d'arbres&nbsp;: c'est une stratégie multidimensionnelle qui associe lutte climatique,
+            restauration écologique, production de biens forestiers et résilience des territoires.</p>
+        </section>
+
+        <section aria-labelledby="s-potentiel">
+          <h2 id="s-potentiel"><span class="num">2.</span>Le potentiel climatique et la dette carbone<a class="anchor" href="#s-potentiel" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le potentiel climatique du boisement est l'un des axes les plus étudiés — et parfois les plus
+            mal compris — parmi les solutions climatiques naturelles. L'idée intuitive selon laquelle
+            planter des arbres retire du CO₂ de l'atmosphère est juste, mais incomplète. Le véritable
+            potentiel dépend non seulement du carbone accumulé dans les arbres, mais aussi du type de site
+            restauré, du rythme de croissance, des perturbations anticipées, des usages futurs du bois et de
+            l'évolution des sols. Comprendre ces mécanismes est indispensable pour distinguer les scénarios
+            réellement bénéfiques de ceux qui n'offrent que des gains temporaires.</p>
+          <p>Le carbone absorbé est distribué dans la biomasse aérienne (tronc, branches, feuillage), la
+            biomasse racinaire, la litière et les sols. Si la croissance d'un arbre représente un gain de
+            court à moyen terme, ce sont les processus de formation et de stabilisation de la matière
+            organique du sol qui déterminent la <strong>permanence</strong> du puits. Sur les sites
+            dégradés, les sols peuvent accumuler du carbone sur des décennies lorsque des interventions
+            reconstituent une couche organique et des complexes organo-minéraux stables. À l'inverse, sur
+            des sols déjà riches en carbone — par exemple aux hautes latitudes — la plantation peut
+            perturber les dynamiques thermiques, accélérer la décomposition des horizons organiques et
+            entraîner une perte nette à long terme. Le potentiel se mesure donc au <strong>bilan
+            net</strong>&nbsp;: la captation de CO₂ moins les pertes ou émissions induites par
+            l'intervention.</p>
+          <p>Les études globales soulignent que les estimations varient de manière spectaculaire. Certains
+            scénarios suggèrent que les programmes A/R (afforestation et reforestation) pourraient
+            théoriquement séquestrer plusieurs gigatonnes de CO₂ par an, mais ces chiffres reposent souvent
+            sur des hypothèses idéalisées&nbsp;: croissance maximale, stabilité écologique parfaite, absence
+            de perturbations, disponibilité illimitée de terres. Lorsque les modèles intègrent les réalités
+            biophysiques, socioéconomiques et écologiques, les estimations deviennent plus raisonnables.
+            Les méta-analyses récentes montrent que la séquestration observée dans des projets bien conçus
+            se situe souvent entre <strong>3 et 8&nbsp;tonnes de CO₂ par hectare et par an</strong>, avec
+            des valeurs plus élevées sous les tropiques et plus modestes en milieu boréal. Ces chiffres
+            dépendent fortement des conditions locales et ne tiennent pas toujours compte de la dette
+            carbone initiale.</p>
+          <p>Le potentiel varie aussi fortement selon le type de territoire. Les <strong>forêts ouvertes et
+            milieux boréaux improductifs</strong> peuvent voir leur productivité augmenter par reboisement,
+            mais la présence d'horizons organiques profonds complique l'intervention&nbsp;: l'ombrage
+            modifie les flux thermiques du sol et peut conduire à des pertes de carbone profond. Les
+            <strong>friches agricoles</strong> figurent parmi les sites les plus favorables&nbsp;: sols
+            appauvris mais au fort potentiel de restauration, croissance rapide, aucune conversion
+            d'écosystème naturel. Les <strong>sites industriels et miniers</strong> (anciennes mines
+            d'amiante du Québec), du fait de leur absence quasi totale de carbone initial, offrent un
+            potentiel net très élevé&nbsp;: tout carbone accumulé est un gain réel, sans dette liée à la
+            perturbation d'un écosystème préexistant.</p>
+
+          <h3 id="s-potentiel-dette">La dynamique temporelle&nbsp;: dette carbone et point d'équilibre</h3>
+          <p>Le potentiel doit toujours être évalué dans le temps. Les premières années sont souvent
+            marquées par une dette carbone liée aux opérations de site (défrichement, préparation du sol),
+            aux émissions de la machinerie et à la décomposition accélérée de la matière organique exposée.
+            Cette dette peut être comblée en 10 à 20&nbsp;ans si les essences croissent vite et si les
+            conditions sont favorables&nbsp;; dans les milieux plus froids ou sur sols organiques profonds,
+            elle peut persister beaucoup plus longtemps et parfois ne jamais être compensée. Le
+            <strong>point d'équilibre carbone</strong> est le moment où la séquestration cumulée dépasse les
+            émissions initiales — l'indicateur fondamental pour juger qu'un projet A/R est réellement
+            bénéfique.</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 1.</span>Dette carbone et bénéfice net selon le type de site.</caption>
+              <thead>
+                <tr><th scope="col">Type de site</th><th scope="col">Carbone initial</th><th scope="col">Dette carbone</th><th scope="col">Bénéfice net</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Friches agricoles</td><td>Appauvri, modéré</td><td>Faible (récupérée en 5 à 15&nbsp;ans)</td><td>Élevé, sans conversion d'écosystème</td></tr>
+                <tr><td>Sites miniers / industriels</td><td>Quasi nul</td><td>Quasi inexistante</td><td>Gain net dès les premières années</td></tr>
+                <tr><td>Forêts ouvertes boréales</td><td>Variable</td><td>Modérée à longue</td><td>Modeste mais parfois durable</td></tr>
+                <tr><td>Sols organiques profonds</td><td>Élevé</td><td>Très longue, parfois jamais compensée</td><td>Souvent négatif&nbsp;: à éviter</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>Ces variations montrent l'importance cruciale de cibler les bons sites. Les évaluations
+            scientifiques modernes recommandent systématiquement d'<strong>éviter la plantation dans les
+            tourbières, sols organiques profonds, toundras arbustives</strong> ou milieux où la
+            régénération naturelle fonctionne déjà bien.</p>
+        </section>
+
+        <section aria-labelledby="s-croissance">
+          <h2 id="s-croissance"><span class="num">3.</span>Croissance, productivité et temporalité<a class="anchor" href="#s-croissance" aria-label="Lien vers cette section">#</a></h2>
+          <p>Comprendre le potentiel climatique exige de replacer les dynamiques de croissance dans une
+            perspective temporelle. Le carbone séquestré par une plantation n'est jamais un gain
+            immédiat&nbsp;: il résulte d'un processus cumulatif étalé sur des décennies. Le rythme auquel un
+            site boisé atteint un bilan positif dépend de la vitesse de croissance des essences, de la
+            fertilité du site, du climat local et des perturbations potentielles.</p>
+          <p>Les essences à croissance rapide — peuplier hybride, pin accéléré, certains eucalyptus —
+            accumulent beaucoup de biomasse en quelques décennies et compensent vite la dette initiale.
+            Mais cette rapidité s'accompagne de compromis écologiques&nbsp;: moindre résilience aux stress,
+            vulnérabilité aux maladies, épuisement plus rapide des sols, réduction de la diversité
+            structurelle et peuplements homogènes susceptibles d'être décimés par un seul vecteur de
+            perturbation. Les essences à croissance lente, comme plusieurs feuillus nordiques, séquestrent
+            moins au début mais maintiennent un puits plus stable&nbsp;: leur biomasse plus dense contribue
+            à une accumulation plus durable, à une diversité d'habitats accrue et à une résilience générale
+            plus forte, particulièrement là où les perturbations climatiques s'intensifient.</p>
+          <p>La récupération de la dette varie fortement selon les stratégies. <strong>Sur friches
+            agricoles</strong>, la dette est faible et se rattrape souvent en 5 à 15&nbsp;ans, faute de
+            perte initiale dans la végétation ou les sols. <strong>Sur terres minéralisées ou sites miniers
+            restaurés</strong>, elle est quasi inexistante&nbsp;: la plantation représente un gain net dès
+            les premières années. <strong>Sur sols organiques ou milieux boréaux riches en carbone</strong>,
+            elle peut persister des décennies, voire jamais être compensée, si l'ombre du couvert réchauffe
+            le sol et accélère la décomposition des horizons organiques. Un boisement mal placé peut donc
+            produire un impact négatif malgré une croissance vigoureuse en surface.</p>
+
+          <h3 id="s-croissance-trajectoires">Trois échelles de temps</h3>
+          <p>On distingue trois phases pour comprendre les bénéfices climatiques d'un boisement&nbsp;:
+            la phase de <strong>compensation</strong> (0 à 20&nbsp;ans), dominée par la récupération de
+            la dette, où les jeunes arbres séquestrent peu et restent vulnérables, et où la plantation peut
+            même représenter une source nette d'émissions si des opérations intensives ont été
+            nécessaires&nbsp;; la phase d'<strong>accumulation accélérée</strong> (20 à 40&nbsp;ans), où la
+            croissance et la séquestration annuelle atteignent leur pic et où s'obtient l'essentiel du
+            bénéfice, mais où le peuplement reste sensible aux sécheresses, feux et maladies&nbsp;; et la
+            phase de <strong>stabilisation et maturité</strong> (au-delà de 40&nbsp;ans), où l'accumulation
+            ralentit mais où une forêt mature stocke beaucoup plus de carbone qu'une forêt jeune, même si
+            elle en séquestre moins chaque année. Climat, type de sol, régime hydrique et diversité des
+            essences modulent puissamment ces courbes&nbsp;: une plantation bien adaptée offre un bénéfice
+            clair, une plantation mal adaptée une dette prolongée.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">💡</span>Hybrides exotiques ou essences indigènes&nbsp;?</p>
+            <p>Les essences exotiques à croissance rapide ne sont réellement avantageuses que sur des
+              sites dépourvus de régénération naturelle, des sols extrêmement pauvres, ou des terres où
+              une production rapide s'impose. Ailleurs, notamment là où les espèces indigènes se
+              régénèrent spontanément, elles créent souvent une dette carbone par la préparation du
+              terrain, la déstructuration des sols et la perte d'habitats préexistants. Sur des horizons
+              de 40 à 80&nbsp;ans, les <strong>plantations mixtes d'espèces indigènes</strong> surpassent
+              fréquemment les monocultures intensives en bénéfices climatiques et en résilience.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-restauration">
+          <h2 id="s-restauration"><span class="num">4.</span>Restaurer les sites dégradés<a class="anchor" href="#s-restauration" aria-label="Lien vers cette section">#</a></h2>
+          <p>La restauration écologique des sites dégradés offre le potentiel climatique le plus net et
+            le plus robuste. Sur ces terres transformées par l'activité humaine — mines abandonnées,
+            terres industrielles, friches agricoles, sols érodés, compactés ou pollués — les stocks initiaux
+            de carbone sont souvent extrêmement faibles. Contrairement à une plantation réalisée en milieu
+            naturel, où le remplacement d'un couvert existant s'accompagne d'une perte initiale parfois
+            considérable, la restauration crée un puits entièrement nouveau, sans concurrencer aucun
+            écosystème préexistant&nbsp;: <strong>chaque gramme de carbone incorporé représente un gain
+            net</strong>.</p>
+          <p>Les anciennes mines d'amiante du Québec (Val-des-Sources, Thetford&nbsp;Mines) illustrent ce
+            potentiel. Le sol y est pratiquement stérile&nbsp;: dépourvu d'humus, alcalin, fibreux,
+            instable et souvent toxique. La colonisation naturelle y est presque inexistante et les pentes
+            exposées sont sujettes à l'érosion éolienne. Malgré ces conditions, plusieurs décennies
+            d'expériences montrent qu'un couvert forestier fonctionnel peut s'établir lorsque des
+            interventions ciblées l'accompagnent. Au fil des années, la litière s'accumule, les horizons
+            organiques se reforment, les communautés microbiennes se diversifient et le milieu minéral
+            inerte se transforme graduellement en sol vivant. L'apparition d'un sous-bois, le retour
+            d'invertébrés, l'implantation d'arbustes indigènes et la recolonisation par les oiseaux
+            établissent une dynamique de biodiversité impossible sans intervention.</p>
+          <p>La restauration comporte néanmoins des défis majeurs. Les sols compactés, saturés en minéraux
+            toxiques ou dépourvus de structure exigent une préparation adaptée — amendements organiques,
+            scarification, travaux d'amélioration de la rétention d'eau et de la porosité — qui génère une
+            dépense énergétique et une émission carbone initiale. Mais comme le sol de départ contient peu
+            ou pas de carbone, cette dépense est généralement compensée rapidement par la croissance des
+            plantations. Le succès dépend de la qualité de la préparation, du choix des essences, de
+            l'intégration de symbioses microbiennes, de la capacité des sols à retenir l'humidité, des
+            conditions climatiques et du suivi sylvicole, surtout dans les premières années où les jeunes
+            arbres restent vulnérables au vent, au gel et à la sécheresse.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🌱</span>Les clés d'une restauration réussie</p>
+            <p>Le succès repose sur une combinaison de techniques&nbsp;: amendements organiques favorisant
+              l'établissement des microorganismes du sol, ajout de <strong>biochar</strong>, choix
+              d'essences pionnières ou tolérantes aux conditions extrêmes, intégration de
+              <strong>symbioses microbiennes</strong> (mycorhizes), et création de microsites protégeant
+              les racines et améliorant les échanges gazeux. Les bénéfices dépassent largement le
+              carbone&nbsp;: stabilité des sols, réduction de l'érosion, limitation de la dispersion de
+              contaminants, filtration hydrique et retour de la biodiversité.</p>
+          </div>
+
+          <p>Il faut toutefois distinguer nettement la restauration de sites dégradés — interventions
+            positives, cumulatives, souvent nécessaires — de la conversion de forêts naturelles en
+            plantations, qui entraîne presque toujours des pertes nettes de carbone, de biodiversité et de
+            services. Restaurer un site improductif, c'est créer un écosystème là où il n'en existait
+            plus&nbsp;; convertir un écosystème fonctionnel, c'est en détruire un pour le remplacer par un
+            système simplifié dont les bénéfices ne compenseront, dans la plupart des cas, ni la perte
+            initiale ni les dommages écologiques à long terme. La restauration des sites dégradés réunit
+            ainsi bénéfices climatiques, écologiques et sociaux sans imposer les compromis difficiles
+            associés à d'autres scénarios de plantation.</p>
+        </section>
+
+        <section aria-labelledby="s-bois">
+          <h2 id="s-bois"><span class="num">5.</span>Usages du bois et effets de substitution<a class="anchor" href="#s-bois" aria-label="Lien vers cette section">#</a></h2>
+          <p>Le potentiel climatique du boisement ne dépend pas uniquement du carbone accumulé durant la
+            croissance&nbsp;: il dépend tout autant du devenir du bois après la récolte. Un arbre est un
+            réservoir temporaire&nbsp;: lorsque sa biomasse est transformée, utilisée ou décomposée, le
+            carbone qu'elle contient retourne tôt ou tard dans l'atmosphère. L'impact climatique d'un projet
+            ne peut donc être évalué sans considérer le <strong>cycle de vie complet</strong> des produits
+            du bois et les effets de substitution qu'ils procurent. Ignorer cet aspect conduit
+            inévitablement à des estimations biaisées, trop optimistes ou trop pessimistes selon le
+            scénario.</p>
+          <p>Le bois d'œuvre et les matériaux massifs (charpentes, poutres lamellées, panneaux CLT) gardent
+            le carbone stocké pendant des décennies, parfois plus d'un siècle, prolongeant l'effet de
+            séquestration initiale de l'arbre. Ce bénéfice est d'autant plus grand que ces produits
+            remplacent le béton et l'acier, intensifs en carbone&nbsp;: l'<strong>effet de
+            substitution</strong>, qui consiste à éviter des émissions générées autrement, s'ajoute au
+            carbone biologiquement fixé. Pour certaines catégories de bâtiments, la réduction d'émissions
+            liée à la substitution peut même dépasser le carbone contenu dans le bois lui-même.</p>
+          <p>À l'opposé, le papier et les cartons à courte durée de vie offrent peu ou pas de bénéfice
+            durable&nbsp;: leur carbone est relâché rapidement par décomposition ou incinération, et la
+            substitution est marginale. La séquestration initiale fournie par la plantation est alors
+            partiellement ou totalement annulée à court terme. La <strong>bioénergie</strong> demeure la
+            question la plus controversée. En théorie carboneutre si les arbres récoltés sont remplacés par
+            de nouvelles plantations absorbant un montant équivalent de CO₂, elle libère en pratique de
+            grandes quantités de carbone à la combustion, alors que la croissance compensatrice s'étend sur
+            des décennies — une dette temporelle particulièrement problématique dans l'urgence climatique,
+            où les réductions doivent être rapides et massives.</p>
+          <p>De plus, la bioénergie mobilise souvent des résidus forestiers ou des arbres entiers dans des
+            proportions qui réduisent les fonctions écosystémiques, perturbent le sol et compromettent la
+            régénération naturelle. Les scénarios bioénergétiques véritablement bénéfiques sont donc rares
+            et exigent des conditions très strictes&nbsp;: récolte de résidus qui auraient décomposé
+            rapidement, absence de conversion de forêts naturelles, distances de transport courtes,
+            régénération absolument garantie. Faute de quoi, tant de scénarios bioénergétiques s'avèrent
+            « perdants-perdants », détournant du bois d'œuvre vers des usages à faible valeur climatique.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📊</span>Partager la charge de stockage</p>
+            <p>Les stratégies optimales combinent une croissance soutenue, une récolte modérée et un usage
+              majoritaire du bois dans des produits à <strong>longue durée de vie</strong>, afin de
+              partager la charge de stockage entre l'écosystème forestier et le bâti. Une foresterie
+              orientée vers le bois d'œuvre, à rotations longues, maximise les bénéfices climatiques tout
+              en soutenant mieux la biodiversité&nbsp;; une sylviculture orientée vers la fibre ou
+              l'énergie accélère la libération du carbone. Les modèles climatiques doivent donc intégrer
+              non seulement les flux de carbone forestier, mais aussi les trajectoires socioéconomiques de
+              la demande en bois.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-comparaison">
+          <h2 id="s-comparaison"><span class="num">6.</span>Plantations contre forêts naturelles<a class="anchor" href="#s-comparaison" aria-label="Lien vers cette section">#</a></h2>
+          <p>La comparaison entre plantations forestières et forêts naturelles occupe une place centrale
+            dans les débats climatiques. Les plantations sont souvent perçues comme un moyen rapide
+            d'accumuler du carbone grâce à leur productivité élevée&nbsp;; les forêts naturelles, plus
+            anciennes et complexes, sont reconnues pour leur immense stock de carbone, leur résilience et
+            leur capacité à fournir de multiples services. Comprendre leurs forces et leurs limites est
+            essentiel pour orienter les politiques.</p>
+          <p>Les plantations se caractérisent par leur homogénéité&nbsp;: souvent une seule espèce,
+            sélectionnée pour sa croissance rapide, sa rectitude ou son rendement. Cette homogénéité permet
+            une planification efficace, une récolte prévisible et une productivité élevée dans les premières
+            décennies. Mais le stockage atteint vite un plateau&nbsp;: une fois les arbres mûrs ou récoltés,
+            le système repart à zéro et reproduit un cycle de stockage et de relargage. Les plantations
+            offrent ainsi une séquestration <strong>rapide mais transitoire</strong>, limitée par la
+            rotation et par les usages finaux du bois.</p>
+          <p>Les forêts naturelles offrent un contraste saisissant. Leur complexité structurelle — arbres
+            d'âges variés, diversité d'essences, sous-bois riche, sols profondément organiques — permet
+            d'atteindre des stocks bien supérieurs. Elles accumulent du carbone sur des siècles, voire des
+            millénaires, et des processus internes (formation de bois mort, stabilisation de la matière
+            organique, succession végétale) renforcent continuellement ce stockage. Leur résilience est
+            également supérieure&nbsp;: la diversité structurelle, fonctionnelle et génétique limite les
+            risques de mortalité généralisée lors d'épisodes climatiques extrêmes. Sur le plan des services
+            écosystémiques, les plantations fournissent surtout du bois, tandis que les forêts naturelles
+            régulent les microclimats, soutiennent la biodiversité, filtrent l'eau, abritent la faune et
+            stabilisent les sols.</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 2.</span>Plantation monospécifique contre forêt naturelle diversifiée.</caption>
+              <thead>
+                <tr><th scope="col">Critère</th><th scope="col">Plantation monospécifique</th><th scope="col">Forêt naturelle diversifiée</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Vitesse de séquestration</td><td>Rapide, puis plateau</td><td>Lente mais continue</td></tr>
+                <tr><td>Stock total à long terme</td><td>Limité par la rotation</td><td>Très élevé (siècles)</td></tr>
+                <tr><td>Biodiversité</td><td>Faible, niches réduites</td><td>Élevée, réseau trophique riche</td></tr>
+                <tr><td>Résilience aux perturbations</td><td>Faible (feu, sécheresse, maladies)</td><td>Élevée, amortit les chocs</td></tr>
+                <tr><td>Services écosystémiques</td><td>Surtout production de bois</td><td>Eau, microclimat, habitats, sols</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>Les plantations bien conçues peuvent toutefois jouer un rôle positif sur des sites dégradés ou
+            improductifs (friches, anciennes mines), où elles reconstituent une couverture végétale,
+            restaurent la structure du sol, limitent l'érosion et fournissent de nouveaux habitats. Les
+            plantations <strong>mixtes</strong>, intégrant plusieurs essences, s'avèrent plus résistantes
+            aux stress climatiques et biologiques que les monocultures, et leur contribution à la
+            biodiversité dépasse largement celle des plantations monospécifiques traditionnelles. La
+            <strong>restauration naturelle assistée</strong> — laisser la dynamique spontanée opérer en
+            l'accompagnant — constitue une option souvent sous-estimée mais particulièrement économe.</p>
+          <p>À l'inverse, établir une plantation aux dépens d'une forêt naturelle est l'un des scénarios les
+            plus défavorables&nbsp;: la conversion relâche le carbone de la biomasse et du sol, crée une
+            dette qui peut prendre un siècle ou plus à être compensée, et les analyses globales montrent que,
+            dans la majorité des cas, les plantations ne parviennent jamais à restaurer les stocks initiaux
+            ni la richesse écologique du système originel. La stratégie idéale ne consiste donc pas à
+            opposer plantations et forêts naturelles, mais à articuler leurs forces complémentaires&nbsp;:
+            les plantations situées aux bons endroits soutiennent les besoins en bois, tandis que les forêts
+            naturelles sont préservées comme piliers du stockage durable, de la biodiversité et de la
+            résilience.</p>
+        </section>
+
+        <section aria-labelledby="s-pieges">
+          <h2 id="s-pieges"><span class="num">7.</span>Pièges à éviter&nbsp;: conversion et plantations inappropriées<a class="anchor" href="#s-pieges" aria-label="Lien vers cette section">#</a></h2>
+          <p>Toute stratégie de boisement, même bien intentionnée, peut générer des conséquences contraires
+            aux objectifs recherchés si elle est appliquée sans discernement. Les plantations ne sont pas une
+            solution universelle&nbsp;: leur capacité à contribuer positivement dépend largement du contexte.
+            Plusieurs pièges, fréquents dans les politiques climatiques, doivent être soigneusement évités.</p>
+          <p>Le premier est la <strong>conversion de forêts naturelles en plantations</strong>, observée
+            dans de nombreuses régions (Sud-Est des États-Unis, Europe), souvent au nom d'une productivité
+            de court terme. La perte de carbone associée à la coupe, à la décomposition du bois mort et à la
+            perturbation du sol crée une dette qui peut mettre un siècle ou davantage à être compensée,
+            assortie d'une <strong>dette écologique</strong>&nbsp;: perte d'habitats, déclin de la
+            biodiversité, simplification des structures, diminution des services. Dans la plupart des cas,
+            cette double dette n'est jamais entièrement remboursée, ce qui rend ce type d'intervention
+            incompatible avec les objectifs climatiques contemporains.</p>
+          <p>Un deuxième piège concerne les <strong>plantations dans des milieux où la régénération
+            naturelle fonctionne déjà</strong>. Planter là où la dynamique naturelle aurait produit un
+            couvert dense et diversifié revient à générer des émissions inutiles (préparation du terrain,
+            machinerie, manipulation du sol) tout en limitant la biodiversité spontanée. L'évaluation
+            préalable du potentiel de régénération naturelle devrait donc être un prérequis impératif. Un
+            troisième piège tient aux <strong>essences mal adaptées</strong> au climat ou au sol&nbsp;:
+            choisies pour leur seule croissance rapide, elles montrent une croissance réduite, une mortalité
+            élevée, et peuvent même aggraver les risques de perturbation, par exemple en augmentant la
+            charge combustible dans des zones exposées aux incendies.</p>
+          <p>La dette écologique s'étend aussi aux <strong>monocultures intensives et essences
+            exotiques</strong>, même lorsqu'elles ne remplacent pas de forêt naturelle&nbsp;: leur
+            homogénéité réduit la diversité biologique, augmente la vulnérabilité aux pathogènes et aux
+            stress, modifie les régimes de drainage et appauvrit les sols, créant des cycles de mortalité et
+            de replantation coûteux. S'y ajoutent l'<strong>usage hâtif de la bioénergie forestière</strong>,
+            dont la prétendue carboneutralité ne tient que dans des conditions rarement réunies, et la
+            <strong>négligence de l'albédo</strong> dans les régions nordiques, plus subtile mais
+            scientifiquement significative. Ces pièges ne condamnent pas le boisement&nbsp;: ils rappellent
+            que c'est la manière, l'endroit, la composition et la gestion qui déterminent le véritable
+            impact, et qu'une vigilance constante est requise pour éviter les erreurs du passé.</p>
+        </section>
+
+        <section aria-labelledby="s-albedo">
+          <h2 id="s-albedo"><span class="num">8.</span>Albédo, incendies et résilience climatique<a class="anchor" href="#s-albedo" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'évaluation climatique des plantations ne peut se limiter au seul carbone. Dans les régions
+            tempérées et boréales, l'impact biophysique des forêts — à travers l'albédo et les interactions
+            avec les régimes d'incendie — peut modifier de manière significative le bilan global d'un projet.
+            Longtemps négligé dans les analyses simplifiées, ce volet se révèle indispensable pour comprendre
+            la véritable efficacité des plantations dans un monde en réchauffement.</p>
+          <p>L'<strong>albédo</strong> — la fraction de l'énergie solaire réfléchie par une surface — varie
+            fortement selon le couvert. Les forêts de conifères, sombres et persistantes, absorbent
+            davantage de rayonnement que les prairies, les champs enneigés ou les milieux ouverts. Dans les
+            régions nordiques, cette faible réflectivité est accentuée l'hiver, lorsque la neige blanche,
+            très réfléchissante, est masquée par un couvert dense. Cette diminution de l'albédo provoque un
+            réchauffement local qui peut, durant les premières décennies, contrebalancer une partie des
+            bénéfices de séquestration. L'effet est moins prononcé dans les régions tempérées où la
+            couverture neigeuse est plus courte&nbsp;; il rappelle néanmoins que planter des arbres n'est
+            pas toujours synonyme d'atténuation, surtout dans les paysages ouverts et aux hautes latitudes.</p>
+          <p>Les <strong>feux de forêt</strong> constituent un autre facteur majeur. Les plantations
+            homogènes, en particulier de conifères à croissance rapide, possèdent des caractéristiques qui
+            favorisent la propagation des incendies&nbsp;: structure verticale uniforme, accumulation de
+            biomasse combustible, couronnes suffisamment proches pour permettre un embrasement rapide. Dans
+            un contexte de chaleur extrême, de sécheresses prolongées et d'éclairs secs plus fréquents, ces
+            plantations deviennent des vecteurs de risques accrus. Lorsqu'un incendie survient, le carbone
+            stocké pendant des décennies est libéré en quelques heures, annihilant la trajectoire de
+            séquestration et créant parfois une dette carbone plus grande qu'avant la plantation. La
+            question n'est donc pas d'abandonner les plantations, mais de les concevoir pour minimiser les
+            pertes catastrophiques.</p>
+          <p>La <strong>résilience climatique</strong> — la capacité d'une forêt à absorber les
+            perturbations, à s'y adapter et à maintenir ses fonctions — apparaît ici centrale. La diversité
+            structurelle et fonctionnelle améliore la résistance aux stress&nbsp;: les forêts mixtes,
+            combinant des essences aux tolérances complémentaires, amortissent mieux sécheresses, vents
+            extrêmes et infestations, et réduisent la probabilité qu'une perturbation unique affecte tout le
+            peuplement. Des coupes partielles, des éclaircies sélectives, des plantations en mosaïque et
+            l'intégration de <strong>feuillus</strong> (couvert plus léger, feuilles caduques laissant la
+            lumière atteindre la neige, biomasse moins inflammable) peuvent simultanément améliorer l'albédo,
+            réduire le risque de feu et soutenir la biodiversité. Un boisement optimisé est moins une
+            plantation uniforme qu'un écosystème conçu pour répondre à un large spectre de contraintes.</p>
+        </section>
+
+        <section aria-labelledby="s-biodiversite">
+          <h2 id="s-biodiversite"><span class="num">9.</span>Biodiversité&nbsp;: éviter les erreurs du passé<a class="anchor" href="#s-biodiversite" aria-label="Lien vers cette section">#</a></h2>
+          <p>La biodiversité occupe une place centrale dans la conception des solutions climatiques
+            naturelles, non seulement pour sa valeur intrinsèque, mais parce qu'elle fonde la résilience, la
+            stabilité écologique et la permanence du carbone. Pourtant, une grande partie de l'histoire
+            mondiale du boisement repose sur des pratiques qui ont ignoré cette dimension, privilégiant
+            l'efficacité économique ou la productivité de court terme&nbsp;: des millions d'hectares de
+            plantations monospécifiques, souvent vulnérables et écologiquement pauvres, en témoignent
+            aujourd'hui.</p>
+          <p>Les <strong>plantations monospécifiques</strong> sont l'archétype de ces erreurs. Leur
+            homogénéité structurelle limite la diversité des habitats, réduit l'abondance des espèces
+            sensibles et simplifie les interactions au point de les fragiliser. Étendues à l'échelle
+            paysagère, elles uniformisent les mosaïques forestières, diminuent la diversité génétique et
+            accroissent la vulnérabilité&nbsp;: pathogènes spécialisés, insectes défoliateurs et parasites
+            racinaires y trouvent un terrain favorable, et les sécheresses prolongées y provoquent des
+            mortalités massives. La biodiversité n'est donc pas un embellissement optionnel, mais un
+            mécanisme essentiel qui permet aux écosystèmes de persister et d'assumer leur fonction de puits
+            de carbone.</p>
+          <p>À l'opposé, les <strong>plantations mixtes</strong> fournissent une structure plus complexe où
+            la diversité des feuillages, des architectures racinaires, des cycles phénologiques et des
+            susceptibilités absorbe les chocs sans effondrement. Sans imiter parfaitement une forêt
+            naturelle, elles s'en rapprochent, améliorent la qualité de l'habitat, stimulent les
+            microorganismes du sol et favorisent un réseau trophique plus riche. Plusieurs méta-analyses
+            montrent que les peuplements diversifiés croissent parfois mieux, grâce à des mécanismes de
+            complémentarité dans l'utilisation des ressources&nbsp;: biodiversité et productivité ne
+            s'opposent donc pas nécessairement. Lorsqu'elles s'inscrivent dans la restauration d'un site
+            dégradé, ces plantations agissent comme un catalyseur écologique qui modifie le microclimat,
+            stabilise le sol et permet à d'autres espèces de recoloniser progressivement.</p>
+          <p>Même en restauration, la biodiversité peut être compromise par une planification trop
+            restrictive&nbsp;: l'introduction d'essences exotiques peut perturber les réseaux locaux et
+            envahir les milieux, tandis que des plantations trop denses ou trop uniformes créent des
+            conditions d'ombre et de compétition défavorables à la flore indigène. La biodiversité influence
+            enfin la <strong>permanence du carbone</strong>&nbsp;: les forêts riches en espèces présentent
+            une stabilité accrue car la diversité des stratégies de croissance, des réponses au stress
+            hydrique et des résistances aux insectes réduit la probabilité qu'un seul facteur déclenche une
+            perte généralisée. La biodiversité agit ainsi comme une <strong>assurance écologique</strong>
+            qui protège le stock de carbone contre les aléas&nbsp;: elle n'est pas un luxe, mais un fondement
+            indispensable du succès des solutions climatiques naturelles.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">⚠️</span>Synthèse des pièges à éviter</p>
+            <p>Plusieurs scénarios sont à proscrire&nbsp;: convertir une forêt naturelle en
+              plantation&nbsp;; planter là où la régénération naturelle fonctionne déjà&nbsp;; choisir des
+              essences mal adaptées au climat ou au sol&nbsp;; étendre des monocultures exotiques&nbsp;;
+              recourir hâtivement à la bioénergie forestière&nbsp;; et négliger l'albédo dans les régions
+              nordiques. Planter des arbres ne suffit pas&nbsp;: c'est la manière, l'endroit, la
+              composition et la gestion qui déterminent le véritable impact.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-integration">
+          <h2 id="s-integration"><span class="num">10.</span>Vers une stratégie intégrée<a class="anchor" href="#s-integration" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'efficacité climatique des solutions fondées sur les forêts ne repose pas sur une seule
+            intervention, mais sur une articulation intelligente de plusieurs leviers qui, combinés,
+            optimisent la séquestration, préservent la biodiversité et renforcent la résilience. Le
+            boisement, bien qu'essentiel, n'est qu'un élément d'un ensemble plus vaste où la conservation,
+            la restauration et la gestion adaptative jouent des rôles complémentaires. Ce n'est qu'en
+            envisageant ces dimensions simultanément que l'on peut espérer des bénéfices durables et
+            socialement pertinents.</p>
+          <p>La <strong>conservation des forêts naturelles</strong> constitue l'axe fondamental. Les forêts
+            anciennes et matures, riches en carbone et en biodiversité, sont des réservoirs d'une valeur
+            incommensurable&nbsp;: leur capacité de stockage de long terme, leur stabilité structurelle, leur
+            résilience et leur rôle hydrologique en font des alliées essentielles. Les protéger ne se résume
+            pas à éviter la coupe&nbsp;: il faut empêcher leur fragmentation, limiter les pressions sur leurs
+            dynamiques et renforcer leur adaptation. Sans cette protection du capital forestier existant,
+            aucun effort de plantation ne compense les pertes liées à la dégradation.</p>
+          <p>La <strong>restauration écologique</strong> forme le deuxième pilier&nbsp;: transformer mines,
+            friches industrielles et terres agricoles abandonnées en écosystèmes fonctionnels élargit le
+            territoire où les forêts jouent leur rôle de puits, sans déloger d'écosystème préexistant — d'où
+            des bénéfices nets et éthiquement solides. Le <strong>boisement réfléchi</strong> sur des terres
+            disponibles constitue le troisième élément&nbsp;: pour être efficace, il doit privilégier des
+            peuplements diversifiés, intégrés à des mosaïques paysagères et adaptés aux réalités écologiques
+            locales, en tenant compte du climat, des sols, des risques de perturbation et des interactions
+            biophysiques comme l'albédo ou les régimes d'incendie. Les monocultures à rotation courte,
+            motivées par des gains immédiats, montrent vite leurs limites.</p>
+          <p>La <strong>gestion adaptative</strong> relie ces interventions et garantit leur cohérence dans
+            un monde en mutation. Elle repose sur une surveillance continue, l'évaluation des risques
+            émergents, l'ajustement des pratiques et l'intégration des connaissances nouvelles&nbsp;:
+            reconnaître les signaux d'alerte (mortalité accrue, sécheresses répétées, expansion d'insectes
+            ravageurs), diversifier les essences, moduler les densités, ajuster les rotations et intégrer des
+            objectifs de conservation au sein même des zones de production. Cette approche n'est viable que
+            dans un cadre de gouvernance cohérent, appuyé sur des données fiables&nbsp;: télédétection,
+            modélisation écosystémique et suivi de la biodiversité permettent aujourd'hui une évaluation fine
+            qui aide à éviter les erreurs du passé. Une stratégie crédible articule ainsi la protection des
+            forêts naturelles, la restauration des milieux dégradés, le boisement réfléchi et la gestion
+            adaptative au sein d'une vision territoriale de long terme.</p>
+        </section>
+
+        <!-- ============================== AUTO-ÉVALUATION ============================== -->
+        <aside class="mcq-set" aria-labelledby="mcq-h">
+          <h2 id="mcq-h" class="mcq-set__title"><span aria-hidden="true">✅</span> Vérifiez vos acquis</h2>
+          <p class="mcq-set__intro">Choisissez une réponse, puis vérifiez-la.</p>
+          <div class="mcq" data-answer="c" data-explain="Sur un substrat quasi dépourvu de carbone initial et sans écosystème préexistant à perturber, tout carbone accumulé est un gain net : la dette carbone est quasi inexistante.">
+            <fieldset>
+              <legend class="mcq__q">Quel type de site offre le bénéfice climatique net le plus robuste pour le boisement&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m6a" value="a"><span>Une forêt naturelle mature convertie en plantation productive.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m6a" value="b"><span>Une tourbière drainée riche en carbone organique profond.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m6a" value="c"><span>Un ancien site minier au sol quasi dépourvu de carbone initial.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="b" data-explain="Le bois d'œuvre (charpentes, CLT) stocke le carbone pendant des décennies et remplace béton et acier intensifs en carbone : l'effet de substitution s'ajoute au carbone biologiquement fixé.">
+            <fieldset>
+              <legend class="mcq__q">Quel usage du bois récolté maximise le bénéfice climatique&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m6b" value="a"><span>Le papier et les cartons à courte durée de vie.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m6b" value="b"><span>Le bois d'œuvre durable qui substitue le béton et l'acier.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m6b" value="c"><span>La bioénergie par combustion immédiate de la biomasse.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="a" data-explain="Dans les régions nordiques, un couvert dense de conifères masque la neige réfléchissante et abaisse l'albédo, ce qui réchauffe localement et peut contrebalancer une partie du gain de séquestration.">
+            <fieldset>
+              <legend class="mcq__q">Pourquoi l'albédo nuance-t-il le bénéfice des plantations de conifères en milieu nordique&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m6c" value="a"><span>Le couvert sombre masque la neige réfléchissante et réchauffe localement.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m6c" value="b"><span>Les conifères réfléchissent plus de lumière que les prairies enneigées.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m6c" value="c"><span>L'albédo n'a aucun effet sur le bilan énergétique des forêts.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+        </aside>
+
+        <!-- ============================== QUIZ ============================== -->
+        <section class="quiz" aria-labelledby="quiz-h">
+          <h2 id="quiz-h"><span class="num">11.</span>Quiz — questions d'approfondissement<a class="anchor" href="#quiz-h" aria-label="Lien vers cette section">#</a></h2>
+          <p class="quiz__intro">Testez votre compréhension. Réfléchissez d'abord, puis dévoilez la
+            réponse suggérée.</p>
+          <div class="quiz__controls">
+            <button type="button" class="btn btn--ghost" data-quiz-showall>Afficher toutes les réponses</button>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q1-btn" aria-expanded="true" aria-controls="q1-ans">
+              <span class="qnum" aria-hidden="true">1</span>
+              <span class="qtext">Qu'est-ce que la «&nbsp;dette carbone&nbsp;» d'un projet de boisement et quand le point d'équilibre est-il atteint&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q1-ans" role="region" aria-labelledby="q1-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>C'est l'intervalle durant lequel le projet émet plus de CO₂ qu'il n'en séquestre, à cause
+                de la préparation du site, de la machinerie et de la décomposition de la matière organique
+                exposée. Le point d'équilibre est atteint lorsque la séquestration cumulée dépasse ces
+                émissions&nbsp;: rapidement sur friches ou sites miniers (5 à 20&nbsp;ans), beaucoup plus
+                lentement, voire jamais, sur sols organiques profonds.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q2-btn" aria-expanded="true" aria-controls="q2-ans">
+              <span class="qnum" aria-hidden="true">2</span>
+              <span class="qtext">Pourquoi la restauration d'un site minier offre-t-elle un gain carbone net particulièrement robuste&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q2-ans" role="region" aria-labelledby="q2-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Parce que le sol y est quasi dépourvu de carbone initial et qu'aucun écosystème préexistant
+                n'est détruit&nbsp;: il n'y a donc pratiquement pas de dette liée à la perturbation, et tout
+                carbone accumulé dans la biomasse et les sols représente un gain réel, assorti de
+                co-bénéfices (stabilisation des talus, réduction de l'érosion, retour de la biodiversité).</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q3-btn" aria-expanded="true" aria-controls="q3-ans">
+              <span class="qnum" aria-hidden="true">3</span>
+              <span class="qtext">En quoi le devenir du bois récolté change-t-il le bilan climatique d'un projet&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q3-ans" role="region" aria-labelledby="q3-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Le bois d'œuvre durable stocke le carbone des décennies et substitue le béton et l'acier,
+                ajoutant un bénéfice d'émissions évitées. Le papier et la bioénergie relâchent le carbone
+                rapidement, parfois trop vite pour un bénéfice net&nbsp;: la séquestration initiale est
+                alors partiellement ou totalement annulée. Le bilan ne peut donc se limiter aux stocks dans
+                la forêt.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q4-btn" aria-expanded="true" aria-controls="q4-ans">
+              <span class="qnum" aria-hidden="true">4</span>
+              <span class="qtext">Pourquoi une plantation monospécifique est-elle plus vulnérable au feu et aux maladies qu'une forêt diversifiée&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q4-ans" role="region" aria-labelledby="q4-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Sa structure verticale uniforme, sa biomasse combustible accumulée et ses couronnes
+                rapprochées facilitent l'embrasement, et son absence de diversité génétique et fonctionnelle
+                permet à un seul pathogène ou à une seule sécheresse de décimer tout le peuplement. La
+                diversité d'une forêt mixte amortit les chocs et limite la propagation du stress.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q5-btn" aria-expanded="true" aria-controls="q5-ans">
+              <span class="qnum" aria-hidden="true">5</span>
+              <span class="qtext">Quels sont les quatre leviers d'une stratégie forestière intégrée orientée vers le climat&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q5-ans" role="region" aria-labelledby="q5-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>La conservation des forêts naturelles matures (pilier incontournable), la restauration des
+                milieux dégradés (gain net sans conversion), le boisement réfléchi sur terres disponibles
+                avec des peuplements diversifiés, et la gestion adaptative (surveillance, télédétection,
+                ajustement des essences, densités et rotations). Le boisement est un complément, jamais un
+                substitut à la protection du capital forestier existant.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="conclusion" aria-labelledby="resume-h">
+          <h2 id="resume-h"><span class="num">12.</span>En résumé<a class="anchor" href="#resume-h" aria-label="Lien vers cette section">#</a></h2>
+          <p>Planter des arbres n'est jamais un geste uniforme ni automatiquement bénéfique&nbsp;: l'impact
+            climatique réel dépend du type de site, des essences, de la stratégie de gestion, des usages du
+            bois et de la résilience des peuplements.</p>
+          <ul>
+            <li>Le <strong>potentiel</strong> se mesure au bilan net&nbsp;; les projets bien conçus
+              séquestrent souvent 3 à 8&nbsp;t&nbsp;CO₂/ha/an, mais une <strong>dette carbone</strong>
+              initiale doit d'abord être compensée avant d'atteindre le point d'équilibre.</li>
+            <li>Le <strong>taux de croissance</strong> et la temporalité (compensation, accumulation
+              accélérée, maturité) déterminent quand le bénéfice se réalise&nbsp;; les mélanges indigènes
+              surpassent souvent les monocultures sur 40 à 80&nbsp;ans.</li>
+            <li>Les <strong>sites dégradés</strong> (mines d'amiante, friches) offrent le gain net le plus
+              robuste, car ils ne possèdent presque pas de carbone initial et n'impliquent aucune
+              conversion.</li>
+            <li>Le <strong>devenir du bois</strong> est décisif&nbsp;: bois d'œuvre et substitution
+              prolongent le stockage, tandis que papier et bioénergie relâchent vite le carbone.</li>
+            <li>La <strong>conversion</strong> de forêts naturelles en plantations, les essences inadaptées,
+              les monocultures exotiques et la bioénergie hâtive sont des pièges à proscrire.</li>
+            <li><strong>Albédo, incendies et biodiversité</strong> nuancent le bénéfice&nbsp;: les
+              peuplements mixtes et diversifiés sont plus stables, et la biodiversité agit comme une
+              assurance écologique du carbone.</li>
+            <li>La stratégie crédible combine <strong>conservation, restauration, boisement réfléchi et
+              gestion adaptative</strong> dans une vision territoriale de long terme.</li>
+          </ul>
+          <div class="reflection">
+            <p class="reflection__title"><span aria-hidden="true">🧠</span> À vous de réfléchir</p>
+            <p>On vous propose de reboiser, dans une région boréale, soit une friche agricole abandonnée,
+              soit une forêt ouverte sur sol organique profond, avec le choix entre une monoculture de
+              conifères à croissance rapide et un mélange de feuillus et de résineux indigènes. Quel site
+              et quelle composition recommanderiez-vous pour maximiser le bénéfice net&nbsp;? Comment la
+              dette carbone, l'albédo, le risque d'incendie et le devenir du bois entrent-ils dans votre
+              décision&nbsp;? Et pourquoi un suivi sur plusieurs décennies est-il indispensable avant de
+              conclure que l'intervention est réellement bénéfique pour le climat&nbsp;?</p>
+          </div>
+        </section>
+
+        <nav class="lecture-nav" aria-label="Navigation entre les leçons">
+          <a class="prev" href="index.html">
+            <span class="dir">← Accueil</span>
+            <span class="ttl">Tous les modules</span>
+          </a>
+          <a class="next" href="module7.html">
+            <span class="dir">Module 7 →</span>
+            <span class="ttl">Les solutions climatiques naturelles en agriculture</span>
+          </a>
+        </nav>
+      </article>
+
+      <!-- Sommaire -->
+      <aside class="toc" aria-label="Sommaire de la leçon">
+        <h2>Sur cette page</h2>
+        <nav>
+          <ol>
+            <li><a href="#s-intro">Pourquoi mobiliser le boisement</a></li>
+            <li><a href="#s-potentiel">Potentiel et dette carbone</a></li>
+            <li><a href="#s-croissance">Croissance et temporalité</a></li>
+            <li><a href="#s-restauration">Restaurer les sites dégradés</a></li>
+            <li><a href="#s-bois">Usages du bois</a></li>
+            <li><a href="#s-comparaison">Plantations contre forêts naturelles</a></li>
+            <li><a href="#s-pieges">Pièges à éviter</a></li>
+            <li><a href="#s-albedo">Albédo, incendies, résilience</a></li>
+            <li><a href="#s-biodiversite">Biodiversité</a></li>
+            <li><a href="#s-integration">Stratégie intégrée</a></li>
+            <li><a href="#quiz-h">Quiz</a></li>
+            <li><a href="#resume-h">En résumé</a></li>
+          </ol>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="commentaires.html">Vous avez un commentaire&nbsp;?</a>
+        <a href="index.html">Accueil</a>
+        <a href="module7.html">Module suivant</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

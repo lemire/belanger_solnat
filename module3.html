@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 3 — Le potentiel quantifié et l'économie de la séquestration</title>
+  <meta name="description" content="Le potentiel chiffré des solutions climatiques naturelles (Griscom, Cook-Patton, Drever, Chausson), la hiérarchie protéger-gérer-restaurer, le cas canadien et l'économie de la séquestration du carbone.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="lecture-layout">
+      <article class="lecture-body">
+        <header class="lecture-head">
+          <p class="eyebrow">Module 3 · Économie</p>
+          <h1 class="lecture-title">Le potentiel quantifié et l'économie de la séquestration</h1>
+          <div class="lecture-meta">
+            <span class="chip">📊 Ordres de grandeur</span>
+            <span class="chip">💰 Coût par tonne</span>
+            <span class="chip">🇨🇦 Cas canadien</span>
+          </div>
+        </header>
+
+        <div class="intro-card">
+          <p class="intro-label">Présentation du module</p>
+          <p>Après avoir établi les fondements biogéochimiques des gaz à effet de serre (Module 1) et
+            l'architecture conceptuelle des solutions climatiques naturelles (Module 2), ce troisième
+            module opère une transition essentielle&nbsp;: passer des concepts à la
+            <strong>quantification</strong>. Comprendre les cycles du carbone, du méthane et du protoxyde
+            d'azote explique <em>pourquoi</em> les écosystèmes interviennent dans la dynamique climatique&nbsp;;
+            comprendre la valeur écologique et les principes de mise en œuvre explique <em>comment</em> les
+            SCN fonctionnent. Mais il manque encore une dimension centrale&nbsp;: <em>combien</em> ces
+            interventions peuvent réellement contribuer à stabiliser le climat.</p>
+          <p>Chiffrer ce potentiel impose de tenir compte de contraintes écologiques, économiques et
+            sociales&nbsp;: sécurité alimentaire, production de fibres, droits fonciers, biodiversité,
+            justice sociale et faisabilité des interventions. Une intervention peut posséder un potentiel
+            biophysique élevé tout en étant limitée, en pratique, par le coût des terres, la disponibilité
+            de main-d'œuvre ou la compétition avec l'agriculture. Le module s'appuie sur quatre références
+            majeures — <strong>Griscom et al. (2017)</strong> pour le potentiel global,
+            <strong>Cook-Patton et al. (2021)</strong> pour la hiérarchisation des actions,
+            <strong>Drever et al. (2021)</strong> pour le cas canadien et <strong>Chausson et al.
+            (2020)</strong> pour les bénéfices d'adaptation — afin d'offrir une perspective intégrée
+            combinant potentiel biophysique, faisabilité économique et co-bénéfices socioécologiques.</p>
+        </div>
+
+        <section class="objectives" aria-labelledby="obj-h">
+          <h2 id="obj-h" class="objectives__title"><span aria-hidden="true">🎯</span> Objectifs d'apprentissage</h2>
+          <p>À la fin de ce module, vous serez en mesure de&nbsp;:</p>
+          <ul>
+            <li>citer les principaux ordres de grandeur du potentiel mondial des SCN (potentiel maximal ≈&nbsp;23,8&nbsp;Gt&nbsp;CO₂e/an et potentiel coût-efficace ≈&nbsp;11,3&nbsp;Gt&nbsp;CO₂e/an, d'après Griscom et al.)&nbsp;;</li>
+            <li>expliquer la hiérarchie «&nbsp;protéger — gérer — restaurer&nbsp;» et ses quatre critères (magnitude, rapidité, coût, co-bénéfices)&nbsp;;</li>
+            <li>présenter le potentiel canadien des SCN (≈&nbsp;78,2&nbsp;Tg&nbsp;CO₂e/an) et ses voies dominantes d'après Drever et al.&nbsp;;</li>
+            <li>raisonner sur les coûts marginaux d'abattement, le coût par tonne et la notion de coût négatif&nbsp;;</li>
+            <li>relier efficacité, co-bénéfices d'adaptation et limites méthodologiques pour interpréter les chiffres dans la planification climatique.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="s-global">
+          <h2 id="s-global"><span class="num">1.</span>Le potentiel global des SCN&nbsp;: ordres de grandeur planétaires<a class="anchor" href="#s-global" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'évaluation du potentiel mondial des solutions climatiques naturelles repose principalement
+            sur l'analyse publiée par <strong>Griscom et ses collègues en 2017</strong>, qui demeure
+            encore aujourd'hui la référence internationale du domaine. Sa force méthodologique tient à sa
+            prudence&nbsp;: elle ne cherche pas à maximiser le potentiel théorique des SCN, mais à estimer
+            ce que les écosystèmes peuvent réellement contribuer <strong>dans un cadre réaliste</strong>,
+            en tenant compte des besoins alimentaires, de la disponibilité des terres, de la conservation
+            de la biodiversité et des trajectoires socioéconomiques. Cette prudence confère à leurs
+            chiffres une crédibilité qui dépasse largement les extrapolations fondées sur la simple
+            capacité biophysique.</p>
+          <p>Les auteurs identifient <strong>vingt voies d'action</strong> réparties en trois grandes
+            catégories — protection des écosystèmes naturels, amélioration de la gestion des terres et
+            restauration des milieux dégradés. En les combinant, ils estiment que les SCN pourraient
+            fournir jusqu'à <strong>≈&nbsp;23,8 gigatonnes de CO₂e par an</strong> de mitigation
+            additionnelle d'ici 2030, avec des garde-fous pour l'alimentation et la biodiversité. Ce
+            potentiel maximal additionne les émissions évitées (par exemple en empêchant la déforestation
+            ou la dégradation des tourbières) et les émissions négatives issues de la séquestration
+            naturelle (forêts restaurées, sols agricoles enrichis en matière organique).</p>
+          <p>Ce potentiel maximal doit toutefois être interprété avec prudence&nbsp;: beaucoup de ces
+            actions exigent des investissements élevés, des transitions foncières profondes et une
+            coordination institutionnelle complexe. C'est pourquoi les auteurs proposent aussi un
+            <strong>potentiel coût-efficace</strong>, c'est-à-dire la quantité de carbone mobilisable
+            pour un coût inférieur ou égal à <strong>100&nbsp;USD/tCO₂e</strong>. Ils l'estiment à
+            <strong>≈&nbsp;11,3 gigatonnes par an</strong>, soit environ la moitié du potentiel maximal.
+            Ce niveau reste considérable&nbsp;: il représente à lui seul près du tiers des réductions
+            nécessaires pour suivre une trajectoire compatible avec une limitation du réchauffement à
+            2&nbsp;°C.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📘</span>Potentiel maximal et potentiel coût-efficace</p>
+            <p>Le <strong>potentiel maximal</strong> (≈&nbsp;23,8&nbsp;Gt&nbsp;CO₂e/an en 2030) suppose
+              des transitions foncières profondes et coûteuses. Le <strong>potentiel coût-efficace</strong>
+              retient la quantité mobilisable pour un coût ≤&nbsp;<strong>100&nbsp;USD/tCO₂e</strong>,
+              estimée à <strong>≈&nbsp;11,3&nbsp;Gt&nbsp;CO₂e/an</strong> — environ la moitié du
+              potentiel maximal. Un <strong>tiers</strong> de ce potentiel coût-efficace serait même
+              disponible à ≤&nbsp;10&nbsp;USD/tCO₂e, ce qui place les SCN parmi les stratégies climatiques
+              les moins coûteuses disponibles aujourd'hui.</p>
+          </div>
+
+          <p>Un aspect remarquable des résultats de Griscom est que le potentiel des SCN n'est pas dominé
+            par une seule voie&nbsp;: il provient d'une mosaïque de stratégies réparties entre grands
+            biomes — forêts, terres agricoles, zones humides, prairies et savanes, côtes. La protection
+            des forêts tropicales en est le levier le plus puissant, car elle évite la perte de vastes
+            stocks de carbone ancien. Les zones humides et tourbières, bien que couvrant une proportion
+            modeste de la surface terrestre, possèdent une densité de carbone exceptionnelle&nbsp;: éviter
+            de les perturber génère des bénéfices climatiques immédiats. La restauration forestière offre
+            un potentiel important, mais déploie son effet sur des décennies, car il faut du temps pour
+            que la biomasse s'accumule.</p>
+          <p>Les pratiques agricoles améliorées (couverts végétaux, agroforesterie, gestion des sols)
+            constituent un levier particulièrement rentable, puisqu'elles génèrent souvent des bénéfices
+            économiques directs pour les producteurs tout en séquestrant du carbone. Le message clé de
+            l'étude est qu'avec des garde-fous réalistes, les SCN peuvent fournir <strong>environ un tiers
+            de la mitigation coût-efficace nécessaire d'ici 2030</strong> pour rester sous 2&nbsp;°C. Ce
+            potentiel global ne doit pas être vu comme un plafond fixe&nbsp;: il indique ce qu'un monde
+            coordonné, conscient des limites écologiques, pourrait accomplir en mettant la nature au cœur
+            de ses décisions — non pas en remplacement de la réduction des émissions fossiles, mais comme
+            un levier complémentaire, rapide et synergique.</p>
+
+          <figure class="diagram">
+            <div class="diagram-box">
+              <svg viewBox="0 0 560 220" role="img" aria-labelledby="pot-t pot-d" width="560" height="220">
+                <title id="pot-t">Du potentiel maximal au potentiel coût-efficace des SCN</title>
+                <desc id="pot-d">Le potentiel maximal mondial est d'environ 23,8 Gt CO₂e par an ; le potentiel coût-efficace à 100 USD par tonne est d'environ 11,3 Gt ; un tiers de ce dernier est disponible à 10 USD par tonne.</desc>
+                <g font-family="system-ui, sans-serif" font-size="13">
+                  <rect x="40" y="40" width="480" height="38" rx="6" fill="#e4f3ea" stroke="#1a7a4f" stroke-width="2"/>
+                  <text x="280" y="64" text-anchor="middle" fill="#0e4d31" font-weight="700">Maximal ≈ 23,8 Gt CO₂e/an (2030)</text>
+                  <rect x="40" y="98" width="228" height="38" rx="6" fill="#eaf6ee" stroke="#1f7a3d" stroke-width="2"/>
+                  <text x="154" y="122" text-anchor="middle" fill="#0e4d31" font-weight="700">≤ 100 USD/t ≈ 11,3 Gt</text>
+                  <rect x="40" y="156" width="76" height="38" rx="6" fill="#fff8e6" stroke="#9a6700" stroke-width="2"/>
+                  <text x="78" y="180" text-anchor="middle" fill="#0e4d31" font-weight="700" font-size="11">≤ 10 USD/t</text>
+                  <text x="135" y="180" text-anchor="start" fill="#44525f" font-size="11">≈ un tiers du coût-efficace</text>
+                </g>
+              </svg>
+            </div>
+            <figcaption><span class="figlabel">Figure 1.</span>Le potentiel mobilisable diminue à mesure
+              que le seuil de coût se resserre&nbsp;: une part substantielle reste accessible à très bas
+              prix.</figcaption>
+          </figure>
+        </section>
+
+        <section aria-labelledby="s-hierarchie">
+          <h2 id="s-hierarchie"><span class="num">2.</span>Hiérarchiser&nbsp;: protéger, gérer, restaurer<a class="anchor" href="#s-hierarchie" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'analyse de <strong>Cook-Patton et al. (2021)</strong>, publiée dans <em>Nature Climate
+            Change</em>, transforme la manière d'aborder les SCN. Plutôt que de traiter indistinctement
+            toutes les interventions fondées sur la nature comme équivalentes, les auteurs montrent qu'il
+            existe une hiérarchie extrêmement claire en termes de rapidité, d'efficacité et de coût par
+            tonne de carbone évitée ou séquestrée. La logique est simple mais trop souvent négligée dans
+            les politiques publiques et la communication climatique&nbsp;: <strong>la meilleure solution
+            climatique naturelle est celle qui empêche la perte d'un stock de carbone déjà en
+            place</strong>, suivie de celles qui améliorent les écosystèmes existants, et — en dernier
+            recours seulement — de celles qui reconstruisent un stock détruit ou fortement dégradé.</p>
+          <p>La hiérarchie se résume en trois niveaux&nbsp;: <strong>protéger d'abord</strong>,
+            <strong>gérer ensuite</strong>, <strong>restaurer en dernier</strong>. Cette structure
+            reflète des considérations à la fois écologiques et économiques rigoureuses. Le premier
+            niveau, <em>protéger</em>, représente le cœur de la hiérarchie&nbsp;: empêcher la conversion
+            d'une forêt tropicale, d'une prairie native, d'une mangrove ou d'une tourbière préserve un
+            stock massif de carbone accumulé sur des décennies, des siècles ou des millénaires. Dans le
+            cas des tourbières, quelques mois de drainage suffisent à déclencher une oxydation accélérée
+            de la matière organique, libérant en quelques années ce qui a mis des millénaires à
+            s'accumuler. Les mangroves et marais salés séquestrent surtout dans leurs sols saturés, où la
+            matière organique reste protégée de la décomposition aérobie. Protéger ces milieux est donc à
+            la fois la stratégie la plus rapide et la plus rentable&nbsp;: elle évite des émissions
+            imminentes et autrement irréversibles à l'échelle du siècle.</p>
+          <p>Le deuxième niveau, <em>gérer</em>, concerne les terres déjà utilisées par les sociétés
+            humaines&nbsp;: forêts exploitées, terres agricoles, pâturages, agroforêts. Améliorer la
+            gestion consiste à accroître l'efficacité écologique de ces systèmes sans compromettre la
+            production alimentaire ou la viabilité économique. Dans les forêts, cela signifie des
+            rotations plus longues, la conservation des vieilles forêts, une réduction de l'intensité des
+            coupes ou l'usage accru de produits ligneux durables. En agriculture, les cultures de
+            couverture, la réduction du travail du sol, l'application raisonnée d'azote ou l'agroforesterie
+            augmentent le carbone organique, réduisent les émissions de N₂O et améliorent la structure des
+            sols. Ces pratiques, moins coûteuses que la restauration complète car insérées dans des
+            systèmes existants, génèrent souvent des bénéfices économiques directs pour les producteurs.</p>
+          <p>Le troisième niveau, <em>restaurer</em>, attire le plus l'attention du public et des
+            décideurs, surtout par l'image symbolique du «&nbsp;planter des arbres&nbsp;». Pourtant, du
+            point de vue climatique, la restauration n'est pas toujours la plus optimale&nbsp;: elle exige
+            un investissement initial important, les processus de croissance sont lents et parfois
+            imprévisibles, et le carbone accumulé reste vulnérable — une sécheresse, un incendie ou une
+            maladie peut annuler en quelques semaines plusieurs décennies de gains. Cela ne rend pas la
+            restauration inutile&nbsp;: elle est une composante essentielle de la transition. Mais elle ne
+            doit jamais servir de substitut à la protection ou à la gestion améliorée, car sa contribution
+            est plus lente et plus incertaine.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🌳</span>Au-delà du «&nbsp;planter des arbres&nbsp;»</p>
+            <p>Cook-Patton et ses collègues montrent que la hiérarchie est cohérente à la fois sur le plan
+              écologique et économique&nbsp;: il est <strong>systématiquement plus rentable d'éviter une
+              émission que de tenter de la compenser ensuite</strong>, et moins coûteux de renforcer un
+              système existant que d'en reconstruire un dégradé. Cette logique rejoint celle de Griscom et
+              al.&nbsp;: les solutions les plus rentables sont celles qui <strong>protègent et
+              améliorent</strong>, tandis que la restauration représente la part la plus coûteuse du
+              potentiel.</p>
+          </div>
+
+          <p>Cette hiérarchie repose sur quatre critères évalués pour chaque voie d'action&nbsp;: la
+            <strong>magnitude</strong> du potentiel (Gt&nbsp;CO₂e/an), l'<strong>immédiateté</strong>
+            (rapidité de la mitigation), le <strong>coût par tonne</strong> (coût-efficacité) et les
+            <strong>co-bénéfices</strong> (biodiversité, eau, emplois). La question des co-bénéfices est
+            centrale&nbsp;: protéger préserve des habitats et la régulation hydrologique&nbsp;; gérer
+            stabilise les sols et renforce la sécurité alimentaire&nbsp;; restaurer améliore la qualité de
+            l'eau et atténue les risques d'inondation, mais ces bénéfices demandent du temps avant de se
+            matérialiser. En définitive, la hiérarchie «&nbsp;protéger — gérer — restaurer&nbsp;» n'est
+            pas seulement un outil analytique&nbsp;: elle est une philosophie d'action qui reconnaît la
+            valeur des écosystèmes intacts, la capacité des systèmes gérés à être optimisés et
+            l'importance de reconstruire — en dernier recours — les milieux dégradés.</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 1.</span>La hiérarchie NCS comparée selon les quatre critères (tendances qualitatives, d'après Cook-Patton et al. 2021).</caption>
+              <thead>
+                <tr><th scope="col">Niveau</th><th scope="col">Rapidité</th><th scope="col">Coût relatif</th><th scope="col">Permanence / certitude</th><th scope="col">Co-bénéfices</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Protéger</td><td>Immédiate (émissions évitées)</td><td>Souvent le plus faible</td><td>Élevée (stock déjà en place)</td><td>Biodiversité, eau, habitats</td></tr>
+                <tr><td>Gérer</td><td>Rapide à moyen terme</td><td>Faible, parfois négatif</td><td>Bonne (système existant)</td><td>Sols, résilience, sécurité alimentaire</td></tr>
+                <tr><td>Restaurer</td><td>Lente (décennies)</td><td>Le plus élevé</td><td>Plus incertaine (vulnérable)</td><td>Eau, biodiversité, inondations (différés)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <aside class="mcq-set" aria-labelledby="mcq-h">
+          <h2 id="mcq-h" class="mcq-set__title"><span aria-hidden="true">✅</span> Vérifiez vos acquis</h2>
+          <p class="mcq-set__intro">Choisissez une réponse, puis vérifiez-la.</p>
+          <div class="mcq" data-answer="b" data-explain="Griscom et al. estiment le potentiel coût-efficace (≤ 100 USD/tCO₂e) à environ 11,3 Gt CO₂e par an, soit environ la moitié du potentiel maximal de 23,8 Gt.">
+            <fieldset>
+              <legend class="mcq__q">Quel est l'ordre de grandeur du potentiel coût-efficace mondial des SCN (≤&nbsp;100&nbsp;USD/tCO₂e) selon Griscom et al.&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m3a" value="a"><span>≈&nbsp;23,8&nbsp;Gt&nbsp;CO₂e/an.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m3a" value="b"><span>≈&nbsp;11,3&nbsp;Gt&nbsp;CO₂e/an.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m3a" value="c"><span>≈&nbsp;78,2&nbsp;Gt&nbsp;CO₂e/an.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="a" data-explain="La hiérarchie NCS place la protection en premier : éviter une émission est systématiquement plus rapide et plus rentable que tenter de la compenser ensuite par la restauration.">
+            <fieldset>
+              <legend class="mcq__q">Dans la hiérarchie «&nbsp;protéger — gérer — restaurer&nbsp;», quelle action est généralement la plus rapide et la plus rentable&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m3b" value="a"><span>Protéger un écosystème intact (émissions évitées).</span></label>
+              <label class="mcq__opt"><input type="radio" name="m3b" value="b"><span>Restaurer un écosystème dégradé.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m3b" value="c"><span>Planter de nouvelles forêts sur des terres agricoles.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="c" data-explain="Drever et al. estiment qu'environ 34 % du potentiel canadien des SCN est mobilisable à un coût inférieur ou égal à 50 CAD par tonne de CO₂e.">
+            <fieldset>
+              <legend class="mcq__q">Selon Drever et al., quelle part du potentiel canadien des SCN est mobilisable à ≤&nbsp;50&nbsp;CAD/tCO₂e&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m3c" value="a"><span>Environ 6&nbsp;%.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m3c" value="b"><span>Environ 75&nbsp;%.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m3c" value="c"><span>Environ 34&nbsp;%.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+        </aside>
+
+        <section aria-labelledby="s-canada">
+          <h2 id="s-canada"><span class="num">3.</span>Le potentiel canadien&nbsp;: l'étude de Drever et al. (2021)<a class="anchor" href="#s-canada" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'évaluation du potentiel des SCN prend une dimension particulière lorsqu'elle est appliquée
+            à un pays dont l'identité écologique repose sur des écosystèmes vastes, diversifiés et encore
+            relativement intacts. Le Canada est un cas d'étude emblématique&nbsp;: il abrite près de
+            <strong>9&nbsp;% des forêts du monde</strong>, possède la plus grande superficie de tourbières
+            de la planète, des centaines de milliers de kilomètres carrés de prairies naturelles, l'un des
+            plus longs littoraux mondiaux et des terres agricoles en transformation rapide. Cette mosaïque
+            offre à la fois un potentiel considérable pour l'atténuation et un ensemble de défis de
+            gouvernance, d'aménagement et de conciliation des usages.</p>
+          <p>L'étude de <strong>Drever et ses collègues (2021)</strong>, publiée dans <em>Science
+            Advances</em>, en propose la synthèse la plus rigoureuse à ce jour. Sa démarche examine
+            <strong>vingt-quatre voies d'intervention</strong> regroupant milieux forestiers, agricoles,
+            humides, prairies naturelles, zones côtières et plusieurs pratiques de gestion améliorée, et
+            intègre les émissions évitées, le carbone séquestré, les incertitudes, les coûts et les
+            co-bénéfices propres au territoire. Selon leurs estimations, les SCN pourraient permettre au
+            Canada d'atteindre jusqu'à <strong>78,2&nbsp;Tg&nbsp;CO₂e par an</strong> de mitigation
+            additionnelle d'ici 2030, avec une fourchette raisonnable de <strong>41,0 à
+            115,1&nbsp;Tg/an</strong> selon les hypothèses. Cumulé sur 2021–2030, cela représente
+            <strong>≈&nbsp;394&nbsp;Mt&nbsp;CO₂e</strong> évités ou séquestrés, soit environ 6&nbsp;% du
+            budget carbone national&nbsp;: un pilier — ni marginal ni anecdotique — de la contribution
+            canadienne à l'Accord de Paris.</p>
+          <p>Un résultat majeur concerne la répartition de ce potentiel. Contrairement aux discours
+            politiques centrés sur la plantation d'arbres, une grande partie provient non pas de la
+            restauration mais de la protection et de l'amélioration de la gestion des systèmes existants.
+            Les <strong>prairies naturelles</strong> jouent un rôle crucial&nbsp;: leur conversion vers
+            l'agriculture intensive ou les infrastructures entraîne la perte rapide d'un stock de carbone
+            accumulé sur des siècles. Éviter cette conversion est l'une des stratégies les plus efficaces
+            et immédiates du pays, tout en protégeant des écosystèmes parmi les plus menacés et les plus
+            biodiversifiés d'Amérique du Nord.</p>
+          <p>Les <strong>tourbières</strong> constituent un autre pilier&nbsp;: ces milieux saturés d'eau
+            stockent environ <strong>150 milliards de tonnes de carbone</strong>, soit près de
+            <strong>25&nbsp;% du carbone organique des sols du monde</strong>, sur une fraction
+            relativement modeste du territoire. Drainées, perturbées ou exploitées pour la tourbe
+            horticole, elles libèrent rapidement leur carbone ancien sous forme de CO₂. Éviter leur
+            perturbation est l'une des stratégies les plus rentables, car elle prévient des pertes
+            irréversibles à très court terme&nbsp;: ici encore, la logique «&nbsp;protéger avant de
+            restaurer&nbsp;» se révèle pertinente. Le secteur <strong>agricole</strong>, lui, n'offre pas
+            de séquestration spectaculaire annuelle, mais l'adoption à grande échelle de cultures de
+            couverture, de la réduction du travail du sol ou de l'agroforesterie produit des bénéfices
+            cumulatifs importants, souvent à <strong>coût faible ou négatif</strong>. La dimension
+            forestière, enfin, équilibre potentiel élevé et incertitude&nbsp;: les forêts canadiennes
+            stockent un carbone massif, mais leur dynamique est fortement influencée par des perturbations
+            (incendies, insectes, sécheresses) en augmentation sous l'effet du réchauffement.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🍁</span>Les voies dominantes au Canada</p>
+            <p>L'essentiel du potentiel provient de la <strong>protection</strong> et de la <strong>gestion
+              améliorée</strong>&nbsp;: éviter la <strong>conversion des prairies</strong>, éviter la
+              <strong>perturbation des tourbières</strong>, déployer les <strong>cultures de
+              couverture</strong> et améliorer la <strong>gestion forestière</strong> (vieilles forêts,
+              résidus, produits ligneux durables). Environ <strong>34&nbsp;% du potentiel total</strong>
+              est mobilisable à ≤&nbsp;<strong>50&nbsp;CAD/tCO₂e</strong>, certaines pratiques agricoles
+              affichant même des coûts négatifs.</p>
+          </div>
+
+          <p>L'intégration des <strong>coûts</strong> est une contribution majeure de l'étude&nbsp;: les
+            SCN apparaissent rentables par rapport à d'autres formes d'atténuation nationales, et
+            certaines pratiques ont des coûts négatifs lorsqu'elles augmentent la productivité ou réduisent
+            les dépenses des producteurs. Drever et al. insistent enfin sur les <strong>garde-fous</strong>
+            indispensables&nbsp;: pas de conversion de milieux naturels vers des cultures énergétiques,
+            maintien des terres agricoles productives, usage d'espèces indigènes dans les restaurations,
+            respect des besoins alimentaires, gouvernance inclusive et participation active des
+            communautés, notamment autochtones. Ces conditions évitent les maladaptations — afforestation
+            de prairies anciennes, intensification agricole non durable — qui réduiraient la biodiversité,
+            accentueraient les émissions de N₂O ou compromettraient les objectifs climatiques. Le cas
+            canadien illustre ainsi parfaitement la logique globale&nbsp;: un potentiel immense, mais
+            étroitement dépendant du respect des dynamiques écologiques et de la capacité institutionnelle
+            à soutenir des interventions à long terme.</p>
+        </section>
+
+        <section aria-labelledby="s-couts">
+          <h2 id="s-couts"><span class="num">4.</span>Coûts et économie de la séquestration<a class="anchor" href="#s-couts" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'évaluation du potentiel climatique des SCN n'acquiert toute sa portée qu'accompagnée d'une
+            compréhension fine de leurs coûts. Chiffrer combien de tonnes les écosystèmes peuvent éviter
+            ou séquestrer est indispensable, mais insuffisant&nbsp;: il faut aussi déterminer
+            <strong>combien coûte chaque tonne atténuée</strong>, à court, moyen et long terme. Cette
+            dimension est centrale pour la prise de décision publique, la planification territoriale,
+            l'élaboration des marchés du carbone et les stratégies climatiques des entreprises. Les arbres,
+            les sols, les prairies ou les zones humides ont une valeur climatique mesurable, mais cette
+            valeur dépend de la relation entre les bénéfices écologiques et le coût de protection,
+            d'amélioration ou de restauration.</p>
+          <p>Le cadre le plus utile est celui des <strong>coûts marginaux d'abattement (MAC)</strong>,
+            utilisé en économie du climat depuis les travaux du GIEC et du PNUE&nbsp;: on classe les
+            options de réduction selon leur coût pour atténuer une tonne de CO₂e. Plus un levier est bas
+            dans la courbe, moins il coûte cher&nbsp;; plus il est haut, plus le coût marginal augmente.
+            Les SCN occupent une position remarquable — la majorité d'entre elles se situe dans la tranche
+            de coût la plus faible des options disponibles aujourd'hui, bien en dessous de nombreuses
+            technologies énergétiques émergentes ou de la capture industrielle du carbone. Griscom et al.
+            montrent que près d'un tiers du potentiel mondial est mobilisable à ≤&nbsp;<strong>10&nbsp;USD/tCO₂e</strong>,
+            et environ la moitié à ≤&nbsp;<strong>100&nbsp;USD</strong>.</p>
+          <p>Le coût d'une intervention se décompose en plusieurs éléments&nbsp;: <strong>coût
+            d'implantation</strong>, <strong>coûts d'opportunité</strong> (valeur des usages alternatifs
+            de la terre), <strong>coûts de transaction</strong> et <strong>coûts de suivi</strong>
+            (mesure, vérification, rapportage). Ces derniers, souvent sous-estimés, peuvent être
+            substantiels&nbsp;: une restauration forestière exige un suivi de croissance, de biomasse et
+            de mortalité&nbsp;; une intervention agricole un suivi des sols et parfois du cycle de
+            l'azote&nbsp;; une restauration de tourbière des mesures hydrologiques sur plusieurs années.
+            La rentabilité moyenne des SCN ne signifie donc pas que toutes sont équivalentes&nbsp;:
+            protéger un écosystème intact peut exiger des coûts d'opportunité importants là où les terres
+            ont une forte valeur agricole (régions tropicales), mais chuter là où la pression foncière est
+            faible (régions boréales ou subarctiques).</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 2.</span>Repères de coût par tonne issus des études citées (ordres de grandeur).</caption>
+              <thead>
+                <tr><th scope="col">Levier</th><th scope="col">Repère de coût</th><th scope="col">Source</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Certaines pratiques agricoles (couverts végétaux, agroforesterie)</td><td>Coût <strong>négatif</strong> (bénéfice net pour le producteur)</td><td>Griscom · Drever</td></tr>
+                <tr><td>Tiers du potentiel mondial coût-efficace</td><td>≤&nbsp;10&nbsp;USD/tCO₂e</td><td>Griscom 2017</td></tr>
+                <tr><td>Potentiel «&nbsp;raisonnablement mobilisable&nbsp;» (mondial)</td><td>≤&nbsp;100&nbsp;USD/tCO₂e (≈&nbsp;11,3&nbsp;Gt/an)</td><td>Griscom 2017</td></tr>
+                <tr><td>≈&nbsp;34&nbsp;% du potentiel canadien</td><td>≤&nbsp;50&nbsp;CAD/tCO₂e</td><td>Drever 2021</td></tr>
+                <tr><td>Capture directe du CO₂ dans l'air (comparaison)</td><td>Souvent &gt;&nbsp;150&nbsp;USD/tCO₂e</td><td>réf. citée</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>La dimension temporelle joue un rôle structurant. Une tonne <strong>évitée aujourd'hui</strong>
+            a une valeur climatique supérieure à une tonne <strong>séquestrée dans vingt ans</strong>, car
+            elle réduit immédiatement l'accumulation des gaz à effet de serre. Cette asymétrie explique
+            pourquoi la protection des milieux naturels est si souvent classée parmi les interventions les
+            plus rentables&nbsp;: elle empêche des émissions rapides qui seraient impossibles à compenser
+            dans un horizon climatique pertinent. La restauration, à l'inverse, demande un investissement
+            initial important mais génère ses bénéfices sur plusieurs décennies.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">💰</span>SCN contre capture directe du carbone</p>
+            <p>Là où la capture directe du CO₂ dans l'air dépasse souvent 150&nbsp;USD/tonne, et où de
+              nombreuses options industrielles (ciment, acier, aviation) franchissent les
+              100&nbsp;USD/tonne, les SCN émergent comme des solutions <strong>rapides et hautement
+              rentables</strong>, dotées en outre d'une maturité technologique éprouvée. Si l'on
+              intégrait la valeur monétaire de leurs <strong>co-bénéfices</strong> hydrologiques,
+              écologiques et sociaux — rarement capturés dans les courbes de coût marginal — plusieurs SCN
+              basculeraient dans la catégorie des interventions à <strong>coût négatif</strong>, même
+              lorsqu'elles impliquent des dépenses initiales significatives.</p>
+          </div>
+
+          <p>Ainsi, l'économie des SCN ne se réduit pas à une question de coût par tonne&nbsp;: elle
+            représente une approche intégrée où les bénéfices multiples et les coûts variés doivent être
+            mis en relation avec les dynamiques écologiques, les enjeux de gouvernance et les valeurs
+            sociales des territoires. Protéger une mangrove réduit les risques de tempête et soutient les
+            pêcheries&nbsp;; restaurer une plaine inondable améliore la qualité de l'eau et réduit les
+            inondations&nbsp;; renforcer la biodiversité agricole améliore la pollinisation et la
+            résilience. Investir dans la nature n'est pas seulement une stratégie climatique, mais une
+            stratégie économique à long terme, dans un contexte où la stabilité écologique constitue la
+            base de toute prospérité humaine durable.</p>
+        </section>
+
+        <section aria-labelledby="s-cobenefices">
+          <h2 id="s-cobenefices"><span class="num">5.</span>Efficacité, co-bénéfices et adaptation&nbsp;: Chausson et al. (2020)<a class="anchor" href="#s-cobenefices" aria-label="Lien vers cette section">#</a></h2>
+          <p>La valeur réelle des SCN dépasse largement la seule dimension du carbone. Les écosystèmes
+            naturels influencent aussi la sécurité hydrique, la résilience alimentaire, la protection
+            contre les aléas climatiques, la santé humaine et la biodiversité. Cette multiplicité de
+            bénéfices restait jusqu'à récemment dispersée dans la littérature mondiale. L'étude de
+            <strong>Chausson et ses collègues (2020)</strong>, publiée dans <em>Global Change
+            Biology</em>, a fourni la première synthèse systématique de ces effets, compilant des milliers
+            de publications évaluant l'impact des interventions fondées sur la nature (NbS) sur la
+            réduction de la <strong>vulnérabilité climatique</strong> humaine.</p>
+          <p>Leur carte systématique montre que les SCN ne se contentent pas de réduire les émissions ou
+            de séquestrer du carbone&nbsp;: elles <strong>réduisent effectivement les impacts
+            climatiques</strong> vécus par les sociétés. Une large majorité des études démontre que les
+            interventions dans les écosystèmes — restaurer des zones humides, réhabiliter des mangroves,
+            reboiser des versants, aménager des plaines inondables, mettre en place des systèmes
+            agroforestiers — diminuent directement la vulnérabilité aux inondations, vagues de chaleur,
+            sécheresses, érosion côtière ou pertes de productivité agricole. Les écosystèmes restaurés ou
+            protégés agissent comme des <strong>infrastructures vivantes</strong>&nbsp;: les zones humides
+            réduisent la hauteur et la vitesse des crues, les mangroves atténuent la force des vagues, les
+            forêts urbaines réduisent les îlots de chaleur, les forêts riveraines stabilisent les sols et
+            améliorent la résilience des bassins versants.</p>
+          <p>L'étude montre aussi que les NbS produisent souvent davantage de <strong>synergies</strong>
+            que de conflits entre adaptation, atténuation et biodiversité — contrairement à l'idée qu'il
+            faudrait choisir entre ces objectifs. Les mangroves séquestrent du carbone dans leurs sols
+            saturés tout en réduisant la vulnérabilité aux tempêtes&nbsp;; les prairies naturelles
+            résistent aux sécheresses tout en stockant du carbone profond dans leurs sols riches en
+            racines&nbsp;; les zones humides filtrent les contaminants, abritent une riche biodiversité et
+            stabilisent les régimes hydrologiques. Ces co-bénéfices ne sont pas accessoires&nbsp;: ils
+            sont intrinsèques à la structure biologique des écosystèmes.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">⚠️</span>Compromis et lacunes à reconnaître</p>
+            <p>Les synergies ne sont pas universelles. Les systèmes <strong>créés artificiellement</strong>
+              ou mal adaptés présentent davantage de <strong>compromis</strong>&nbsp;: l'afforestation de
+              prairies naturelles peut réduire la biodiversité et les ressources en eau, et des zones
+              humides artificielles mal maîtrisées peuvent émettre du méthane. Deux lacunes majeures
+              subsistent&nbsp;: peu d'études comparent explicitement le <strong>coût-efficacité</strong>
+              des NbS face aux infrastructures grises, et la littérature se concentre fortement dans le
+              <strong>Nord global</strong>, alors que la vulnérabilité est souvent plus forte dans le Sud.</p>
+          </div>
+
+          <p>Sur le plan économique, et bien que les données restent fragmentaires, la littérature suggère
+            que les SCN constituent souvent des alternatives <strong>moins coûteuses</strong> que les
+            infrastructures grises lorsqu'on tient compte de l'ensemble des co-bénéfices. Protéger ou
+            restaurer un milieu humide peut réduire les coûts d'inondation sur des décennies tout en
+            améliorant la biodiversité, la qualité de l'eau et les opportunités récréatives&nbsp;;
+            restaurer une forêt urbaine peut réduire la demande en climatisation, améliorer la santé
+            publique et augmenter la valeur immobilière locale. Ces bénéfices, rarement intégrés dans les
+            bilans financiers stricts, montrent que les SCN possèdent un rendement socioéconomique bien
+            plus élevé qu'on ne le pense. Chiffrer le potentiel, c'est donc aussi considérer les bénéfices
+            d'adaptation et socioéconomiques — et investir dans des projets pilotes et des suivis dans le
+            Sud global, là où ces bénéfices seraient les plus significatifs.</p>
+        </section>
+
+        <section aria-labelledby="s-synthese">
+          <h2 id="s-synthese"><span class="num">6.</span>Synthèse&nbsp;: utiliser ces chiffres dans la planification<a class="anchor" href="#s-synthese" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les SCN ne sont ni un simple complément esthétique à des stratégies technologiques, ni une
+            panacée capable de compenser la poursuite de l'économie fossile. Elles constituent un pilier
+            du système climatique, souvent sous-estimé, mais dont la valeur se précise à mesure que la
+            science affine sa compréhension des cycles biogéochimiques, des coûts et des co-bénéfices.
+            Interpréter leurs chiffres dans le contexte des <strong>budgets carbone</strong> exige de
+            raisonner en Gt et Tg&nbsp;CO₂e/an&nbsp;: au niveau mondial, jusqu'à
+            ≈&nbsp;<strong>23,8&nbsp;Gt/an</strong> (dont ≈&nbsp;11,3&nbsp;Gt à
+            ≤&nbsp;100&nbsp;USD/t)&nbsp;; au Canada, jusqu'à ≈&nbsp;<strong>78,2&nbsp;Tg/an</strong>, soit
+            près de 6&nbsp;% de l'objectif national.</p>
+          <p>Ces chiffres servent à orienter les <strong>politiques nationales</strong>, les
+            <strong>stratégies d'entreprise</strong> et les <strong>projets territoriaux</strong>. La
+            hiérarchie de Cook-Patton et al. rappelle que la rentabilité des SCN n'est pas le fruit du
+            hasard mais d'une logique biologique profonde&nbsp;: protéger évite des pertes irrécupérables,
+            gérer renforce la résilience des systèmes en usage, restaurer reconstitue des stocks détruits
+            mais lentement. L'étude canadienne de Drever et al. montre comment cette logique s'applique
+            concrètement&nbsp;: les voies les plus puissantes ne sont pas les plus spectaculaires —
+            <strong>éviter la conversion des prairies</strong>, <strong>protéger les tourbières</strong>,
+            <strong>maintenir les forêts intactes</strong>, <strong>adopter des pratiques agricoles
+            régénératrices</strong>.</p>
+          <p>Ces chiffres doivent néanmoins être maniés avec prudence. Plusieurs limites
+            méthodologiques en encadrent l'usage&nbsp;: <strong>incertitudes</strong> des estimations,
+            <strong>additionnalité</strong> par rapport au scénario «&nbsp;business as usual&nbsp;»,
+            <strong>permanence</strong> non garantie des stocks, <strong>risques de double comptage</strong>
+            et forte <strong>dépendance aux contextes locaux</strong>. Chausson et al. ajoutent que les
+            SCN ne sont pas de simples mécanismes d'atténuation, mais des infrastructures naturelles
+            capables de réduire la vulnérabilité humaine face aux extrêmes — un véritable système
+            d'assurance climatique intrinsèque que les sociétés ne peuvent se permettre de perdre. Les
+            trois modules forment un ensemble&nbsp;: le Module 1 fournit le <em>pourquoi</em>
+            biogéochimique (GES, cycles), le Module 2 le <em>quoi</em> conceptuel (SCN, valeur, limites),
+            et le Module 3 le <em>combien</em> chiffré et économique.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📊</span>Un complément essentiel, pas un substitut</p>
+            <p>Une part importante du potentiel mondial est mobilisable à des coûts très inférieurs à ceux
+              des technologies industrielles, et certaines interventions ont des coûts négatifs. Les SCN
+              constituent un levier <strong>écologique, financier et territorial</strong>, mais elles ne
+              remplacent pas les transformations énergétiques et industrielles&nbsp;: elles en sont un
+              <strong>complément essentiel</strong>, à déployer avec rigueur scientifique, gouvernance
+              inclusive, planification à long terme et sensibilité aux réalités locales.</p>
+          </div>
+        </section>
+
+        <!-- ============================== QUIZ ============================== -->
+        <section class="quiz" aria-labelledby="quiz-h">
+          <h2 id="quiz-h"><span class="num">7.</span>Quiz — questions d'approfondissement<a class="anchor" href="#quiz-h" aria-label="Lien vers cette section">#</a></h2>
+          <p class="quiz__intro">Testez votre compréhension. Réfléchissez d'abord, puis dévoilez la
+            réponse suggérée.</p>
+          <div class="quiz__controls">
+            <button type="button" class="btn btn--ghost" data-quiz-showall>Afficher toutes les réponses</button>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q1-btn" aria-expanded="true" aria-controls="q1-ans">
+              <span class="qnum" aria-hidden="true">1</span>
+              <span class="qtext">Quelle différence Griscom et al. établissent-ils entre potentiel maximal et potentiel coût-efficace&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q1-ans" role="region" aria-labelledby="q1-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Le potentiel maximal (≈&nbsp;23,8&nbsp;Gt&nbsp;CO₂e/an en 2030) suppose des transitions
+                foncières profondes et coûteuses. Le potentiel coût-efficace (≈&nbsp;11,3&nbsp;Gt/an)
+                retient seulement ce qui est mobilisable à ≤&nbsp;100&nbsp;USD/tCO₂e — environ la moitié du
+                maximal, dont un tiers à ≤&nbsp;10&nbsp;USD/t — et représente près du tiers de la mitigation
+                coût-efficace nécessaire d'ici 2030 pour rester sous 2&nbsp;°C.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q2-btn" aria-expanded="true" aria-controls="q2-ans">
+              <span class="qnum" aria-hidden="true">2</span>
+              <span class="qtext">Pourquoi «&nbsp;protéger&nbsp;» précède-t-il «&nbsp;restaurer&nbsp;» dans la hiérarchie NCS&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q2-ans" role="region" aria-labelledby="q2-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Protéger évite des émissions immédiates et préserve un stock accumulé sur des siècles, à
+                un coût souvent faible et avec une grande certitude. Restaurer est lent (décennies),
+                coûteux, incertain et vulnérable aux perturbations (incendie, sécheresse)&nbsp;: il est
+                systématiquement plus rentable d'éviter une émission que de la compenser ensuite, et moins
+                coûteux de renforcer un système existant que d'en reconstruire un dégradé.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q3-btn" aria-expanded="true" aria-controls="q3-ans">
+              <span class="qnum" aria-hidden="true">3</span>
+              <span class="qtext">Quelles sont les voies dominantes du potentiel canadien selon Drever et al.&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q3-ans" role="region" aria-labelledby="q3-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Éviter la conversion des prairies, éviter la perturbation des tourbières (qui stockent
+                ≈&nbsp;150&nbsp;Gt de carbone, près de 25&nbsp;% du carbone organique des sols mondiaux),
+                déployer les cultures de couverture et améliorer la gestion forestière. L'essentiel vient
+                de la protection et de la gestion améliorée, non de la plantation d'arbres. Le potentiel
+                atteint jusqu'à ≈&nbsp;78,2&nbsp;Tg&nbsp;CO₂e/an en 2030 (≈&nbsp;394&nbsp;Mt cumulés
+                2021–2030).</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q4-btn" aria-expanded="true" aria-controls="q4-ans">
+              <span class="qnum" aria-hidden="true">4</span>
+              <span class="qtext">Comment certaines SCN peuvent-elles avoir un coût marginal d'abattement négatif&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q4-ans" role="region" aria-labelledby="q4-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Des pratiques comme les cultures de couverture ou l'agroforesterie réduisent l'érosion,
+                accroissent la fertilité des sols et diminuent les dépenses en engrais&nbsp;: elles
+                deviennent rentables pour le producteur avant même de compter les bénéfices climatiques.
+                Leur coût net est donc négatif. Si l'on intégrait en plus la valeur des co-bénéfices
+                d'adaptation, d'autres SCN basculeraient aussi en coût négatif.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q5-btn" aria-expanded="true" aria-controls="q5-ans">
+              <span class="qnum" aria-hidden="true">5</span>
+              <span class="qtext">Quelles limites méthodologiques faut-il garder à l'esprit en utilisant ces chiffres&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q5-ans" role="region" aria-labelledby="q5-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Incertitudes des estimations, additionnalité par rapport au scénario «&nbsp;business as
+                usual&nbsp;», permanence non garantie des stocks, risques de double comptage et forte
+                dépendance aux contextes locaux. Chausson et al. rappellent aussi la sur-représentation du
+                Nord global dans la littérature et le manque d'études comparant le coût-efficacité des NbS
+                aux infrastructures grises.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="conclusion" aria-labelledby="resume-h">
+          <h2 id="resume-h"><span class="num">8.</span>En résumé<a class="anchor" href="#resume-h" aria-label="Lien vers cette section">#</a></h2>
+          <p>Ce module a rendu explicite, mesurable et intelligible la valeur des SCN en combinant
+            analyses globales, étude nationale et synthèse transdisciplinaire&nbsp;: il fournit le
+            <em>combien</em> chiffré et économique qui prolonge les fondements des deux premiers modules.</p>
+          <ul>
+            <li>Le <strong>potentiel mondial</strong> atteint ≈&nbsp;23,8&nbsp;Gt&nbsp;CO₂e/an (maximal),
+              dont ≈&nbsp;11,3&nbsp;Gt à ≤&nbsp;100&nbsp;USD/t — près d'un tiers de la mitigation
+              coût-efficace nécessaire d'ici 2030 (Griscom et al.).</li>
+            <li>La <strong>hiérarchie protéger — gérer — restaurer</strong> ordonne les actions selon
+              magnitude, rapidité, coût et co-bénéfices&nbsp;: protéger d'abord, restaurer en dernier
+              (Cook-Patton et al.).</li>
+            <li>Le <strong>Canada</strong> peut viser jusqu'à ≈&nbsp;78,2&nbsp;Tg&nbsp;CO₂e/an en 2030
+              (≈&nbsp;394&nbsp;Mt cumulés sur 2021–2030), dont ≈&nbsp;34&nbsp;% à ≤&nbsp;50&nbsp;CAD/t&nbsp;;
+              les voies clés sont prairies, tourbières et gestion (Drever et al.).</li>
+            <li>L'<strong>économie</strong> des SCN repose sur les coûts marginaux d'abattement&nbsp;:
+              certaines actions à coût négatif, beaucoup bien en dessous de la capture directe du carbone
+              (&gt;&nbsp;150&nbsp;USD/t).</li>
+            <li>Les <strong>co-bénéfices</strong> d'adaptation (Chausson et al.) renforcent encore leur
+              rentabilité, mais exigent prudence face aux compromis et aux maladaptations.</li>
+          </ul>
+          <div class="reflection">
+            <p class="reflection__title"><span aria-hidden="true">🧠</span> À vous de réfléchir</p>
+            <p>On vous demande de comparer deux projets pour atteindre un objectif climatique régional&nbsp;:
+              protéger une tourbière intacte menacée de drainage, ou restaurer une tourbière déjà dégradée.
+              En vous appuyant sur la hiérarchie NCS et les notions de coût marginal d'abattement, lequel
+              privilégier&nbsp;? Comment les coûts d'opportunité, de transaction et de suivi modifient-ils
+              votre arbitrage&nbsp;? Et pourquoi la valeur temporelle d'une tonne évitée aujourd'hui
+              renforce-t-elle le choix de la protection&nbsp;?</p>
+          </div>
+        </section>
+
+        <nav class="lecture-nav" aria-label="Navigation entre les leçons">
+          <a class="prev" href="index.html">
+            <span class="dir">← Accueil</span>
+            <span class="ttl">Tous les modules</span>
+          </a>
+          <a class="next" href="module4.html">
+            <span class="dir">Module 4 →</span>
+            <span class="ttl">Les forêts comme solutions climatiques naturelles</span>
+          </a>
+        </nav>
+      </article>
+
+      <!-- Sommaire -->
+      <aside class="toc" aria-label="Sommaire de la leçon">
+        <h2>Sur cette page</h2>
+        <nav>
+          <ol>
+            <li><a href="#s-global">Le potentiel global</a></li>
+            <li><a href="#s-hierarchie">Protéger, gérer, restaurer</a></li>
+            <li><a href="#s-canada">Le potentiel canadien</a></li>
+            <li><a href="#s-couts">Coûts et économie</a></li>
+            <li><a href="#s-cobenefices">Efficacité et co-bénéfices</a></li>
+            <li><a href="#s-synthese">Synthèse</a></li>
+            <li><a href="#quiz-h">Quiz</a></li>
+            <li><a href="#resume-h">En résumé</a></li>
+          </ol>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="commentaires.html">Vous avez un commentaire&nbsp;?</a>
+        <a href="index.html">Accueil</a>
+        <a href="module4.html">Module suivant</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

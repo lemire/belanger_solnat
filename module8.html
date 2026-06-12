@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 8 — La santé des sols comme fondement des SCN</title>
+  <meta name="description" content="La santé des sols comme solution climatique naturelle : matière organique et vie microbienne, légumineuses, biochar, fertilisation 4B, agroforesterie et saturation du carbone du sol.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="nav__brand" href="index.html">
+        <span class="mark" aria-hidden="true">SCN</span>
+        <span>Solutions climatiques naturelles</span>
+      </a>
+      <span class="nav__spacer"></span>
+      <form class="nav__search" role="search" action="recherche.html" method="get">
+        <label class="visually-hidden" for="navq">Rechercher dans les notes</label>
+        <input type="search" id="navq" name="q" placeholder="Rechercher…" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche"><span aria-hidden="true">🔎</span></button>
+      </form>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span>
+      </button>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#theme-1">Fondements</a>
+        <a href="index.html#theme-2">Forêts</a>
+        <a href="index.html#theme-3">Sols</a>
+        <a href="index.html#theme-4">Milieux humides</a>
+        <a href="index.html#theme-5">Océans &amp; villes</a>
+        <a href="etudes-de-cas.html">Études de cas</a>
+        <a href="recherche.html">Rechercher</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <div class="lecture-layout">
+      <article class="lecture-body">
+        <header class="lecture-head">
+          <p class="eyebrow">Module 8 · Sols</p>
+          <h1 class="lecture-title">La santé des sols</h1>
+          <div class="lecture-meta">
+            <span class="chip">🌱 Matière organique &amp; vie microbienne</span>
+            <span class="chip">🌾 Légumineuses · biochar · 4B</span>
+            <span class="chip">🪵 Agroforesterie · carbone</span>
+          </div>
+        </header>
+
+        <div class="intro-card">
+          <p class="intro-label">Présentation du module</p>
+          <p>La santé des sols est aujourd'hui considérée comme l'un des piliers les plus fondamentaux
+            — et paradoxalement les plus négligés — de la lutte contre les changements climatiques. Alors que
+            les débats publics se concentrent sur les transitions énergétiques ou les technologies de
+            captation du carbone, les sols demeurent une infrastructure naturelle dont les fonctions
+            climatiques dépassent largement le simple rôle de support à la production agricole. Ils
+            constituent, à l'échelle planétaire, le plus vaste réservoir terrestre de carbone organique,
+            stockant près de <strong>trois fois plus de carbone que l'atmosphère</strong>. Pourtant, en un
+            peu plus d'un siècle d'agriculture intensive, une proportion importante de ce carbone a été
+            perdue, relâchée sous forme de CO₂.</p>
+          <p>Les approches contemporaines, à la suite d'<strong>Atkinson et al. (2010)</strong>, définissent
+            la santé des sols comme la capacité d'un sol à fonctionner comme un écosystème vivant, dynamique
+            et résilient&nbsp;: un système où s'entremêlent structure physique, cycles biogéochimiques,
+            activité microbienne, infiltration de l'eau, séquestration du carbone et résilience climatique.
+            Ce module explore les fonctions climatiques du sol, sa dégradation historique, le potentiel réel
+            de restauration du carbone et les principales pratiques — légumineuses (<strong>Stagnari et
+            al.</strong>), biochar (<strong>Kocsis et al. 2022</strong>), fertilisation 4B, agroforesterie
+            et conservation — qui renforcent simultanément sa santé et son rôle dans le climat.</p>
+        </div>
+
+        <section class="objectives" aria-labelledby="obj-h">
+          <h2 id="obj-h" class="objectives__title"><span aria-hidden="true">🎯</span> Objectifs d'apprentissage</h2>
+          <p>À la fin de ce module, vous serez en mesure de&nbsp;:</p>
+          <ul>
+            <li>définir la santé des sols de manière multidimensionnelle (structure, chimie, biologie, fonction) et expliquer son lien bidirectionnel avec le climat&nbsp;;</li>
+            <li>décrire la stabilisation du carbone organique (fractions labiles, intermédiaires, stables) et le rôle protecteur de la structure physique&nbsp;;</li>
+            <li>expliquer pourquoi les sols agricoles ont perdu 20&nbsp;à 60&nbsp;% de leur carbone et ce qu'est la «&nbsp;dette carbone&nbsp;»&nbsp;;</li>
+            <li>analyser le principe de saturation du carbone et les facteurs qui en déterminent le plateau (texture, climat, qualité des apports)&nbsp;;</li>
+            <li>évaluer les bénéfices et les limites du biochar (Kocsis et al.), des légumineuses (Stagnari et al.), de l'agroforesterie et de la fertilisation 4B (4R)&nbsp;;</li>
+            <li>décrire les pratiques de conservation (sans labour, couverture permanente, rotations) et justifier leurs effets multiplicatifs&nbsp;;</li>
+            <li>reconnaître les défis d'adoption&nbsp;: incertitudes scientifiques, contraintes méthodologiques, économiques, agronomiques et sociales.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="s-intro">
+          <h2 id="s-intro"><span class="num">1.</span>La santé des sols comme solution climatique essentielle<a class="anchor" href="#s-intro" aria-label="Lien vers cette section">#</a></h2>
+          <p>Comprendre la santé des sols comme solution climatique naturelle implique de dépasser la vision
+            strictement chimique des sols centrée sur les éléments nutritifs. Un sol en santé n'est pas
+            simplement un sol fertile&nbsp;: c'est un système complexe où s'entremêlent structure physique,
+            cycles biogéochimiques, activité microbienne, interactions biologiques, infiltration de l'eau,
+            séquestration du carbone et résilience face aux stress climatiques. La santé des sols est donc un
+            concept intrinsèquement <strong>multidimensionnel</strong>, reliant de manière intime la
+            productivité agricole, la qualité de l'environnement, la biodiversité et la lutte aux émissions
+            de gaz à effet de serre.</p>
+          <p>Depuis les années 1950, l'industrialisation de l'agriculture a profondément modifié ces
+            fonctions. Le labour répété, la spécialisation des cultures, l'usage intensif d'engrais azotés et
+            la mise en culture de milieux autrefois riches en carbone (tourbières, prairies permanentes,
+            forêts secondaires) ont oxydé la matière organique accumulée au fil de milliers d'années. En
+            conséquence, de nombreux sols agricoles ont perdu entre <strong>20&nbsp;% et 60&nbsp;%</strong>
+            de leur carbone organique initial. Cette perte est doublement problématique&nbsp;: d'une part,
+            elle a contribué aux émissions globales de CO₂&nbsp;; d'autre part, elle a affaibli la capacité
+            des sols à retenir l'eau, nourrir les plantes, réguler les nutriments, résister à l'érosion et
+            atténuer les stress hydriques ou thermiques.</p>
+          <p>La santé des sols apparaît alors comme une voie incontournable pour renforcer la
+            <strong>résilience des agroécosystèmes</strong> dans un climat en mutation. Des sols riches en
+            matière organique possèdent une structure plus stable, une capacité de rétention d'eau plus
+            élevée et une activité microbienne diversifiée, ce qui les rend mieux adaptés aux sécheresses,
+            aux pluies extrêmes et aux fluctuations saisonnières. Ils permettent aussi de réduire la
+            dépendance aux intrants, diminuant les émissions associées à la fabrication et à l'application
+            d'engrais azotés. Les sols en santé deviennent donc un levier systémique capable d'atténuer les
+            GES, de soutenir la production alimentaire et d'améliorer la résilience climatique, tout en
+            générant des co-bénéfices pour la biodiversité.</p>
+          <p>Dans ce contexte, les pratiques traditionnelles axées sur l'intensification et la maximisation
+            des rendements à court terme se heurtent à leurs limites. Les gains impressionnants en
+            productivité des dernières décennies ont été obtenus au prix d'une dégradation silencieuse mais
+            profonde des sols&nbsp;: cette trajectoire n'est pas durable. Les solutions climatiques
+            naturelles fondées sur la santé des sols reposent sur un ensemble de pratiques complémentaires —
+            amélioration de la structure et de la couverture, enrichissement en matière organique stable,
+            diversification des cultures, intégration de légumineuses, agroforesterie, fertilisation plus
+            précise (4B), réduction du travail du sol et utilisation de biochar — visant à reconstruire la
+            fonction écologique du sol afin de maximiser sa capacité à séquestrer du carbone et à soutenir
+            une production résiliente et durable.</p>
+        </section>
+
+        <section aria-labelledby="s-fonctions">
+          <h2 id="s-fonctions"><span class="num">2.</span>Les fonctions clés des sols en lien avec le climat<a class="anchor" href="#s-fonctions" aria-label="Lien vers cette section">#</a></h2>
+          <p>Loin d'être un simple substrat minéral, le sol est un système vivant dans lequel interagissent
+            des composantes physiques, chimiques et biologiques. Ces interactions déterminent sa capacité à
+            stocker du carbone, à réguler les flux d'eau, à soutenir la production végétale et à contrôler
+            les émissions de gaz à effet de serre. L'une des fonctions les plus importantes est la
+            <strong>stabilisation du carbone organique</strong>. La matière organique du sol (MOS) n'est pas
+            uniforme&nbsp;: les fractions «&nbsp;labiles&nbsp;» sont rapidement métabolisées et retournent
+            sous forme de CO₂, tandis que les fractions «&nbsp;stables&nbsp;» ou minéralisées peuvent
+            demeurer dans le sol pendant des décennies, voire des siècles.</p>
+          <p>Cette stabilité est largement contrôlée par la <strong>structure du sol</strong>. Lorsque les
+            agrégats sont bien formés et abritent la matière organique dans des micropores inaccessibles aux
+            microorganismes, le carbone est protégé. À l'inverse, dans les sols dégradés ou compactés, la
+            structure fragmentée laisse circuler l'oxygène, les enzymes dégradent plus rapidement la matière
+            organique et le carbone est libéré. La structure physique est donc une condition fondamentale de
+            la séquestration durable du carbone.</p>
+
+          <div class="callout callout--def">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📘</span>Le sol, régulateur biogéochimique</p>
+            <p>Le sol régule les cycles de l'azote, du phosphore et du soufre. Les processus de
+              <strong>nitrification</strong> et de <strong>dénitrification</strong>, contrôlés par la
+              disponibilité en azote et l'aération du sol, produisent du <strong>protoxyde d'azote
+              (N₂O)</strong>, un GES dont le potentiel de réchauffement est près de 300&nbsp;fois supérieur à
+              celui du CO₂. Les sols bien structurés, riches en matière organique et biologiquement actifs
+              émettent moins de N₂O&nbsp;; les sols compactés ou pauvres génèrent des «&nbsp;hotspots&nbsp;»
+              d'émissions, surtout après les pluies ou les fertilisations.</p>
+          </div>
+
+          <p>La <strong>dynamique de l'eau</strong> lie aussi santé des sols et climat. Les sols riches en
+            matière organique agissent comme des «&nbsp;éponges écologiques&nbsp;»&nbsp;: ils infiltrent
+            mieux les précipitations, réduisent le ruissellement et amortissent les extrêmes hydriques,
+            qu'il s'agisse de sécheresses ou d'épisodes de pluies intenses. Dans un contexte de hausse de la
+            variabilité hydrique, cette fonction devient primordiale&nbsp;: ils stockent l'eau lorsqu'elle
+            est abondante et la relâchent progressivement, améliorant la résilience des cultures et atténuant
+            les émissions de GES issues des sols secs.</p>
+          <p>La <strong>biodiversité du sol</strong> — microorganismes, champignons mycorhiziens,
+            invertébrés, microfaune — constitue un autre pilier des fonctions climatiques. Un sol en santé
+            héberge des réseaux trophiques diversifiés qui décomposent la matière organique, stabilisent le
+            carbone, fixent l'azote, mobilisent le phosphore et structurent les agrégats. La présence de
+            champignons mycorhiziens, par exemple, améliore l'absorption des nutriments et réduit le besoin
+            en fertilisants minéraux. L'interaction santé des sols–climat est <strong>bidirectionnelle</strong>&nbsp;:
+            les sols influencent les flux de GES et la résilience des systèmes, mais le réchauffement, les
+            sécheresses et les pluies extrêmes affectent à leur tour la structure, la biomasse microbienne et
+            les stocks de carbone. Un sol dégradé est donc plus sensible aux perturbations, tandis qu'un sol
+            en santé constitue un rempart naturel.</p>
+        </section>
+
+        <section aria-labelledby="s-degradation">
+          <h2 id="s-degradation"><span class="num">3.</span>Dégradation historique des sols et pertes de carbone<a class="anchor" href="#s-degradation" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'état actuel des sols agricoles résulte de plus d'un siècle de transformations accélérées par
+            l'industrialisation de l'agriculture. L'ampleur, la rapidité et l'intensité des changements
+            observés depuis 1850 n'ont aucun précédent historique. Le <strong>labour intensif</strong>, en
+            retournant les horizons supérieurs, expose la matière organique à une forte oxygénation, stimule
+            l'activité microbienne et accélère la décomposition&nbsp;: le carbone auparavant protégé dans les
+            agrégats ou les complexes organo-minéraux est rapidement oxydé et relâché sous forme de CO₂. Les
+            systèmes labourés perdent leur carbone beaucoup plus vite que les systèmes sans labour ou à
+            travail réduit.</p>
+          <p>La <strong>spécialisation des cultures</strong> en monocultures extensives (maïs, soja, blé,
+            canola, coton) a fortement réduit la diversité biologique des agroécosystèmes&nbsp;: des résidus
+            plus uniformes et moins lignifiés accélèrent la décomposition et affaiblissent les réseaux
+            trophiques. Le <strong>drainage des milieux humides et des terres organiques</strong>
+            (marécages, tourbières, prairies humides) a transformé des puits millénaires de carbone en
+            sources soutenues de GES&nbsp;: l'abaissement de la nappe expose la matière organique à l'oxygène
+            et entraîne une oxydation rapide, générant du CO₂ et parfois du N₂O. Dans plusieurs régions, ces
+            sols organiques continuent de perdre du carbone aujourd'hui.</p>
+          <p>L'usage intensif d'<strong>engrais azotés minéraux</strong>, rendu possible par le procédé
+            Haber-Bosch, favorise les émissions de N₂O et stimule la minéralisation de la matière organique.
+            L'azote facilement disponible réduit aussi l'incitation des plantes à développer des racines
+            profondes et des symbioses mycorhiziennes, deux mécanismes essentiels à la formation de matière
+            organique stable. La <strong>mécanisation lourde</strong> entraîne la <strong>compaction</strong>,
+            limitant la diffusion de l'oxygène (conditions propices à la dénitrification) et réduisant
+            l'enracinement, l'infiltration et la formation d'agrégats. Enfin, l'<strong>érosion</strong>
+            éolienne et hydrique exporte les horizons superficiels les plus riches en matière organique.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">💡</span>Un paradoxe porteur d'espoir</p>
+            <p>Les estimations globales indiquent qu'entre <strong>133 et 195&nbsp;gigatonnes de
+              carbone</strong> ont été perdues des sols agricoles depuis le début de l'ère industrielle. Mais
+              c'est précisément <strong>parce que les sols ont été appauvris que leur potentiel de
+              restauration est élevé</strong>. Cette «&nbsp;dette carbone&nbsp;» représente une opportunité
+              pour les solutions climatiques naturelles — à condition que les stratégies soient adaptées,
+              durables et soutenues par des pratiques cohérentes.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-saturation">
+          <h2 id="s-saturation"><span class="num">4.</span>Restaurer le carbone&nbsp;: saturation et potentiel réel<a class="anchor" href="#s-saturation" aria-label="Lien vers cette section">#</a></h2>
+          <p>La restauration du carbone des sols ne peut se comprendre sans le concept de
+            <strong>saturation du carbone</strong>. Les sols ne sont pas des réservoirs infinis&nbsp;: leur
+            capacité de stockage dépend de contraintes physiques, minéralogiques et biologiques qui
+            déterminent un plafond au-delà duquel les gains deviennent très lents, voire nuls. La MOS se
+            compose de fractions — labiles, intermédiaires et stables — correspondant à différents niveaux de
+            protection. Les sols riches en argiles ou en minéraux réactifs forment des complexes
+            organo-minéraux stables et sont souvent proches de leur capacité maximale&nbsp;; les sols
+            dégradés présentent au contraire un déficit, une «&nbsp;dette carbone&nbsp;» dans laquelle de
+            nouveaux apports se stabilisent relativement facilement. Cela explique pourquoi les systèmes
+            appauvris séquestrent plus rapidement que les systèmes déjà riches.</p>
+          <p>La trajectoire de restauration n'est pas linéaire. Avec des pratiques favorables (travail
+            réduit, cultures de couverture, rotations, apports organiques, agroforesterie), les stocks
+            augmentent rapidement au début, puis ralentissent à mesure que le sol approche de la saturation
+            — un processus qui peut durer plusieurs décennies. La <strong>texture</strong> est
+            déterminante&nbsp;: les sols sableux, pauvres en argile, ont un potentiel limité, alors que les
+            sols limoneux et argileux, riches en minéraux réactifs, stabilisent le carbone plus durablement.</p>
+          <p>Le <strong>climat</strong> module fortement ces dynamiques. Dans les régions tempérées humides
+            ou froides, la minéralisation est plus lente, ce qui favorise l'accumulation&nbsp;; dans les
+            régions chaudes ou sèches, la respiration microbienne augmente et réduit la capacité de stockage.
+            Le réchauffement risque donc de diminuer les taux de séquestration, voire d'accroître les
+            émissions de CO₂ si les températures montent plus vite que la croissance végétale compensatoire.
+            La <strong>qualité</strong> du carbone entrant joue aussi&nbsp;: les résidus riches en composés
+            lentement décomposables (lignine, composés aromatiques) ont un potentiel de stabilisation plus
+            élevé, ce qui favorise les stratégies diversifiées combinant légumineuses, cultures fourragères
+            et agroforesterie.</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 1.</span>Indicateurs et déterminants de la santé des sols en lien avec le carbone.</caption>
+              <thead>
+                <tr><th scope="col">Indicateur</th><th scope="col">Sol en santé</th><th scope="col">Sol dégradé</th><th scope="col">Effet sur le carbone</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Structure / agrégats</td><td>Agrégats stables, micropores</td><td>Fragmentée, compactée</td><td>Protège vs. libère le C</td></tr>
+                <tr><td>Matière organique</td><td>Élevée, diversifiée</td><td>Appauvrie (perte 20–60&nbsp;%)</td><td>Stock vs. déficit</td></tr>
+                <tr><td>Activité microbienne</td><td>Diverse, équilibrée</td><td>Réduite</td><td>Stabilise vs. minéralise</td></tr>
+                <tr><td>Rétention d'eau</td><td>Élevée (effet «&nbsp;éponge&nbsp;»)</td><td>Faible, ruissellement</td><td>Résilience climatique</td></tr>
+                <tr><td>Émissions de N₂O</td><td>Faibles</td><td>«&nbsp;Hotspots&nbsp;» fréquents</td><td>Moins de GES</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>La séquestration n'est pas permanente&nbsp;: une perturbation majeure (labour profond,
+            sécheresse extrême, inondation, changement de culture) peut inverser des décennies
+            d'accumulation. Ce risque de <strong>réversibilité</strong> exige des systèmes complets,
+            cohérents et stables à long terme. Malgré ces limites, le potentiel global demeure
+            considérable&nbsp;: avec des pratiques améliorées, les sols pourraient séquestrer <strong>entre 1
+            et 2&nbsp;gigatonnes de carbone par an</strong> à l'échelle mondiale — un apport important, bien
+            que non suffisant pour compenser les émissions fossiles actuelles, et très inégalement réparti
+            (les sols profondément dégradés des prairies cultivées, des terres anciennement forestières ou
+            des systèmes tropicaux offrant les capacités les plus élevées).</p>
+        </section>
+
+        <aside class="mcq-set" aria-labelledby="mcq-h">
+          <h2 id="mcq-h" class="mcq-set__title"><span aria-hidden="true">✅</span> Vérifiez vos acquis</h2>
+          <p class="mcq-set__intro">Choisissez une réponse, puis vérifiez-la.</p>
+          <div class="mcq" data-answer="c" data-explain="Lorsque les agrégats abritent la matière organique dans des micropores inaccessibles aux microorganismes, le carbone est physiquement protégé de la décomposition.">
+            <fieldset>
+              <legend class="mcq__q">Pourquoi une bonne structure du sol protège-t-elle le carbone organique&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m8a" value="a"><span>Parce qu'elle augmente la température du sol et accélère la minéralisation.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m8a" value="b"><span>Parce qu'elle empêche toute activité microbienne dans le sol.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m8a" value="c"><span>Parce que les agrégats enferment la MOS dans des micropores inaccessibles aux microorganismes.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="b" data-explain="Parce que les sols dégradés présentent un déficit en matière organique — une « dette carbone » — dans lequel de nouveaux apports peuvent être stabilisés facilement.">
+            <fieldset>
+              <legend class="mcq__q">Pourquoi les sols agricoles appauvris ont-ils le potentiel de séquestration le plus élevé&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m8b" value="a"><span>Parce qu'ils contiennent déjà tout le carbone qu'ils peuvent stocker.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m8b" value="b"><span>Parce que leur «&nbsp;dette carbone&nbsp;» laisse un espace où de nouveaux apports se stabilisent facilement.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m8b" value="c"><span>Parce que la saturation du carbone n'existe que dans les sols riches.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+          <div class="mcq" data-answer="a" data-explain="La fixation biologique de l'azote par symbiose avec Rhizobium réduit la dépendance aux engrais minéraux, diminuant les émissions de CO₂ industrielles et les risques de N₂O.">
+            <fieldset>
+              <legend class="mcq__q">Par quel mécanisme principal les légumineuses réduisent-elles les émissions de GES&nbsp;?</legend>
+              <label class="mcq__opt"><input type="radio" name="m8c" value="a"><span>La fixation biologique de l'azote, qui réduit le recours aux engrais azotés.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m8c" value="b"><span>L'augmentation des émissions de méthane par leurs racines.</span></label>
+              <label class="mcq__opt"><input type="radio" name="m8c" value="c"><span>La destruction directe du N₂O atmosphérique par leurs feuilles.</span></label>
+            </fieldset>
+            <button type="button" class="btn mcq__check">Vérifier ma réponse</button>
+            <p class="mcq__feedback" role="status" aria-live="polite"></p>
+          </div>
+        </aside>
+
+        <section aria-labelledby="s-biochar">
+          <h2 id="s-biochar"><span class="num">5.</span>Le biochar comme outil de restauration des sols<a class="anchor" href="#s-biochar" aria-label="Lien vers cette section">#</a></h2>
+          <p>Issu d'un processus de <strong>pyrolyse</strong> — la combustion incomplète de biomasse en
+            conditions pauvres en oxygène —, le biochar produit un matériau carboné très stable, riche en
+            surfaces poreuses et chimiquement récalcitrant à la décomposition microbienne. Son application
+            reproduit, de manière contrôlée, certains traits des sols anthropiques très fertiles comme les
+            <strong>Terra Preta</strong> d'Amazonie, dont les propriétés exceptionnelles sont attribuées en
+            partie à des apports millénaires de charbon de bois. Contrairement aux résidus végétaux
+            ordinaires, dégradés en quelques mois ou années, une fraction significative de son carbone peut
+            demeurer dans le sol pendant <strong>plusieurs siècles, voire millénaires</strong>, ce qui en
+            fait un outil attrayant de séquestration durable, à la suite de <strong>Kocsis et al.
+            (2022)</strong>.</p>
+          <p>Sur le plan agronomique, le biochar améliore la santé des sols par divers mécanismes
+            complémentaires. Sa structure microporeuse augmente la <strong>rétention d'eau</strong>,
+            particulièrement utile dans les sols sableux ou les régions sujettes à la sécheresse&nbsp;; ses
+            pores servent de refuges pour les microorganismes, encourageant la diversité microbienne. Il agit
+            comme un <strong>tampon chimique</strong> qui neutralise le pH des sols acides et rend des
+            éléments comme le <strong>phosphore</strong> plus disponibles. Concernant la <strong>dynamique de
+            l'azote</strong>, il absorbe l'ammonium et certains nitrates, réduisant les pertes par
+            lixiviation, améliorant l'efficacité de la fertilisation et diminuant indirectement les émissions
+            de GES liées à la fabrication des engrais. Il interagit aussi avec les complexes organo-minéraux,
+            favorisant des agrégats plus stables.</p>
+
+          <div class="table-wrap">
+            <table class="data">
+              <caption><span class="figlabel">Table 2.</span>Biochar&nbsp;: bénéfices mesurés et effets négatifs possibles (d'après Kocsis et al. 2022).</caption>
+              <thead>
+                <tr><th scope="col">Bénéfices</th><th scope="col">Limites et risques</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Amélioration de la rétention d'eau</td><td>Inhibition possible du <em>Rhizobium</em></td></tr>
+                <tr><td>Hausse du pH (sols acides)</td><td>Perturbation de la dynamique mycorhizienne</td></tr>
+                <tr><td>Meilleure disponibilité du N et du P</td><td>Risque de HAP selon la température de pyrolyse</td></tr>
+                <tr><td>Augmentation de la biomasse microbienne</td><td>Efficacité variable selon biomasse et sol</td></tr>
+                <tr><td>Carbone stable sur des centaines d'années</td><td>Coûts de production et de transport</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>Le biochar n'est cependant pas exempt de limites. Ses effets varient selon la
+            <strong>température de pyrolyse</strong>&nbsp;: les biochars produits à basse température
+            (&lt;&nbsp;500&nbsp;°C) sont plus riches en nutriments mais moins stables, tandis que ceux à
+            haute température (&gt;&nbsp;600&nbsp;°C) sont plus aromatiques et résistants mais plus pauvres en
+            composés volatils bénéfiques. La présence potentielle d'<strong>hydrocarbures aromatiques
+            polycycliques (HAP)</strong> dans certains biochars mal contrôlés impose un encadrement strict
+            des procédés. Sur le plan biologique, le biochar peut inhiber la symbiose rhizobienne chez
+            certaines légumineuses ou modifier les populations fongiques — des effets non universels mais qui
+            illustrent la complexité des interactions en jeu.</p>
+          <p>En matière de changement climatique, le biochar présente deux bénéfices simultanés&nbsp;: la
+            <strong>séquestration directe de carbone stable</strong>, ancré dans sa matrice et difficile à
+            ré-oxyder, et la <strong>réduction des émissions de GES du sol</strong>, via une meilleure
+            structure, une activité microbienne mieux régulée et une dynamique de l'azote optimisée. Il ne
+            constitue toutefois pas une solution universelle&nbsp;: son efficacité dépend de la disponibilité
+            locale de biomasse, des coûts de production et de transport, et de son intégration dans un
+            <strong>système de gestion cohérent</strong>. C'est une technologie hybride — à la croisée de la
+            gestion des sols, de la bioénergie et de la séquestration du carbone — dont les bénéfices peuvent
+            être significatifs si elle est utilisée judicieusement.</p>
+        </section>
+
+        <section aria-labelledby="s-legumineuses">
+          <h2 id="s-legumineuses"><span class="num">6.</span>Le rôle central des légumineuses<a class="anchor" href="#s-legumineuses" aria-label="Lien vers cette section">#</a></h2>
+          <p>Suivant <strong>Stagnari et al. (2017)</strong>, les légumineuses occupent une place unique
+            dans les systèmes agricoles&nbsp;: contrairement à d'autres interventions agissant sur un seul
+            levier, elles influencent simultanément plusieurs fonctions essentielles du sol. Leur mécanisme
+            central est la <strong>fixation biologique de l'azote (FBN)</strong>&nbsp;: grâce à leur symbiose
+            avec des bactéries du genre <em>Rhizobium</em> ou <em>Bradyrhizobium</em>, elles transforment
+            l'azote atmosphérique (N₂) en ammonium (NH₄⁺), une forme assimilable. Ce processus peut remplacer
+            entre <strong>50 et 200&nbsp;kg&nbsp;N/ha</strong> selon l'espèce et les conditions, réduisant la
+            dépendance aux engrais synthétiques&nbsp;: cela diminue la production industrielle d'engrais
+            (responsable d'importantes émissions de CO₂) et les risques d'émissions de N₂O.</p>
+          <p>Les légumineuses contribuent à l'<strong>enrichissement en matière organique</strong>&nbsp;:
+            leurs résidus riches en azote favorisent une décomposition efficace, stimulent la biomasse
+            microbienne, améliorent l'agrégation et augmentent les <strong>microagrégats stables</strong> qui
+            protègent le carbone nouvellement incorporé. Ces effets structurels sont durables et renforcent
+            la résilience hydrique (meilleure infiltration, porosité et rétention d'eau). Elles jouent aussi
+            un rôle clé dans la <strong>diversification des rotations</strong>&nbsp;: rupture des cycles de
+            maladies et de ravageurs, réduction des mauvaises herbes, soutien aux communautés microbiennes et
+            aux <strong>mycorhizes arbusculaires</strong>, essentielles à la mobilisation du phosphore.</p>
+          <p>Leur contribution à l'atténuation des GES ne se limite pas à la séquestration. Les systèmes
+            incluant des légumineuses montrent généralement des <strong>émissions nettes de GES plus
+            faibles</strong>, car l'azote fixé biologiquement est mieux synchronisé avec la croissance des
+            plantes&nbsp;: la FBN libère l'azote progressivement et à proximité des racines, ce qui réduit
+            les pertes par lixiviation ou dénitrification. Certains travaux montrent que les émissions de GES
+            peuvent être réduites de <strong>30 à 60&nbsp;%</strong> dans les systèmes où les légumineuses
+            remplacent une proportion importante des engrais minéraux. Elles renforcent enfin la
+            <strong>résilience climatique</strong> grâce à des systèmes racinaires souvent plus profonds, qui
+            maintiennent l'activité microbienne et la rhizodéposition en période de sécheresse.</p>
+
+          <div class="callout callout--lemma">
+            <p class="callout__title"><span class="ico" aria-hidden="true">🌾</span>Des bénéfices à maximiser en système diversifié</p>
+            <p>La performance des légumineuses dépend de la présence de souches efficaces de
+              <em>Rhizobium</em>, du pH du sol, de la gestion du phosphore et des conditions hydriques.
+              Certaines espèces à biomasse limitée séquestrent moins. Leurs bénéfices sont
+              <strong>maximisés au sein d'un système diversifié</strong> — rotation, intercalaire,
+              couverture — plutôt que dans une rotation simple isolée. En diminuant la dépendance aux
+              intrants, elles réduisent aussi les coûts et stabilisent les rendements à long terme.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-agroforesterie">
+          <h2 id="s-agroforesterie"><span class="num">7.</span>Agroforesterie&nbsp;: structure, biodiversité et carbone<a class="anchor" href="#s-agroforesterie" aria-label="Lien vers cette section">#</a></h2>
+          <p>En combinant arbres, cultures annuelles et parfois élevage au sein d'un même système,
+            l'agroforesterie recrée des dynamiques écosystémiques proches de celles des forêts naturelles.
+            Ces systèmes multi-étagés offrent des bénéfices biophysiques, écologiques et climatiques qui
+            dépassent largement ceux des systèmes conventionnels. Au cœur de ses bénéfices se trouvent les
+            <strong>interactions entre les arbres et le sol</strong>&nbsp;: les systèmes racinaires étendus
+            explorent des couches profondes souvent inaccessibles aux cultures annuelles. Ces racines
+            stabilisent le sol, améliorent sa structure, facilitent l'infiltration, réduisent l'érosion et
+            mobilisent des nutriments en profondeur, restitués en surface par la <strong>litière</strong>
+            riche en composés organiques.</p>
+          <p>Cette litière constitue une <strong>source majeure de carbone stable</strong>. Contrairement à
+            la biomasse herbacée, plus labile, la biomasse ligneuse et les feuilles d'arbres contiennent des
+            composés plus complexes (lignine, polyphénols) qui forment une matière organique plus résistante
+            à la décomposition. La litière abrite en outre une faune saprophage diverse (collemboles,
+            acariens, vers, organismes fongiques) qui accélère la formation d'agrégats et la stabilisation du
+            carbone. Les arbres favorisent l'activité <strong>mycorhizienne</strong>, notamment des
+            mycorhizes arbusculaires qui sécrètent la <strong>glomaline</strong> — un composé reconnu pour
+            accroître la stabilité des agrégats, la porosité et la résistance à l'érosion.</p>
+
+          <figure class="diagram">
+            <div class="diagram-box">
+              <svg viewBox="0 0 560 240" role="img" aria-labelledby="agro-t agro-d" width="560" height="240">
+                <title id="agro-t">Interactions sol–racines dans un système agroforestier</title>
+                <desc id="agro-d">Les arbres apportent litière et carbone aérien, les racines profondes mobilisent nutriments et eau, les mycorhizes stabilisent les agrégats du sol.</desc>
+                <g font-family="system-ui, sans-serif" font-size="14">
+                  <g stroke="#1a7a4f" stroke-width="2" fill="none">
+                    <path d="M280,70 L280,150"/><path d="M280,150 L150,195"/>
+                    <path d="M280,150 L410,195"/><path d="M150,150 L150,195"/>
+                  </g>
+                  <rect x="190" y="34" width="180" height="40" rx="8" fill="#e4f3ea" stroke="#1a7a4f" stroke-width="2"/>
+                  <text x="280" y="59" text-anchor="middle" fill="#0e4d31" font-weight="700">Arbres (biomasse + litière)</text>
+                  <rect x="80" y="120" width="140" height="42" rx="8" fill="#eaf6ee" stroke="#1f7a3d" stroke-width="2"/>
+                  <text x="150" y="140" text-anchor="middle" fill="#0e4d31" font-weight="700">Cultures</text>
+                  <text x="150" y="156" text-anchor="middle" fill="#44525f" font-size="11">microclimat tamponné</text>
+                  <rect x="210" y="120" width="140" height="42" rx="8" fill="#fff8e6" stroke="#9a6700" stroke-width="2"/>
+                  <text x="280" y="140" text-anchor="middle" fill="#0e4d31" font-weight="700">Sol</text>
+                  <text x="280" y="156" text-anchor="middle" fill="#44525f" font-size="11">agrégats · glomaline</text>
+                  <rect x="80" y="190" width="140" height="42" rx="8" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+                  <text x="150" y="210" text-anchor="middle" fill="#0e4d31" font-weight="700">Racines profondes</text>
+                  <text x="150" y="226" text-anchor="middle" fill="#44525f" font-size="11">eau &amp; nutriments</text>
+                  <rect x="340" y="190" width="140" height="42" rx="8" fill="#eef2f6" stroke="#44525f" stroke-width="2"/>
+                  <text x="410" y="210" text-anchor="middle" fill="#15212e" font-weight="700">Mycorhizes</text>
+                  <text x="410" y="226" text-anchor="middle" fill="#44525f" font-size="11">stabilité du C</text>
+                </g>
+              </svg>
+            </div>
+            <figcaption><span class="figlabel">Figure 1.</span>L'agroforesterie combine séquestration rapide
+              dans la biomasse et séquestration lente dans le sol grâce aux interactions sol–racines.</figcaption>
+          </figure>
+
+          <p>La <strong>biodiversité du sol</strong> y est plus élevée que dans les systèmes
+            conventionnels, car l'hétérogénéité structurelle et chimique (zones ombragées, gradients
+            d'humidité, litière variée, racines profondes) soutient des cycles biogéochimiques plus
+            efficaces. Les arbres créent aussi des <strong>microclimats stables</strong> qui réduisent les
+            fluctuations extrêmes de température et d'humidité, améliorant l'habitabilité du sol et limitant
+            les pertes de carbone par respiration lors des épisodes de chaleur. Sur le plan hydrologique, le
+            système racinaire profond redistribue l'eau dans le profil et réduit le stress hydrique des
+            cultures voisines.</p>
+          <p>L'agroforesterie offre ainsi un <strong>double levier</strong>&nbsp;: séquestration rapide dans
+            la biomasse ligneuse, retenue sur des décennies ou des siècles, et séquestration lente dans le
+            sol. Elle atténue aussi les émissions de GES — moins d'engrais grâce à la meilleure disponibilité
+            des nutriments et aux légumineuses arborées (ex.&nbsp;<em>Acacia</em>, <em>Leucaena</em>), moins
+            de N₂O indirect par réduction du ruissellement. Elle exige toutefois une planification fine, des
+            investissements initiaux parfois élevés et une gestion de la <strong>compétition arbres–cultures</strong>
+            (lumière, eau, nutriments)&nbsp;; le choix des espèces, l'espacement et l'architecture du système
+            sont déterminants, et ses effets se déploient généralement à moyen ou long terme, parfois sur
+            plus d'une décennie.</p>
+        </section>
+
+        <section aria-labelledby="s-fertilisation">
+          <h2 id="s-fertilisation"><span class="num">8.</span>Fertilisation 4B (4R)&nbsp;: optimiser les nutriments<a class="anchor" href="#s-fertilisation" aria-label="Lien vers cette section">#</a></h2>
+          <p>L'introduction massive d'engrais azotés synthétiques depuis le début du XXᵉ siècle a augmenté
+            les rendements, mais au prix d'effets collatéraux importants&nbsp;: pertes de biodiversité,
+            acidification, eutrophisation des eaux, hausse des émissions de GES et déstabilisation de la
+            matière organique. La stratégie <strong>4B</strong> (ou <strong>4R</strong>&nbsp;: <em>Right
+            Source, Right Rate, Right Time, Right Place</em>) vise à fournir à la plante la <strong>bonne
+            source</strong> de nutriments, à la <strong>bonne dose</strong>, au <strong>bon moment</strong>
+            et au <strong>bon emplacement</strong>. L'objectif est d'aligner la disponibilité de l'azote sur
+            les besoins physiologiques exacts de la culture, afin de minimiser les pertes par volatilisation,
+            lixiviation ou dénitrification — directement liées aux émissions de N₂O, de NH₃ et de NO₃⁻.</p>
+          <p>La <strong>bonne source</strong> adapte la nature du fertilisant (urée, nitrate d'ammonium,
+            ammonitrates, engrais organiques comme fumier, compost ou digestats) qui libèrent l'azote à des
+            vitesses différentes&nbsp;: bien choisie, elle réduit la nitrification rapide génératrice de N₂O,
+            soutient la structure du sol en évitant les sources acidifiantes et stimule des communautés
+            microbiennes bénéfiques. La <strong>bonne dose</strong> évite le <strong>surplus d'azote</strong>,
+            principale source d'émissions&nbsp;: tout excès est perdu sous forme de N₂O (dénitrification),
+            de NO₃⁻ (lixiviation), de NH₃ (volatilisation) ou de CO₂ indirect. Un diagnostic précis (analyse
+            de sol, prise en compte des résidus, de la minéralisation et du climat) et la fertilisation de
+            précision (capteurs, images satellitaires, cartes de conductivité) permettent d'ajuster les doses
+            intra-champ.</p>
+          <p>Le <strong>bon moment</strong> synchronise l'apport avec la croissance active de la plante,
+            car les pertes sont maximales lorsque le fertilisant est appliqué trop tôt ou suivi de pluies
+            immédiates&nbsp;: cela réduit le N₂O, limite l'eutrophisation et améliore l'efficacité
+            d'utilisation de l'azote (EUA). Le <strong>bon emplacement</strong> rapproche l'azote des
+            racines&nbsp;: l'incorporation légère réduit la volatilisation, tandis que l'injection ou la
+            <strong>bande latérale (banding)</strong> améliore l'efficience. Le micro-dosage en semis direct
+            et l'injection dans les sols humides ou froids réduisent encore les points chauds d'émission.</p>
+
+          <div class="callout callout--note">
+            <p class="callout__title"><span class="ico" aria-hidden="true">📊</span>Le 4B comme solution climatique naturelle</p>
+            <p>L'adoption du 4B produit des bénéfices cumulés&nbsp;: <strong>réduction des émissions de
+              N₂O</strong>, augmentation de la matière organique (la plante absorbe l'azote plus
+              efficacement et laisse plus de résidus enrichis en carbone), <strong>stabilisation du
+              carbone</strong> du sol (moins de minéralisation excessive), amélioration de la structure et de
+              la biodiversité, et diminution des émissions indirectes (production, transport, épandage). Le
+              couplage avec des <strong>sols actifs</strong> — bonne structure, forte activité microbienne —
+              en démultiplie l'efficacité. Le 4B nécessite toutefois un accompagnement technique, un accès
+              aux outils de diagnostic et une formation continue.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="s-conservation">
+          <h2 id="s-conservation"><span class="num">9.</span>Pratiques de conservation et effets multiplicatifs<a class="anchor" href="#s-conservation" aria-label="Lien vers cette section">#</a></h2>
+          <p>Les pratiques de conservation constituent le cœur opérationnel des stratégies de santé des
+            sols&nbsp;: elles agissent en profondeur sur la structure, la biologie, l'hydrologie et la chimie
+            du sol. La <strong>réduction du travail du sol</strong>, du travail réduit au semis direct
+            («&nbsp;sans labour&nbsp;»), est l'une des mieux documentées&nbsp;: un sol peu ou non travaillé
+            conserve ses agrégats stables, qui protègent la matière organique de la décomposition rapide,
+            favorisent la formation de microagrégats riches en carbone et réduisent les flux de CO₂. Le semis
+            direct améliore aussi l'infiltration, limite la compaction et favorise la biodiversité du sol.</p>
+          <p>Ce potentiel ne se déploie pleinement qu'avec une <strong>couverture végétale permanente</strong>.
+            Les résidus laissés en surface protègent le sol de l'impact des gouttes de pluie, réduisent le
+            ruissellement, augmentent la rétention d'humidité, atténuent les extrêmes thermiques et
+            fournissent une source continue de matière organique. La couverture est encore plus efficace
+            lorsqu'elle est assurée par des <strong>cultures de couverture vivantes</strong> (cover
+            crops)&nbsp;: légumineuses, crucifères ou graminées fourragères occupent le sol hors-saison,
+            enrichissent la matière organique fraîche et stimulent l'activité microbienne à différentes
+            profondeurs. Certaines espèces, comme les radis fourragers, décompactent les horizons
+            superficiels, tandis que les légumineuses enrichissent le sol en azote par la FBN.</p>
+          <p>La <strong>diversification des rotations</strong> — céréales, oléagineux, légumineuses, plantes
+            fourragères, parfois cultures pérennes — augmente la diversité des résidus, stimule des
+            communautés microbiennes variées, améliore la disponibilité des nutriments et renforce la
+            stabilité de la matière organique. Les rotations cassent aussi les cycles de maladies et de
+            mauvaises herbes, réduisant le recours aux intrants chimiques et les émissions associées. Ces
+            pratiques renforcent le <strong>cycle de l'eau</strong> (meilleure perméabilité et infiltration,
+            moindre ruissellement) et réduisent les émissions de N₂O, car des sols bien structurés et
+            oxygénés équilibrent mieux nitrification et dénitrification.</p>
+          <p>Un principe central traverse ce module&nbsp;: les bénéfices de ces pratiques sont
+            <strong>multiplicatifs, et non additifs</strong>. Chacune soutient les conditions permettant aux
+            autres de se déployer&nbsp;: le non-labour est bien plus efficace avec des cultures de couverture
+            qui maintiennent la structure&nbsp;; les rotations diversifiées augmentent la qualité des résidus
+            soutenant ces cultures et la stabilité des agrégats&nbsp;; un sol bien structuré valorise mieux
+            la fertilisation 4B&nbsp;; le biochar atteint son plein potentiel dans un système intégré. La
+            stratégie la plus efficace combine donc les approches. Ces transitions exigent cependant une
+            gestion soignée (mauvaises herbes, nouvelles techniques, équipements adaptés, régimes de
+            fertilisation ajustés).</p>
+        </section>
+
+        <section aria-labelledby="s-defis">
+          <h2 id="s-defis"><span class="num">10.</span>Défis, incertitudes et adoption des pratiques<a class="anchor" href="#s-defis" aria-label="Lien vers cette section">#</a></h2>
+          <p>Malgré leurs bénéfices reconnus, les pratiques de santé des sols sont adoptées de façon
+            inégale et souvent lente. Un premier obstacle réside dans les <strong>incertitudes
+            scientifiques</strong> liées à la dynamique du carbone et des GES&nbsp;: les sols sont
+            biologiquement actifs, extrêmement hétérogènes et sensibles au climat, ce qui rend leurs réponses
+            difficiles à prédire. La séquestration varie fortement selon la texture, l'hydrologie, la
+            végétation, le climat et l'historique de gestion&nbsp;; les modèles captent mal cette variabilité
+            et divergent, surtout pour quantifier la fraction stable du carbone organique.</p>
+          <p>S'ajoutent des <strong>limitations méthodologiques</strong>&nbsp;: les changements de stocks
+            sont faibles par rapport à la variabilité naturelle et leur détection requiert des mesures
+            répétées sur plusieurs années, parfois plus d'une décennie, à des profondeurs suffisantes et en
+            tenant compte de la densité apparente. En l'absence d'un suivi spatiotemporel rigoureux, il est
+            difficile de démontrer l'efficacité d'une pratique. Les <strong>facteurs économiques</strong>
+            pèsent aussi&nbsp;: coûts initiaux (équipement de semis direct, semences de couverture,
+            formation), bénéfices parfois différés de plusieurs années, et <strong>risques perçus</strong>
+            (sécheresse, maladie, pression de mauvaises herbes) qui renforcent l'aversion au changement.</p>
+          <p>Des <strong>contraintes agronomiques</strong> compliquent encore l'adoption&nbsp;: gestion
+            rigoureuse des mauvaises herbes en semis direct, compétition hydrique des cultures de couverture
+            en régions semi-arides, réponse plus lente des sols lourds, mal drainés ou froids, et fenêtre de
+            croissance plus courte en régions nordiques. Les <strong>barrières sociales et cognitives</strong>
+            sont déterminantes&nbsp;: l'adoption dépend des réseaux agricoles, des conseillers et des
+            traditions locales, dans lesquels les méthodes conventionnelles sont souvent perçues comme les
+            plus sûres. Du côté des politiques publiques, des <strong>lacunes structurelles</strong>
+            subsistent&nbsp;: programmes centrés sur la productivité immédiate, marchés du carbone agricole
+            instables et faiblement régulés, et le défi conceptuel de la <strong>permanence</strong> — la
+            capacité d'un système à maintenir un gain net de carbone sur une longue période.</p>
+          <p>Les changements climatiques eux-mêmes constituent un facteur limitatif&nbsp;: hausse des
+            températures, variabilité hydrologique et extrêmes peuvent annuler des gains de séquestration ou
+            accroître les émissions de N₂O. Les pratiques doivent donc s'inscrire dans un cadre d'adaptation
+            dynamique. Enfin, un défi transversal demeure&nbsp;: penser les pratiques comme des
+            <strong>systèmes intégrés</strong> — semis direct <em>avec</em> cultures de couverture, rotation
+            diversifiée <em>avec</em> fertilisation 4B, agroforesterie <em>avec</em> gestion hydrologique
+            adaptée — plutôt que comme des interventions isolées. Déployer pleinement ce potentiel exigera
+            d'investir dans la recherche, de renforcer les programmes de soutien et de bâtir une gouvernance
+            cohérente et scientifiquement fondée.</p>
+        </section>
+
+        <!-- ============================== QUIZ ============================== -->
+        <section class="quiz" aria-labelledby="quiz-h">
+          <h2 id="quiz-h"><span class="num">11.</span>Quiz — questions d'approfondissement<a class="anchor" href="#quiz-h" aria-label="Lien vers cette section">#</a></h2>
+          <p class="quiz__intro">Testez votre compréhension. Réfléchissez d'abord, puis dévoilez la
+            réponse suggérée.</p>
+          <div class="quiz__controls">
+            <button type="button" class="btn btn--ghost" data-quiz-showall>Afficher toutes les réponses</button>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q1-btn" aria-expanded="true" aria-controls="q1-ans">
+              <span class="qnum" aria-hidden="true">1</span>
+              <span class="qtext">Pourquoi le labour intensif accélère-t-il la perte de carbone du sol&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q1-ans" role="region" aria-labelledby="q1-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>En retournant les horizons supérieurs, le labour expose la matière organique à une forte
+                oxygénation. Cela stimule l'activité microbienne et la décomposition&nbsp;: le carbone
+                auparavant protégé dans les agrégats ou les complexes organo-minéraux est rapidement oxydé et
+                relâché sous forme de CO₂.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q2-btn" aria-expanded="true" aria-controls="q2-ans">
+              <span class="qnum" aria-hidden="true">2</span>
+              <span class="qtext">Qu'est-ce que la saturation du carbone et pourquoi limite-t-elle le potentiel d'un sol&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q2-ans" role="region" aria-labelledby="q2-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Les sols ne sont pas des réservoirs infinis&nbsp;: des contraintes physiques, minéralogiques
+                et biologiques fixent un plafond de stockage. À l'approche de ce plateau, les gains
+                ralentissent fortement. La texture (sableuse vs. argileuse), le climat et la qualité des
+                apports en déterminent le niveau&nbsp;; la séquestration reste aussi réversible.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q3-btn" aria-expanded="true" aria-controls="q3-ans">
+              <span class="qnum" aria-hidden="true">3</span>
+              <span class="qtext">Citez un bénéfice et une limite du biochar selon Kocsis et al.</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q3-ans" role="region" aria-labelledby="q3-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Bénéfice&nbsp;: stockage de carbone stable sur des siècles, meilleure rétention d'eau, hausse
+                du pH et disponibilité accrue du N et du P. Limite&nbsp;: inhibition possible du
+                <em>Rhizobium</em>, perturbation mycorhizienne, ou risque de HAP selon la température de
+                pyrolyse.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q4-btn" aria-expanded="true" aria-controls="q4-ans">
+              <span class="qnum" aria-hidden="true">4</span>
+              <span class="qtext">Comment la fixation biologique de l'azote réduit-elle les émissions de N₂O&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q4-ans" role="region" aria-labelledby="q4-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>La FBN libère l'azote progressivement et à proximité des racines, donc mieux synchronisé avec
+                la croissance que les engrais minéraux souvent appliqués en excès. Cela réduit les pertes par
+                lixiviation et dénitrification, et diminue les émissions de N₂O — jusqu'à 30–60&nbsp;% dans
+                certains systèmes.</p>
+            </div>
+          </div>
+
+          <div class="quiz__item">
+            <button type="button" class="quiz-toggle" id="q5-btn" aria-expanded="true" aria-controls="q5-ans">
+              <span class="qnum" aria-hidden="true">5</span>
+              <span class="qtext">Pourquoi dit-on que les pratiques de santé des sols sont multiplicatives plutôt qu'additives&nbsp;?</span>
+              <span class="qchevron" aria-hidden="true"><span class="lbl">Masquer</span><span class="arrow">▾</span></span>
+            </button>
+            <div class="quiz-answer" id="q5-ans" role="region" aria-labelledby="q5-btn">
+              <p class="answer-label">Réponse suggérée</p>
+              <p>Chaque pratique renforce l'efficacité des autres&nbsp;: le non-labour est plus efficace avec
+                des cultures de couverture, un sol bien structuré valorise mieux la fertilisation 4B, les
+                légumineuses enrichissent les systèmes agroforestiers et le biochar atteint son plein
+                potentiel dans un système intégré. Combinées, elles produisent un effet supérieur à la somme
+                de leurs effets isolés.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="conclusion" aria-labelledby="resume-h">
+          <h2 id="resume-h"><span class="num">12.</span>En résumé<a class="anchor" href="#resume-h" aria-label="Lien vers cette section">#</a></h2>
+          <p>La santé des sols est l'un des fondements les mieux établis des solutions climatiques
+            naturelles, particulièrement en milieu agricole&nbsp;: elle réconcilie productivité, durabilité
+            et climat.</p>
+          <ul>
+            <li>Un sol en santé est un <strong>écosystème vivant</strong> (structure, chimie, biologie,
+              fonction)&nbsp;; sa structure protège le carbone et réduit les émissions de N₂O.</li>
+            <li>Un siècle d'agriculture intensive a fait perdre <strong>20&nbsp;à 60&nbsp;%</strong> du
+              carbone des sols (133–195&nbsp;Gt à l'échelle globale)&nbsp;; ce déficit crée une
+              «&nbsp;dette carbone&nbsp;» au potentiel de restauration élevé.</li>
+            <li>La <strong>saturation</strong> impose un plafond&nbsp;: la restauration ralentit avec le
+              temps, dépend de la texture, du climat et de la qualité des apports, et reste
+              <strong>réversible</strong>&nbsp;; potentiel mondial de 1&nbsp;à 2&nbsp;Gt&nbsp;C/an.</li>
+            <li>Le <strong>biochar</strong> (Kocsis et al. 2022) stocke un carbone très stable mais comporte
+              des limites&nbsp;; les <strong>légumineuses</strong> (Stagnari et al.) fixent l'azote et
+              réduisent les GES de 30&nbsp;à 60&nbsp;%.</li>
+            <li>L'<strong>agroforesterie</strong> et la <strong>fertilisation 4B (4R)</strong> renforcent
+              structure, biodiversité et carbone&nbsp;; combinées aux pratiques de conservation (sans labour,
+              couverture, rotations), leurs effets sont <strong>multiplicatifs</strong>.</li>
+            <li>L'adoption se heurte à des <strong>incertitudes scientifiques et méthodologiques</strong> et
+              à des contraintes économiques, agronomiques et sociales appelant recherche, suivi et incitatifs.</li>
+          </ul>
+          <div class="reflection">
+            <p class="reflection__title"><span aria-hidden="true">🧠</span> À vous de réfléchir</p>
+            <p>On vous confie un sol agricole sableux, fortement appauvri par des décennies de monoculture
+              labourée. Quelles pratiques combineriez-vous en priorité — biochar, légumineuses,
+              agroforesterie, fertilisation 4B, travail réduit — et dans quel ordre&nbsp;? Comment la texture
+              sableuse et le principe de saturation modifient-ils vos attentes de séquestration&nbsp;? Et
+              pourquoi un suivi des émissions de N₂O sur plusieurs années est-il indispensable avant de
+              conclure que l'intervention est bénéfique pour le climat&nbsp;?</p>
+          </div>
+        </section>
+
+        <nav class="lecture-nav" aria-label="Navigation entre les leçons">
+          <a class="prev" href="index.html">
+            <span class="dir">← Accueil</span>
+            <span class="ttl">Tous les modules</span>
+          </a>
+          <a class="next" href="module9.html">
+            <span class="dir">Module 9 →</span>
+            <span class="ttl">Les milieux humides</span>
+          </a>
+        </nav>
+      </article>
+
+      <!-- Sommaire -->
+      <aside class="toc" aria-label="Sommaire de la leçon">
+        <h2>Sur cette page</h2>
+        <nav>
+          <ol>
+            <li><a href="#s-intro">Solution climatique essentielle</a></li>
+            <li><a href="#s-fonctions">Les fonctions clés des sols</a></li>
+            <li><a href="#s-degradation">Dégradation et pertes de carbone</a></li>
+            <li><a href="#s-saturation">Restaurer le carbone&nbsp;: saturation</a></li>
+            <li><a href="#s-biochar">Le biochar</a></li>
+            <li><a href="#s-legumineuses">Les légumineuses</a></li>
+            <li><a href="#s-agroforesterie">Agroforesterie</a></li>
+            <li><a href="#s-fertilisation">Fertilisation 4B</a></li>
+            <li><a href="#s-conservation">Pratiques de conservation</a></li>
+            <li><a href="#s-defis">Défis et adoption</a></li>
+            <li><a href="#quiz-h">Quiz</a></li>
+            <li><a href="#resume-h">En résumé</a></li>
+          </ol>
+        </nav>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>&copy; Nicolas Bélanger · <span class="muted">Notes de cours — SCN</span></div>
+      <nav class="foot-links" aria-label="Pied de page">
+        <a href="commentaires.html">Vous avez un commentaire&nbsp;?</a>
+        <a href="index.html">Accueil</a>
+        <a href="module9.html">Module suivant</a>
+        <a href="#contenu">Haut de page</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>
